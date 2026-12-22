@@ -1,1685 +1,5 @@
 [
   {
-    "name": "Aktivitätswoche des DTC",
-    "startTime": "2026-10-01T00:00:00Z",
-    "endTime": "2026-10-04T24:00:00Z",
-    "startDate": "2026-10-01",
-    "endDate": "2026-10-04",
-    "infoUrl": "https://www.dtc-online.de/index.php/aktivitaetswoche",
-    "mode": "CW",
-    "bands": "alle, inkl. WARC"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-10-01T07:00:00Z",
-    "endTime": "2026-10-01T08:00:00Z",
-    "startDate": "2026-10-01",
-    "endDate": "2026-10-01",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "Oceania DX Contest",
-    "startTime": "2026-10-03T06:00:00Z",
-    "endTime": "2026-10-04T06:00:00Z",
-    "startDate": "2026-10-03",
-    "endDate": "2026-10-04",
-    "infoUrl": "https://www.oceaniadxcontest.com/rules",
-    "mode": "SSB",
-    "bands": "160-10m"
-  },
-  {
-    "name": "DL Telegrafie CT DTC",
-    "startTime": "2026-10-03T07:00:00Z",
-    "endTime": "2026-10-03T10:00:00Z",
-    "startDate": "2026-10-03",
-    "endDate": "2026-10-03",
-    "infoUrl": "https://www.agcw.de/contest/dtc/",
-    "mode": "CW",
-    "bands": "80,40m"
-  },
-  {
-    "name": "ON Contest",
-    "startTime": "2026-10-04T06:00:00Z",
-    "endTime": "2026-10-04T10:00:00Z",
-    "startDate": "2026-10-04",
-    "endDate": "2026-10-04",
-    "infoUrl": "https://www.uba.be/en/hf/contest-rules/on-contest",
-    "mode": "SSB",
-    "bands": "80/40m"
-  },
-  {
-    "name": "Russian Digital Contest",
-    "startTime": "2026-10-03T12:00:00Z",
-    "endTime": "2026-10-04T11:59:00Z",
-    "startDate": "2026-10-03",
-    "endDate": "2026-10-04",
-    "infoUrl": "https://www.rdrclub.ru/news-radio/russian-ww-digital-contest/51-rus-ww-digi-rules",
-    "mode": "RTTY/PSK63",
-    "bands": "160-10m"
-  },
-  {
-    "name": "Nordsee-Aktivitätstag",
-    "startTime": "2026-10-03T08:00:00Z",
-    "endTime": "2026-10-03T14:00:00Z",
-    "startDate": "2026-10-03",
-    "endDate": "2026-10-03",
-    "infoUrl": "https://www.darc.de/der-club/distrikte/i/conteste/#c9384",
-    "mode": "CW/SSB",
-    "bands": "80/10/2/70"
-  },
-  {
-    "name": "IARU-R1 UHF/µW Contest",
-    "startTime": "2026-10-03T14:00:00Z",
-    "endTime": "2026-10-04T13:59:00Z",
-    "startDate": "2026-10-03",
-    "endDate": "2026-10-04",
-    "infoUrl": "https://www.darc.de/der-club/referate/conteste/ukw/tnukwcontest005/tnukwcontest007006/",
-    "mode": "432 MHz und höher",
-    "bands": "CW/SSB/FM"
-  },
-  {
-    "name": "DARC HELL Contest",
-    "startTime": "2026-10-03T16:00:00Z",
-    "endTime": "2026-10-03T18:00:00Z",
-    "startDate": "2026-10-03",
-    "endDate": "2026-10-03",
-    "infoUrl": "https://www.darc.de/der-club/referate/conteste/hell-contest/ausschreibung/",
-    "mode": "Hell",
-    "bands": "80m"
-  },
-  {
-    "name": "DARC HELL Contest",
-    "startTime": "2026-10-04T09:00:00Z",
-    "endTime": "2026-10-04T11:00:00Z",
-    "startDate": "2026-10-04",
-    "endDate": "2026-10-04",
-    "infoUrl": "https://www.darc.de/der-club/referate/conteste/hell-contest/ausschreibung/",
-    "mode": "Hell",
-    "bands": "40m"
-  },
-  {
-    "name": "Rheinland-Pfalz-Aktivitätsabend",
-    "startTime": "2026-10-03T16:00:00Z",
-    "endTime": "2026-10-03T18:00:00Z",
-    "startDate": "2026-10-03",
-    "endDate": "2026-10-03",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/distrikte/k/raa2026/raa-ausschreibung-2026.pdf",
-    "mode": "Alle",
-    "bands": "80m"
-  },
-  {
-    "name": "Sunday Race",
-    "startTime": "2026-10-04T17:30:00Z",
-    "endTime": "2026-10-04T18:00:00Z",
-    "startDate": "2026-10-04",
-    "endDate": "2026-10-04",
-    "infoUrl": "https://nedtest.cz/index_en.html",
-    "mode": "CW",
-    "bands": "80m"
-  },
-  {
-    "name": "Aktivitätswoche des DTC",
-    "startTime": "2026-10-05T00:00:00Z",
-    "endTime": "2026-10-07T24:00:00Z",
-    "startDate": "2026-10-05",
-    "endDate": "2026-10-07",
-    "infoUrl": "https://www.dtc-online.de/index.php/aktivitaetswoche",
-    "mode": "CW",
-    "bands": "alle, inkl. WARC"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-10-08T07:00:00Z",
-    "endTime": "2026-10-08T08:00:00Z",
-    "startDate": "2026-10-08",
-    "endDate": "2026-10-08",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "Latvian mech. Key",
-    "startTime": "2026-10-09T18:00:00Z",
-    "endTime": "2026-10-09T19:00:00Z",
-    "startDate": "2026-10-09",
-    "endDate": "2026-10-09",
-    "infoUrl": "https://yl3jd.fizioikskile.lv/mkey/",
-    "mode": "CW",
-    "bands": "80m"
-  },
-  {
-    "name": "The Makrothen Contest",
-    "startTime": "2026-10-10T00:00:00Z",
-    "endTime": "2026-10-11T16:00:00Z",
-    "startDate": "2026-10-10",
-    "endDate": "2026-10-11",
-    "infoUrl": "https://www.pl259.org/makrothen/makrothen-rules/",
-    "mode": "RTTY",
-    "bands": "80 - 10m"
-  },
-  {
-    "name": "OK1WC Memorial",
-    "startTime": "2026-10-05T16:30:00Z",
-    "endTime": "2026-10-05T17:29:00Z",
-    "startDate": "2026-10-05",
-    "endDate": "2026-10-05",
-    "infoUrl": "https://memorial-ok1wc.cz/index.php?page=rules2l",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "Westfalen Nord",
-    "startTime": "2026-10-06T17:00:00Z",
-    "endTime": "2026-10-06T19:00:00Z",
-    "startDate": "2026-10-06",
-    "endDate": "2026-10-06",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/distrikte/n/Vorstand_Referenten/Funkbetrieb/WNA_Ausschreibung_2026.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "144/432MHz"
-  },
-  {
-    "name": "FT8 Activity",
-    "startTime": "2026-10-07T17:00:00Z",
-    "endTime": "2026-10-07T21:00:00Z",
-    "startDate": "2026-10-07",
-    "endDate": "2026-10-07",
-    "infoUrl": "https://ft8activity.eu/rules/",
-    "mode": "FT8",
-    "bands": "144MHz"
-  },
-  {
-    "name": "NRAU Activity",
-    "startTime": "2026-10-08T17:00:00Z",
-    "endTime": "2026-10-08T21:00:00Z",
-    "startDate": "2026-10-08",
-    "endDate": "2026-10-08",
-    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
-    "mode": "alle",
-    "bands": "50MHz"
-  },
-  {
-    "name": "Oceania DX Contest",
-    "startTime": "2026-10-10T06:00:00Z",
-    "endTime": "2026-10-11T06:00:00Z",
-    "startDate": "2026-10-10",
-    "endDate": "2026-10-11",
-    "infoUrl": "https://www.oceaniadxcontest.com/rules",
-    "mode": "CW",
-    "bands": "160-10m"
-  },
-  {
-    "name": "RSGB Autumn",
-    "startTime": "2026-10-05T19:00:00Z",
-    "endTime": "2026-10-05T20:30:00Z",
-    "startDate": "2026-10-05",
-    "endDate": "2026-10-05",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml",
-    "mode": "CW",
-    "bands": "80m"
-  },
-  {
-    "name": "GMA Contest",
-    "startTime": "2026-10-06T17:00:00Z",
-    "endTime": "2026-10-06T21:00:00Z",
-    "startDate": "2026-10-06",
-    "endDate": "2026-10-06",
-    "infoUrl": "https://www.cqgma.org/doc/GMAC_Rules.pdf",
-    "mode": "alle",
-    "bands": "144MHz"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-10-07T19:00:00Z",
-    "endTime": "2026-10-07T20:00:00Z",
-    "startDate": "2026-10-07",
-    "endDate": "2026-10-07",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "SP Activity",
-    "startTime": "2026-10-08T17:00:00Z",
-    "endTime": "2026-10-08T21:00:00Z",
-    "startDate": "2026-10-08",
-    "endDate": "2026-10-08",
-    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "50MHz"
-  },
-  {
-    "name": "VFDB Contest",
-    "startTime": "2026-10-10T06:00:00Z",
-    "endTime": "2026-10-10T10:59:00Z",
-    "startDate": "2026-10-10",
-    "endDate": "2026-10-10",
-    "infoUrl": "https://www.vfdb.org/files/referate/funkbetrieb/ausschreibungen/VFDB_Contest.pdf",
-    "mode": "CW",
-    "bands": "80m/40m"
-  },
-  {
-    "name": "NRAU Activity",
-    "startTime": "2026-10-06T17:00:00Z",
-    "endTime": "2026-10-06T21:00:00Z",
-    "startDate": "2026-10-06",
-    "endDate": "2026-10-06",
-    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
-    "mode": "alle",
-    "bands": "144MHz"
-  },
-  {
-    "name": "DIG-Geburtstag",
-    "startTime": "2026-10-07T18:30:00Z",
-    "endTime": "2026-10-07T19:30:00Z",
-    "startDate": "2026-10-07",
-    "endDate": "2026-10-07",
-    "infoUrl": "https://diplom-interessen-gruppe.info/downloads/kurzconteste-3/",
-    "mode": "CW",
-    "bands": "80m"
-  },
-  {
-    "name": "DIG-Geburtstag",
-    "startTime": "2026-10-08T18:30:00Z",
-    "endTime": "2026-10-08T19:30:00Z",
-    "startDate": "2026-10-08",
-    "endDate": "2026-10-08",
-    "infoUrl": "https://diplom-interessen-gruppe.info/downloads/kurzconteste-3/",
-    "mode": "SSB",
-    "bands": "80m"
-  },
-  {
-    "name": "ON Contest",
-    "startTime": "2026-10-11T06:00:00Z",
-    "endTime": "2026-10-11T10:00:00Z",
-    "startDate": "2026-10-11",
-    "endDate": "2026-10-11",
-    "infoUrl": "https://www.uba.be/en/hf/contest-rules/on-contest",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "SP Activity",
-    "startTime": "2026-10-06T17:00:00Z",
-    "endTime": "2026-10-06T21:00:00Z",
-    "startDate": "2026-10-06",
-    "endDate": "2026-10-06",
-    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "144MHz"
-  },
-  {
-    "name": "RSGB Activity",
-    "startTime": "2026-10-08T19:00:00Z",
-    "endTime": "2026-10-08T21:30:00Z",
-    "startDate": "2026-10-08",
-    "endDate": "2026-10-08",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=6mukac",
-    "mode": "alle",
-    "bands": "50MHz"
-  },
-  {
-    "name": "Scandinavian Activity",
-    "startTime": "2026-10-10T12:00:00Z",
-    "endTime": "2026-10-11T11:59:00Z",
-    "startDate": "2026-10-10",
-    "endDate": "2026-10-11",
-    "infoUrl": "https://www.sactest.net/blog/scandinavian-activity-contest-2026-rules/",
-    "mode": "SSB",
-    "bands": "80 - 10m"
-  },
-  {
-    "name": "RSGB Activity",
-    "startTime": "2026-10-06T19:00:00Z",
-    "endTime": "2026-10-06T21:30:00Z",
-    "startDate": "2026-10-06",
-    "endDate": "2026-10-06",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=2mukac",
-    "mode": "alle",
-    "bands": "144MHz"
-  },
-  {
-    "name": "Sunday Race",
-    "startTime": "2026-10-11T17:30:00Z",
-    "endTime": "2026-10-11T18:00:00Z",
-    "startDate": "2026-10-11",
-    "endDate": "2026-10-11",
-    "infoUrl": "https://nedtest.cz/index_en.html",
-    "mode": "CW",
-    "bands": "80m"
-  },
-  {
-    "name": "TTC-SPCWC",
-    "startTime": "2026-10-06T19:30:00Z",
-    "endTime": "2026-10-06T20:29:00Z",
-    "startDate": "2026-10-06",
-    "endDate": "2026-10-06",
-    "infoUrl": "https://spcwc.pl/ttc/rules/en",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "Asia-Pacific Sprint",
-    "startTime": "2026-10-18T00:00:00Z",
-    "endTime": "2026-10-18T02:00:00Z",
-    "startDate": "2026-10-18",
-    "endDate": "2026-10-18",
-    "infoUrl": "https://jsfc.org/apsprint/aprule.txt",
-    "mode": "CW",
-    "bands": "15,20"
-  },
-  {
-    "name": "OK1WC Memorial",
-    "startTime": "2026-10-12T16:30:00Z",
-    "endTime": "2026-10-12T17:29:00Z",
-    "startDate": "2026-10-12",
-    "endDate": "2026-10-12",
-    "infoUrl": "https://memorial-ok1wc.cz/index.php?page=rules2l",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "Westfalen Süd",
-    "startTime": "2026-10-13T17:00:00Z",
-    "endTime": "2026-10-13T19:00:00Z",
-    "startDate": "2026-10-13",
-    "endDate": "2026-10-13",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "144/432MHz"
-  },
-  {
-    "name": "FT8 Activity",
-    "startTime": "2026-10-14T17:00:00Z",
-    "endTime": "2026-10-14T21:00:00Z",
-    "startDate": "2026-10-14",
-    "endDate": "2026-10-14",
-    "infoUrl": "https://ft8activity.eu/rules/",
-    "mode": "FT8",
-    "bands": "432MHz"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-10-15T07:00:00Z",
-    "endTime": "2026-10-15T08:00:00Z",
-    "startDate": "2026-10-15",
-    "endDate": "2026-10-15",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "JARTS WW RTTY CONTEST",
-    "startTime": "2026-10-17T00:00:00Z",
-    "endTime": "2026-10-18T24:00:00Z",
-    "startDate": "2026-10-17",
-    "endDate": "2026-10-18",
-    "infoUrl": "http://jarts.jp/rules/2024_rule_en.htm",
-    "mode": "RTTY",
-    "bands": "80 - 10m"
-  },
-  {
-    "name": "NRAU Activity",
-    "startTime": "2026-10-13T17:00:00Z",
-    "endTime": "2026-10-13T21:00:00Z",
-    "startDate": "2026-10-13",
-    "endDate": "2026-10-13",
-    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
-    "mode": "alle",
-    "bands": "432MHz"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-10-14T19:00:00Z",
-    "endTime": "2026-10-14T20:00:00Z",
-    "startDate": "2026-10-14",
-    "endDate": "2026-10-14",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "Whitestick-Day",
-    "startTime": "2026-10-15T15:00:00Z",
-    "endTime": "2026-10-15T19:00:00Z",
-    "startDate": "2026-10-15",
-    "endDate": "2026-10-15",
-    "infoUrl": "https://www.ibfd-ev.de/index.php?ueb=20120902201224&ueb2=1&ueb3=1661920624&ueb4=0&ueb5=al2&ueb6=1de&ueb7=0&Oueb8=0.491920220824165355.0&ueb9=~~~~~~",
-    "mode": "2m,70cm,80m",
-    "bands": "CW,SSB,FM"
-  },
-  {
-    "name": "Bayern-Ost Contest",
-    "startTime": "2026-10-17T06:00:00Z",
-    "endTime": "2026-10-17T10:00:00Z",
-    "startDate": "2026-10-17",
-    "endDate": "2026-10-17",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/distrikte/u/Contest/BOC-Regeln_2025.pdf",
-    "mode": "CW/SSB",
-    "bands": "80/40m"
-  },
-  {
-    "name": "OE Aktivitätstag",
-    "startTime": "2026-10-18T07:00:00Z",
-    "endTime": "2026-10-18T13:00:00Z",
-    "startDate": "2026-10-18",
-    "endDate": "2026-10-18",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Aktivitaetskontest-Adaption-der-Kontestregeln-ab-2022.pdf",
-    "mode": "alle",
-    "bands": "50Mhz and up"
-  },
-  {
-    "name": "SP Activity",
-    "startTime": "2026-10-13T17:00:00Z",
-    "endTime": "2026-10-13T21:00:00Z",
-    "startDate": "2026-10-13",
-    "endDate": "2026-10-13",
-    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "432MHz"
-  },
-  {
-    "name": "RSGB Autumn",
-    "startTime": "2026-10-14T19:00:00Z",
-    "endTime": "2026-10-14T20:30:00Z",
-    "startDate": "2026-10-14",
-    "endDate": "2026-10-14",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml",
-    "mode": "Digi",
-    "bands": "80m"
-  },
-  {
-    "name": "NRAU Activity",
-    "startTime": "2026-10-15T17:00:00Z",
-    "endTime": "2026-10-15T21:00:00Z",
-    "startDate": "2026-10-15",
-    "endDate": "2026-10-15",
-    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
-    "mode": "alle",
-    "bands": "70MHz"
-  },
-  {
-    "name": "DARC Ausbildungscontest",
-    "startTime": "2026-10-17T12:00:00Z",
-    "endTime": "2026-10-17T14:29:00Z",
-    "startDate": "2026-10-17",
-    "endDate": "2026-10-17",
-    "infoUrl": "https://www.darc.de/der-club/referate/conteste/ausbildungscontest/ac-ausschreibung/",
-    "mode": "CW, SSB",
-    "bands": "80, 40m"
-  },
-  {
-    "name": "Bayern-Ost Contest",
-    "startTime": "2026-10-18T07:00:00Z",
-    "endTime": "2026-10-18T10:00:00Z",
-    "startDate": "2026-10-18",
-    "endDate": "2026-10-18",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/distrikte/u/Contest/BOC-Regeln_2025.pdf",
-    "mode": "CW/SSB",
-    "bands": "2m/70cm"
-  },
-  {
-    "name": "DARC RTTY-Kurzcontest",
-    "startTime": "2026-10-13T18:00:00Z",
-    "endTime": "2026-10-13T19:29:00Z",
-    "startDate": "2026-10-13",
-    "endDate": "2026-10-13",
-    "infoUrl": "https://www.darc.de/der-club/referate/conteste/rtty-kurz/rtty-rules/",
-    "mode": "RTTY",
-    "bands": "80/40m"
-  },
-  {
-    "name": "SP Activity",
-    "startTime": "2026-10-15T17:00:00Z",
-    "endTime": "2026-10-15T21:00:00Z",
-    "startDate": "2026-10-15",
-    "endDate": "2026-10-15",
-    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "70MHz"
-  },
-  {
-    "name": "Worked All Germany Contest",
-    "startTime": "2026-10-17T15:00:00Z",
-    "endTime": "2026-10-18T14:59:00Z",
-    "startDate": "2026-10-17",
-    "endDate": "2026-10-18",
-    "infoUrl": "https://www.darc.de/der-club/referate/conteste/wag-contest/wag/",
-    "mode": "CW/SSB",
-    "bands": "80 - 10m"
-  },
-  {
-    "name": "RSGB Activity",
-    "startTime": "2026-10-13T19:00:00Z",
-    "endTime": "2026-10-13T21:30:00Z",
-    "startDate": "2026-10-13",
-    "endDate": "2026-10-13",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=2mukac",
-    "mode": "alle",
-    "bands": "432MHz"
-  },
-  {
-    "name": "RSGB Activity",
-    "startTime": "2026-10-15T19:00:00Z",
-    "endTime": "2026-10-15T21:30:00Z",
-    "startDate": "2026-10-15",
-    "endDate": "2026-10-15",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=4mukac",
-    "mode": "alle",
-    "bands": "70MHz"
-  },
-  {
-    "name": "Stew Perry Topband",
-    "startTime": "2026-10-17T15:00:00Z",
-    "endTime": "2026-10-18T15:00:00Z",
-    "startDate": "2026-10-17",
-    "endDate": "2026-10-18",
-    "infoUrl": "https://www.darc.de/der-club/referate/conteste/darc-contestkalender/regeln/stewperry/",
-    "mode": "160m",
-    "bands": "CW"
-  },
-  {
-    "name": "TTC-SPCWC",
-    "startTime": "2026-10-13T19:30:00Z",
-    "endTime": "2026-10-13T20:29:00Z",
-    "startDate": "2026-10-13",
-    "endDate": "2026-10-13",
-    "infoUrl": "https://spcwc.pl/ttc/rules/en",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "9A Activity Contest",
-    "startTime": "2026-10-18T07:00:00Z",
-    "endTime": "2026-10-18T12:00:00Z",
-    "startDate": "2026-10-18",
-    "endDate": "2026-10-18",
-    "infoUrl": "https://hrvhf.net/index.php/9a-activity-contest",
-    "mode": "alle",
-    "bands": "6m - Laser"
-  },
-  {
-    "name": "S5 Activity",
-    "startTime": "2026-10-18T07:00:00Z",
-    "endTime": "2026-10-18T12:59:00Z",
-    "startDate": "2026-10-18",
-    "endDate": "2026-10-18",
-    "infoUrl": "http://zrsmaraton.hamradio.si/ZRS-maraton-2021.pdf",
-    "mode": "CW/SSB",
-    "bands": "50MHz and up"
-  },
-  {
-    "name": "ON Contest",
-    "startTime": "2026-10-18T07:00:00Z",
-    "endTime": "2026-10-18T10:00:00Z",
-    "startDate": "2026-10-18",
-    "endDate": "2026-10-18",
-    "infoUrl": "https://www.uba.be/en/hf/contest-rules/on-contest",
-    "mode": "144",
-    "bands": "CW/SSB"
-  },
-  {
-    "name": "GMA Contest",
-    "startTime": "2026-10-18T08:00:00Z",
-    "endTime": "2026-10-18T12:00:00Z",
-    "startDate": "2026-10-18",
-    "endDate": "2026-10-18",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/GMAC_Rules.pdf",
-    "mode": "alle",
-    "bands": "144MHz"
-  },
-  {
-    "name": "OK Activity Contest",
-    "startTime": "2026-10-18T08:00:00Z",
-    "endTime": "2026-10-18T11:00:00Z",
-    "startDate": "2026-10-18",
-    "endDate": "2026-10-18",
-    "infoUrl": "http://www.ok1kpa.com/pa/rules.pdf",
-    "mode": "CW/SSB",
-    "bands": "144-10G"
-  },
-  {
-    "name": "DUR-GHz-Aktivität",
-    "startTime": "2026-10-18T08:00:00Z",
-    "endTime": "2026-10-18T12:00:00Z",
-    "startDate": "2026-10-18",
-    "endDate": "2026-10-18",
-    "infoUrl": "https://dl0tud.tu-dresden.de/wordpress/index.php/dur/",
-    "mode": "CW/SSB/FM",
-    "bands": ">1GHz"
-  },
-  {
-    "name": "RSGB 50MHz AFS Contest",
-    "startTime": "2026-10-18T09:00:00Z",
-    "endTime": "2026-10-18T13:00:00Z",
-    "startDate": "2026-10-18",
-    "endDate": "2026-10-18",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=2nd50MHz",
-    "mode": "50",
-    "bands": "alle"
-  },
-  {
-    "name": "Sunday Race",
-    "startTime": "2026-10-18T17:30:00Z",
-    "endTime": "2026-10-18T18:00:00Z",
-    "startDate": "2026-10-18",
-    "endDate": "2026-10-18",
-    "infoUrl": "https://nedtest.cz/index_en.html",
-    "mode": "CW",
-    "bands": "80m"
-  },
-  {
-    "name": "OK1WC Memorial",
-    "startTime": "2026-10-19T16:30:00Z",
-    "endTime": "2026-10-19T17:29:00Z",
-    "startDate": "2026-10-19",
-    "endDate": "2026-10-19",
-    "infoUrl": "https://memorial-ok1wc.cz/index.php?page=rules2l",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "NRAU Activity",
-    "startTime": "2026-10-20T17:00:00Z",
-    "endTime": "2026-10-20T21:00:00Z",
-    "startDate": "2026-10-20",
-    "endDate": "2026-10-20",
-    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
-    "mode": "alle",
-    "bands": "1,3GHz"
-  },
-  {
-    "name": "FT8 Activity",
-    "startTime": "2026-10-21T17:00:00Z",
-    "endTime": "2026-10-21T21:00:00Z",
-    "startDate": "2026-10-21",
-    "endDate": "2026-10-21",
-    "infoUrl": "https://ft8activity.eu/rules/",
-    "mode": "FT8",
-    "bands": "1296MHz"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-10-22T07:00:00Z",
-    "endTime": "2026-10-22T08:00:00Z",
-    "startDate": "2026-10-22",
-    "endDate": "2026-10-22",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "WWDX Contest SSB",
-    "startTime": "2026-10-24T00:00:00Z",
-    "endTime": "2026-10-25T24:00:00Z",
-    "startDate": "2026-10-24",
-    "endDate": "2026-10-25",
-    "infoUrl": "https://cqww.com/rules.htm",
-    "mode": "SSB",
-    "bands": "160-10m"
-  },
-  {
-    "name": "SP Activity",
-    "startTime": "2026-10-20T17:00:00Z",
-    "endTime": "2026-10-20T21:00:00Z",
-    "startDate": "2026-10-20",
-    "endDate": "2026-10-20",
-    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "1,3GHz"
-  },
-  {
-    "name": "Ruhr-Aktivität",
-    "startTime": "2026-10-21T17:00:00Z",
-    "endTime": "2026-10-21T19:00:00Z",
-    "startDate": "2026-10-21",
-    "endDate": "2026-10-21",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Ruhrgebietsaktivit%C3%A4t_UKW.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "144/432MHz"
-  },
-  {
-    "name": "RSGB Autumn",
-    "startTime": "2026-10-22T19:00:00Z",
-    "endTime": "2026-10-22T20:30:00Z",
-    "startDate": "2026-10-22",
-    "endDate": "2026-10-22",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml",
-    "mode": "SSB",
-    "bands": "80m"
-  },
-  {
-    "name": "Sunday Race",
-    "startTime": "2026-10-25T15:00:00Z",
-    "endTime": "2026-10-25T15:30:00Z",
-    "startDate": "2026-10-25",
-    "endDate": "2026-10-25",
-    "infoUrl": "https://nedtest.cz/index_en.html",
-    "mode": "CW",
-    "bands": "80m"
-  },
-  {
-    "name": "RSGB Activity",
-    "startTime": "2026-10-20T19:00:00Z",
-    "endTime": "2026-10-20T21:30:00Z",
-    "startDate": "2026-10-20",
-    "endDate": "2026-10-20",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=uhfukac",
-    "mode": "alle",
-    "bands": "1,3GHz"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-10-21T19:00:00Z",
-    "endTime": "2026-10-21T20:00:00Z",
-    "startDate": "2026-10-21",
-    "endDate": "2026-10-21",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "TTC-SPCWC",
-    "startTime": "2026-10-20T19:30:00Z",
-    "endTime": "2026-10-20T20:29:00Z",
-    "startDate": "2026-10-20",
-    "endDate": "2026-10-20",
-    "infoUrl": "https://spcwc.pl/ttc/rules/en",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "AGCW Bug",
-    "startTime": "2026-10-21T19:00:00Z",
-    "endTime": "2026-10-21T20:30:00Z",
-    "startDate": "2026-10-21",
-    "endDate": "2026-10-21",
-    "infoUrl": "https://www.agcw.de/contest/sta/",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "OK1WC Memorial",
-    "startTime": "2026-10-26T16:30:00Z",
-    "endTime": "2026-10-26T17:29:00Z",
-    "startDate": "2026-10-26",
-    "endDate": "2026-10-26",
-    "infoUrl": "https://memorial-ok1wc.cz/index.php?page=rules2l",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "NRAU Activity",
-    "startTime": "2026-10-27T18:00:00Z",
-    "endTime": "2026-10-27T22:00:00Z",
-    "startDate": "2026-10-27",
-    "endDate": "2026-10-27",
-    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
-    "mode": "alle",
-    "bands": "µW"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-10-28T19:00:00Z",
-    "endTime": "2026-10-28T20:00:00Z",
-    "startDate": "2026-10-28",
-    "endDate": "2026-10-28",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-10-29T07:00:00Z",
-    "endTime": "2026-10-29T08:00:00Z",
-    "startDate": "2026-10-29",
-    "endDate": "2026-10-29",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "Russian Multimode Contest",
-    "startTime": "2026-10-31T12:00:00Z",
-    "endTime": "2026-11-01T11:59:00Z",
-    "startDate": "2026-10-31",
-    "endDate": "2026-11-01",
-    "infoUrl": "https://www.rdrclub.ru/russian-ww-multimode-contest/159-rus-ww-multimode-contest",
-    "mode": "alle",
-    "bands": "160-10m"
-  },
-  {
-    "name": "RSGB FT4 Contest",
-    "startTime": "2026-10-26T20:00:00Z",
-    "endTime": "2026-10-26T22:00:00Z",
-    "startDate": "2026-10-26",
-    "endDate": "2026-10-26",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml",
-    "mode": "FT4",
-    "bands": "80 - 10m"
-  },
-  {
-    "name": "SP Activity",
-    "startTime": "2026-10-27T17:00:00Z",
-    "endTime": "2026-10-27T21:00:00Z",
-    "startDate": "2026-10-27",
-    "endDate": "2026-10-27",
-    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "µW"
-  },
-  {
-    "name": "UKEI DX Contest",
-    "startTime": "2026-10-31T12:00:00Z",
-    "endTime": "2026-11-01T12:00:00Z",
-    "startDate": "2026-10-31",
-    "endDate": "2026-11-01",
-    "infoUrl": "https://www.ukeicc.com/dx-contest-rules.php",
-    "mode": "SSB",
-    "bands": "80 - 10m"
-  },
-  {
-    "name": "RSGB Activity",
-    "startTime": "2026-10-27T19:30:00Z",
-    "endTime": "2026-10-27T22:30:00Z",
-    "startDate": "2026-10-27",
-    "endDate": "2026-10-27",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=shfukac",
-    "mode": "alle",
-    "bands": "µW"
-  },
-  {
-    "name": "TTC-SPCWC",
-    "startTime": "2026-10-27T19:30:00Z",
-    "endTime": "2026-10-27T20:29:00Z",
-    "startDate": "2026-10-27",
-    "endDate": "2026-10-27",
-    "infoUrl": "https://spcwc.pl/ttc/rules/en",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "SK Memorial",
-    "startTime": "2026-11-01T06:00:00Z",
-    "endTime": "2026-11-01T08:59:00Z",
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-01",
-    "infoUrl": "https://skmc.hu/en/rules",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "Holzhammer CT",
-    "startTime": "2026-11-01T07:00:00Z",
-    "endTime": "2026-11-01T12:00:00Z",
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-01",
-    "infoUrl": "http://www.ov-g22.de/html/hh-contest.html",
-    "mode": "alle",
-    "bands": "80/2/70"
-  },
-  {
-    "name": "HSC-CW Contest",
-    "startTime": "2026-11-01T14:00:00Z",
-    "endTime": "2026-11-01T17:00:00Z",
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-01",
-    "infoUrl": "https://hsc.lima-city.de/de/konteste.html",
-    "mode": "80m - 10m",
-    "bands": null
-  },
-  {
-    "name": "Sunday Race",
-    "startTime": "2026-11-01T15:00:00Z",
-    "endTime": "2026-11-01T15:30:00Z",
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-01",
-    "infoUrl": "https://nedtest.cz/index_en.html",
-    "mode": "CW",
-    "bands": "80m"
-  },
-  {
-    "name": "OK1WC Memorial",
-    "startTime": "2026-11-02T16:30:00Z",
-    "endTime": "2026-11-02T17:29:00Z",
-    "startDate": "2026-11-02",
-    "endDate": "2026-11-02",
-    "infoUrl": "https://memorial-ok1wc.cz/index.php?page=rules2l",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "Westfalen Nord",
-    "startTime": "2026-11-03T18:00:00Z",
-    "endTime": "2026-11-03T20:00:00Z",
-    "startDate": "2026-11-03",
-    "endDate": "2026-11-03",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/distrikte/n/Vorstand_Referenten/Funkbetrieb/WNA_Ausschreibung_2026.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "144/432MHz"
-  },
-  {
-    "name": "FT8 Activity",
-    "startTime": "2026-11-04T17:00:00Z",
-    "endTime": "2026-11-04T21:00:00Z",
-    "startDate": "2026-11-04",
-    "endDate": "2026-11-04",
-    "infoUrl": "https://ft8activity.eu/rules/",
-    "mode": "FT8",
-    "bands": "144MHz"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-11-05T07:00:00Z",
-    "endTime": "2026-11-05T08:00:00Z",
-    "startDate": "2026-11-05",
-    "endDate": "2026-11-05",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "IARU-R1 MM CW Contest",
-    "startTime": "2026-11-07T14:00:00Z",
-    "endTime": "2026-11-08T13:59:00Z",
-    "startDate": "2026-11-07",
-    "endDate": "2026-11-08",
-    "infoUrl": "https://www.darc.de/der-club/referate/conteste/ukw-conteste-start/tnukwcontest0/tnukwcontest006/",
-    "mode": "144",
-    "bands": "CW"
-  },
-  {
-    "name": "RSGB Autumn",
-    "startTime": "2026-11-02T20:00:00Z",
-    "endTime": "2026-11-02T21:30:00Z",
-    "startDate": "2026-11-02",
-    "endDate": "2026-11-02",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml",
-    "mode": "Digi",
-    "bands": "80m"
-  },
-  {
-    "name": "GMA Contest",
-    "startTime": "2026-11-03T18:00:00Z",
-    "endTime": "2026-11-03T22:00:00Z",
-    "startDate": "2026-11-03",
-    "endDate": "2026-11-03",
-    "infoUrl": "https://www.cqgma.org/doc/GMAC_Rules.pdf",
-    "mode": "alle",
-    "bands": "144MHz"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-11-04T19:00:00Z",
-    "endTime": "2026-11-04T20:00:00Z",
-    "startDate": "2026-11-04",
-    "endDate": "2026-11-04",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "FIRAC Contest",
-    "startTime": "2026-11-08T07:00:00Z",
-    "endTime": "2026-11-08T17:00:00Z",
-    "startDate": "2026-11-08",
-    "endDate": "2026-11-08",
-    "infoUrl": "http://www.firac.de/FIRAC_HF_CONTEST_D.pdf",
-    "mode": "SSB",
-    "bands": "80m - 10m"
-  },
-  {
-    "name": "NRAU Activity",
-    "startTime": "2026-11-03T18:00:00Z",
-    "endTime": "2026-11-03T22:00:00Z",
-    "startDate": "2026-11-03",
-    "endDate": "2026-11-03",
-    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
-    "mode": "alle",
-    "bands": "144MHz"
-  },
-  {
-    "name": "50. IPA Radio Club Contest",
-    "startTime": "2026-11-07T06:00:00Z",
-    "endTime": "2026-11-07T18:00:00Z",
-    "startDate": "2026-11-07",
-    "endDate": "2026-11-07",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/IPARC_23.pdf",
-    "mode": "CW",
-    "bands": "80 - 10m"
-  },
-  {
-    "name": "50. IPA Radio Club Contest",
-    "startTime": "2026-11-08T06:00:00Z",
-    "endTime": "2026-11-08T18:00:00Z",
-    "startDate": "2026-11-08",
-    "endDate": "2026-11-08",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/IPARC_23.pdf",
-    "mode": "SSB",
-    "bands": "80 - 10m"
-  },
-  {
-    "name": "SP Activity",
-    "startTime": "2026-11-03T18:00:00Z",
-    "endTime": "2026-11-03T22:00:00Z",
-    "startDate": "2026-11-03",
-    "endDate": "2026-11-03",
-    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "144MHz"
-  },
-  {
-    "name": "Sunday Race",
-    "startTime": "2026-11-08T15:00:00Z",
-    "endTime": "2026-11-08T15:30:00Z",
-    "startDate": "2026-11-08",
-    "endDate": "2026-11-08",
-    "infoUrl": "https://nedtest.cz/index_en.html",
-    "mode": "CW",
-    "bands": "80m"
-  },
-  {
-    "name": "TTC-SPCWC",
-    "startTime": "2026-11-03T19:30:00Z",
-    "endTime": "2026-11-03T20:29:00Z",
-    "startDate": "2026-11-03",
-    "endDate": "2026-11-03",
-    "infoUrl": "https://spcwc.pl/ttc/rules/en",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "RSGB Activity",
-    "startTime": "2026-11-03T20:00:00Z",
-    "endTime": "2026-11-03T22:30:00Z",
-    "startDate": "2026-11-03",
-    "endDate": "2026-11-03",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=2mukac",
-    "mode": "alle",
-    "bands": "144MHz"
-  },
-  {
-    "name": "OK1WC Memorial",
-    "startTime": "2026-11-09T16:30:00Z",
-    "endTime": "2026-11-09T17:29:00Z",
-    "startDate": "2026-11-09",
-    "endDate": "2026-11-09",
-    "infoUrl": "https://memorial-ok1wc.cz/index.php?page=rules2l",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "Westfalen Süd",
-    "startTime": "2026-11-10T18:00:00Z",
-    "endTime": "2026-11-10T20:00:00Z",
-    "startDate": "2026-11-10",
-    "endDate": "2026-11-10",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "144/432MHz"
-  },
-  {
-    "name": "FT8 Activity",
-    "startTime": "2026-11-11T17:00:00Z",
-    "endTime": "2026-11-11T21:00:00Z",
-    "startDate": "2026-11-11",
-    "endDate": "2026-11-11",
-    "infoUrl": "https://ft8activity.eu/rules/",
-    "mode": "FT8",
-    "bands": "432MHz"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-11-12T07:00:00Z",
-    "endTime": "2026-11-12T08:00:00Z",
-    "startDate": "2026-11-12",
-    "endDate": "2026-11-12",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "WAE DX Contest RTTY",
-    "startTime": "2026-11-14T00:00:00Z",
-    "endTime": "2026-11-15T23:59:00Z",
-    "startDate": "2026-11-14",
-    "endDate": "2026-11-15",
-    "infoUrl": "https://www.darc.de/der-club/referate/conteste/wae-dx-contest/regeln/",
-    "mode": "80 - 10m",
-    "bands": "CMO/KW"
-  },
-  {
-    "name": "NRAU Activity",
-    "startTime": "2026-11-10T18:00:00Z",
-    "endTime": "2026-11-10T22:00:00Z",
-    "startDate": "2026-11-10",
-    "endDate": "2026-11-10",
-    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
-    "mode": "alle",
-    "bands": "432MHz"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-11-11T19:00:00Z",
-    "endTime": "2026-11-11T20:00:00Z",
-    "startDate": "2026-11-11",
-    "endDate": "2026-11-11",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "NRAU Activity",
-    "startTime": "2026-11-12T18:00:00Z",
-    "endTime": "2026-11-12T22:00:00Z",
-    "startDate": "2026-11-12",
-    "endDate": "2026-11-12",
-    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
-    "mode": "alle",
-    "bands": "50MHz"
-  },
-  {
-    "name": "Japan DX Contest",
-    "startTime": "2026-11-14T07:00:00Z",
-    "endTime": "2026-11-15T13:00:00Z",
-    "startDate": "2026-11-14",
-    "endDate": "2026-11-15",
-    "infoUrl": "https://jidx.org/jidxrule-e.html",
-    "mode": "SSB",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "SP Activity",
-    "startTime": "2026-11-10T18:00:00Z",
-    "endTime": "2026-11-10T22:00:00Z",
-    "startDate": "2026-11-10",
-    "endDate": "2026-11-10",
-    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
-    "mode": "CW/SSB/FM",
-    "bands": "432MHz"
-  },
-  {
-    "name": "RSGB Autumn",
-    "startTime": "2026-11-11T20:00:00Z",
-    "endTime": "2026-11-11T21:30:00Z",
-    "startDate": "2026-11-11",
-    "endDate": "2026-11-11",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml",
-    "mode": "SSB",
-    "bands": "80m"
-  },
-  {
-    "name": "SP Activity",
-    "startTime": "2026-11-12T18:00:00Z",
-    "endTime": "2026-11-12T22:00:00Z",
-    "startDate": "2026-11-12",
-    "endDate": "2026-11-12",
-    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "50MHz"
-  },
-  {
-    "name": "OK/OM DX CW Contest",
-    "startTime": "2026-11-14T12:00:00Z",
-    "endTime": "2026-11-15T11:59:00Z",
-    "startDate": "2026-11-14",
-    "endDate": "2026-11-15",
-    "infoUrl": "http://okomdx.crk.cz/index.php?page=CW-rules-english",
-    "mode": "CW",
-    "bands": "160-10m"
-  },
-  {
-    "name": "DARC FT4 Contest",
-    "startTime": "2026-11-10T19:00:00Z",
-    "endTime": "2026-11-10T20:29:00Z",
-    "startDate": "2026-11-10",
-    "endDate": "2026-11-10",
-    "infoUrl": "https://www.darc.de/der-club/referate/conteste/ft4-contest/ft4-rules/",
-    "mode": "FT4",
-    "bands": "80m,40m"
-  },
-  {
-    "name": "RSGB Activity",
-    "startTime": "2026-11-12T20:00:00Z",
-    "endTime": "2026-11-12T22:30:00Z",
-    "startDate": "2026-11-12",
-    "endDate": "2026-11-12",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=6mukac",
-    "mode": "alle",
-    "bands": "50MHz"
-  },
-  {
-    "name": "Aktivitätswochenende Schleswig-Holstein",
-    "startTime": "2026-11-14T16:00:00Z",
-    "endTime": "2026-11-14T19:00:00Z",
-    "startDate": "2026-11-14",
-    "endDate": "2026-11-14",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/distrikte/m/Funkbetrieb/SH-Aktivitaet2026-Ausschreibung.pdf",
-    "mode": "CW. SSB",
-    "bands": "2m/70cm"
-  },
-  {
-    "name": "Aktivitätswochenende Schleswig-Holstein",
-    "startTime": "2026-11-15T06:00:00Z",
-    "endTime": "2026-11-15T15:00:00Z",
-    "startDate": "2026-11-15",
-    "endDate": "2026-11-15",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/distrikte/m/Funkbetrieb/SH-Aktivitaet2026-Ausschreibung.pdf",
-    "mode": "CW. SSB",
-    "bands": "80/40"
-  },
-  {
-    "name": "TTC-SPCWC",
-    "startTime": "2026-11-10T19:30:00Z",
-    "endTime": "2026-11-10T20:29:00Z",
-    "startDate": "2026-11-10",
-    "endDate": "2026-11-10",
-    "infoUrl": "https://spcwc.pl/ttc/rules/en",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "OE Aktivitätstag",
-    "startTime": "2026-11-15T07:00:00Z",
-    "endTime": "2026-11-15T13:00:00Z",
-    "startDate": "2026-11-15",
-    "endDate": "2026-11-15",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Aktivitaetskontest-Adaption-der-Kontestregeln-ab-2022.pdf",
-    "mode": "alle",
-    "bands": "50Mhz and up"
-  },
-  {
-    "name": "RSGB Activity",
-    "startTime": "2026-11-10T20:00:00Z",
-    "endTime": "2026-11-10T22:30:00Z",
-    "startDate": "2026-11-10",
-    "endDate": "2026-11-10",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=70cmsukac",
-    "mode": "alle",
-    "bands": "432MHz"
-  },
-  {
-    "name": "GMA Contest",
-    "startTime": "2026-11-15T08:00:00Z",
-    "endTime": "2026-11-15T12:00:00Z",
-    "startDate": "2026-11-15",
-    "endDate": "2026-11-15",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/GMAC_Rules.pdf",
-    "mode": "alle",
-    "bands": "144MHz"
-  },
-  {
-    "name": "OK Activity Contest",
-    "startTime": "2026-11-15T08:00:00Z",
-    "endTime": "2026-11-15T11:00:00Z",
-    "startDate": "2026-11-15",
-    "endDate": "2026-11-15",
-    "infoUrl": "http://www.ok1kpa.com/pa/rules.pdf",
-    "mode": "CW/SSB",
-    "bands": "144-10G"
-  },
-  {
-    "name": "DUR-GHz-Aktivität",
-    "startTime": "2026-11-15T08:00:00Z",
-    "endTime": "2026-11-15T12:00:00Z",
-    "startDate": "2026-11-15",
-    "endDate": "2026-11-15",
-    "infoUrl": "https://dl0tud.tu-dresden.de/wordpress/index.php/dur/",
-    "mode": "CW/SSB/FM",
-    "bands": ">1GHz"
-  },
-  {
-    "name": "HOT-Party",
-    "startTime": "2026-11-15T13:00:00Z",
-    "endTime": "2026-11-15T17:00:00Z",
-    "startDate": "2026-11-15",
-    "endDate": "2026-11-15",
-    "infoUrl": "http://www.qrpcc.de/contestrules/hotr-d.html",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "Sunday Race",
-    "startTime": "2026-11-15T15:00:00Z",
-    "endTime": "2026-11-15T15:30:00Z",
-    "startDate": "2026-11-15",
-    "endDate": "2026-11-15",
-    "infoUrl": "https://nedtest.cz/index_en.html",
-    "mode": "CW",
-    "bands": "80m"
-  },
-  {
-    "name": "OK1WC Memorial",
-    "startTime": "2026-11-16T16:30:00Z",
-    "endTime": "2026-11-16T17:29:00Z",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
-    "infoUrl": "https://memorial-ok1wc.cz/index.php?page=rules2l",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "NRAU Activity",
-    "startTime": "2026-11-17T18:00:00Z",
-    "endTime": "2026-11-17T22:00:00Z",
-    "startDate": "2026-11-17",
-    "endDate": "2026-11-17",
-    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
-    "mode": "alle",
-    "bands": "1,3GHz"
-  },
-  {
-    "name": "FT8 Activity",
-    "startTime": "2026-11-18T17:00:00Z",
-    "endTime": "2026-11-18T21:00:00Z",
-    "startDate": "2026-11-18",
-    "endDate": "2026-11-18",
-    "infoUrl": "https://ft8activity.eu/rules/",
-    "mode": "FT8",
-    "bands": "1296MHz"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-11-19T07:00:00Z",
-    "endTime": "2026-11-19T08:00:00Z",
-    "startDate": "2026-11-19",
-    "endDate": "2026-11-19",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "LZ DX Contest",
-    "startTime": "2026-11-21T12:00:00Z",
-    "endTime": "2026-11-22T12:00:00Z",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-22",
-    "infoUrl": "https://lzdx.bfra.bg/rulesen.html",
-    "mode": "CW/SSB",
-    "bands": "80 - 10m"
-  },
-  {
-    "name": "RSGB FT4 Contest",
-    "startTime": "2026-11-16T20:00:00Z",
-    "endTime": "2026-11-16T22:00:00Z",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml",
-    "mode": "FT4",
-    "bands": "80 - 10m"
-  },
-  {
-    "name": "SP Activity",
-    "startTime": "2026-11-17T18:00:00Z",
-    "endTime": "2026-11-17T22:00:00Z",
-    "startDate": "2026-11-17",
-    "endDate": "2026-11-17",
-    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "1,3GHz"
-  },
-  {
-    "name": "Ruhr-Aktivität",
-    "startTime": "2026-11-18T18:00:00Z",
-    "endTime": "2026-11-18T20:00:00Z",
-    "startDate": "2026-11-18",
-    "endDate": "2026-11-18",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Ruhrgebietsaktivit%C3%A4t_UKW.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "144/432MHz"
-  },
-  {
-    "name": "NRAU Activity",
-    "startTime": "2026-11-19T18:00:00Z",
-    "endTime": "2026-11-19T22:00:00Z",
-    "startDate": "2026-11-19",
-    "endDate": "2026-11-19",
-    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
-    "mode": "alle",
-    "bands": "70MHz"
-  },
-  {
-    "name": "EPC QSO-Party",
-    "startTime": "2026-11-21T12:00:00Z",
-    "endTime": "2026-11-22T12:00:00Z",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-22",
-    "infoUrl": "https://epcqso.com/contest-rules/",
-    "mode": "PSK63",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "DARC HELL-Kurzcontest",
-    "startTime": "2026-11-17T18:00:00Z",
-    "endTime": "2026-11-17T18:59:00Z",
-    "startDate": "2026-11-17",
-    "endDate": "2026-11-17",
-    "infoUrl": "https://www.darc.de/der-club/referate/conteste/hell-kurz/hell-kurz-regeln/",
-    "mode": "HELL",
-    "bands": "80m,40m"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-11-18T19:00:00Z",
-    "endTime": "2026-11-18T20:00:00Z",
-    "startDate": "2026-11-18",
-    "endDate": "2026-11-18",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "SP Activity",
-    "startTime": "2026-11-19T18:00:00Z",
-    "endTime": "2026-11-19T22:00:00Z",
-    "startDate": "2026-11-19",
-    "endDate": "2026-11-19",
-    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "70MHz"
-  },
-  {
-    "name": "Köln-Aachen",
-    "startTime": "2026-11-21T15:30:00Z",
-    "endTime": "2026-11-21T20:30:00Z",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-21",
-    "infoUrl": "https://www.darc.de/der-club/distrikte/g/koeln-aachen-contest/?utm_source=chatgpt.com",
-    "mode": "CW/SSB",
-    "bands": "2m/70cm"
-  },
-  {
-    "name": "Köln-Aachen",
-    "startTime": "2026-11-22T08:30:00Z",
-    "endTime": "2026-11-22T16:30:00Z",
-    "startDate": "2026-11-22",
-    "endDate": "2026-11-22",
-    "infoUrl": "https://www.darc.de/der-club/distrikte/g/koeln-aachen-contest/?utm_source=chatgpt.com",
-    "mode": "CW/SSB",
-    "bands": "10/80m"
-  },
-  {
-    "name": "TTC-SPCWC",
-    "startTime": "2026-11-17T19:30:00Z",
-    "endTime": "2026-11-17T20:29:00Z",
-    "startDate": "2026-11-17",
-    "endDate": "2026-11-17",
-    "infoUrl": "https://spcwc.pl/ttc/rules/en",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "RSGB Activity",
-    "startTime": "2026-11-19T20:00:00Z",
-    "endTime": "2026-11-19T22:30:00Z",
-    "startDate": "2026-11-19",
-    "endDate": "2026-11-19",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=4mukac",
-    "mode": "alle",
-    "bands": "70MHz"
-  },
-  {
-    "name": "OE 160M Contest",
-    "startTime": "2026-11-21T16:00:00Z",
-    "endTime": "2026-11-21T23:59:00Z",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-21",
-    "infoUrl": "https://www.oevsv.at/export/shared/.content/.galleries/Downloads_Referate/HF-Referat-Downloads/Regeln_Aoec_160m_2025.pdf",
-    "mode": "CW",
-    "bands": "160m"
-  },
-  {
-    "name": "Sunday Race",
-    "startTime": "2026-11-22T15:00:00Z",
-    "endTime": "2026-11-22T15:30:00Z",
-    "startDate": "2026-11-22",
-    "endDate": "2026-11-22",
-    "infoUrl": "https://nedtest.cz/index_en.html",
-    "mode": "CW",
-    "bands": "80m"
-  },
-  {
-    "name": "RSGB Activity",
-    "startTime": "2026-11-17T20:00:00Z",
-    "endTime": "2026-11-17T22:30:00Z",
-    "startDate": "2026-11-17",
-    "endDate": "2026-11-17",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=uhfukac",
-    "mode": "alle",
-    "bands": "1,3GHz"
-  },
-  {
-    "name": "REF 160m",
-    "startTime": "2026-11-21T17:00:00Z",
-    "endTime": "2026-11-21T01:00:00Z",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-21",
-    "infoUrl": "https://concours.r-e-f.org/contest/a-propos/ref-160m-contest/",
-    "mode": "CW",
-    "bands": "160m"
-  },
-  {
-    "name": "RSGB 160m",
-    "startTime": "2026-11-21T19:00:00Z",
-    "endTime": "2026-11-21T23:00:00Z",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-21",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/r160m.shtml",
-    "mode": "CW",
-    "bands": "160"
-  },
-  {
-    "name": "OK1WC Memorial",
-    "startTime": "2026-11-23T16:30:00Z",
-    "endTime": "2026-11-23T17:29:00Z",
-    "startDate": "2026-11-23",
-    "endDate": "2026-11-23",
-    "infoUrl": "https://memorial-ok1wc.cz/index.php?page=rules2l",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "NRAU Activity",
-    "startTime": "2026-11-24T18:00:00Z",
-    "endTime": "2026-11-24T22:00:00Z",
-    "startDate": "2026-11-24",
-    "endDate": "2026-11-24",
-    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
-    "mode": "alle",
-    "bands": "µW"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-11-25T19:00:00Z",
-    "endTime": "2026-11-25T20:00:00Z",
-    "startDate": "2026-11-25",
-    "endDate": "2026-11-25",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "CWT Mini Contest",
-    "startTime": "2026-11-26T07:00:00Z",
-    "endTime": "2026-11-26T08:00:00Z",
-    "startDate": "2026-11-26",
-    "endDate": "2026-11-26",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
-  },
-  {
-    "name": "WWDX Contest CW",
-    "startTime": "2026-11-28T00:00:00Z",
-    "endTime": "2026-11-29T24:00:00Z",
-    "startDate": "2026-11-28",
-    "endDate": "2026-11-29",
-    "infoUrl": "https://cqww.com/rules.htm",
-    "mode": "CW",
-    "bands": "160-10m"
-  },
-  {
-    "name": "SP Activity",
-    "startTime": "2026-11-24T18:00:00Z",
-    "endTime": "2026-11-24T22:00:00Z",
-    "startDate": "2026-11-24",
-    "endDate": "2026-11-24",
-    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
-    "mode": "CW/SSB/FM",
-    "bands": "µW"
-  },
-  {
-    "name": "RSGB Autumn",
-    "startTime": "2026-11-26T20:00:00Z",
-    "endTime": "2026-11-26T21:30:00Z",
-    "startDate": "2026-11-26",
-    "endDate": "2026-11-26",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml",
-    "mode": "CW",
-    "bands": "80m"
-  },
-  {
-    "name": "Sunday Race",
-    "startTime": "2026-11-29T15:00:00Z",
-    "endTime": "2026-11-29T15:30:00Z",
-    "startDate": "2026-11-29",
-    "endDate": "2026-11-29",
-    "infoUrl": "https://nedtest.cz/index_en.html",
-    "mode": "CW",
-    "bands": "80m"
-  },
-  {
-    "name": "TTC-SPCWC",
-    "startTime": "2026-11-24T19:30:00Z",
-    "endTime": "2026-11-24T20:29:00Z",
-    "startDate": "2026-11-24",
-    "endDate": "2026-11-24",
-    "infoUrl": "https://spcwc.pl/ttc/rules/en",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
-    "name": "RSGB Activity",
-    "startTime": "2026-11-24T19:30:00Z",
-    "endTime": "2026-11-24T22:30:00Z",
-    "startDate": "2026-11-24",
-    "endDate": "2026-11-24",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=shfukac",
-    "mode": "alle",
-    "bands": "µW"
-  },
-  {
-    "name": "OK1WC Memorial",
-    "startTime": "2026-11-30T16:30:00Z",
-    "endTime": "2026-11-30T17:29:00Z",
-    "startDate": "2026-11-30",
-    "endDate": "2026-11-30",
-    "infoUrl": "https://memorial-ok1wc.cz/index.php?page=rules2l",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
     "name": "Westfalen Nord",
     "startTime": "2026-12-01T17:00:00Z",
     "endTime": "2026-12-01T19:00:00Z",
@@ -10300,6 +8620,796 @@
     "bands": "80/40m"
   },
   {
+    "name": "Russian Multimode Contest",
+    "startTime": "2026-10-31T12:00:00Z",
+    "endTime": "2026-11-01T11:59:00Z",
+    "startDate": "2026-10-31",
+    "endDate": "2026-11-01",
+    "infoUrl": "https://www.rdrclub.ru/russian-ww-multimode-contest/159-rus-ww-multimode-contest",
+    "mode": "alle",
+    "bands": "160-10m"
+  },
+  {
+    "name": "UKEI DX Contest",
+    "startTime": "2026-10-31T12:00:00Z",
+    "endTime": "2026-11-01T12:00:00Z",
+    "startDate": "2026-10-31",
+    "endDate": "2026-11-01",
+    "infoUrl": "https://www.ukeicc.com/dx-contest-rules.php",
+    "mode": "SSB",
+    "bands": "80 - 10m"
+  },
+  {
+    "name": "SK Memorial",
+    "startTime": "2026-11-01T06:00:00Z",
+    "endTime": "2026-11-01T08:59:00Z",
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-01",
+    "infoUrl": "https://skmc.hu/en/rules",
+    "mode": "CW",
+    "bands": "80/40m"
+  },
+  {
+    "name": "Holzhammer CT",
+    "startTime": "2026-11-01T07:00:00Z",
+    "endTime": "2026-11-01T12:00:00Z",
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-01",
+    "infoUrl": "http://www.ov-g22.de/html/hh-contest.html",
+    "mode": "alle",
+    "bands": "80/2/70"
+  },
+  {
+    "name": "HSC-CW Contest",
+    "startTime": "2026-11-01T14:00:00Z",
+    "endTime": "2026-11-01T17:00:00Z",
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-01",
+    "infoUrl": "https://hsc.lima-city.de/de/konteste.html",
+    "mode": "80m - 10m",
+    "bands": null
+  },
+  {
+    "name": "Sunday Race",
+    "startTime": "2026-11-01T15:00:00Z",
+    "endTime": "2026-11-01T15:30:00Z",
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-01",
+    "infoUrl": "https://nedtest.cz/index_en.html",
+    "mode": "CW",
+    "bands": "80m"
+  },
+  {
+    "name": "OK1WC Memorial",
+    "startTime": "2026-11-02T16:30:00Z",
+    "endTime": "2026-11-02T17:29:00Z",
+    "startDate": "2026-11-02",
+    "endDate": "2026-11-02",
+    "infoUrl": "https://memorial-ok1wc.cz/index.php?page=rules2l",
+    "mode": "CW",
+    "bands": "80/40m"
+  },
+  {
+    "name": "Westfalen Nord",
+    "startTime": "2026-11-03T18:00:00Z",
+    "endTime": "2026-11-03T20:00:00Z",
+    "startDate": "2026-11-03",
+    "endDate": "2026-11-03",
+    "infoUrl": "https://www.darc.de/fileadmin/filemounts/distrikte/n/Vorstand_Referenten/Funkbetrieb/WNA_Ausschreibung_2026.pdf",
+    "mode": "CW/SSB/FM",
+    "bands": "144/432MHz"
+  },
+  {
+    "name": "FT8 Activity",
+    "startTime": "2026-11-04T17:00:00Z",
+    "endTime": "2026-11-04T21:00:00Z",
+    "startDate": "2026-11-04",
+    "endDate": "2026-11-04",
+    "infoUrl": "https://ft8activity.eu/rules/",
+    "mode": "FT8",
+    "bands": "144MHz"
+  },
+  {
+    "name": "CWT Mini Contest",
+    "startTime": "2026-11-05T07:00:00Z",
+    "endTime": "2026-11-05T08:00:00Z",
+    "startDate": "2026-11-05",
+    "endDate": "2026-11-05",
+    "infoUrl": "https://cwops.org/cwops-tests/",
+    "mode": "CW",
+    "bands": "160 - 10m"
+  },
+  {
+    "name": "IARU-R1 MM CW Contest",
+    "startTime": "2026-11-07T14:00:00Z",
+    "endTime": "2026-11-08T13:59:00Z",
+    "startDate": "2026-11-07",
+    "endDate": "2026-11-08",
+    "infoUrl": "https://www.darc.de/der-club/referate/conteste/ukw-conteste-start/tnukwcontest0/tnukwcontest006/",
+    "mode": "144",
+    "bands": "CW"
+  },
+  {
+    "name": "RSGB Autumn",
+    "startTime": "2026-11-02T20:00:00Z",
+    "endTime": "2026-11-02T21:30:00Z",
+    "startDate": "2026-11-02",
+    "endDate": "2026-11-02",
+    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml",
+    "mode": "Digi",
+    "bands": "80m"
+  },
+  {
+    "name": "GMA Contest",
+    "startTime": "2026-11-03T18:00:00Z",
+    "endTime": "2026-11-03T22:00:00Z",
+    "startDate": "2026-11-03",
+    "endDate": "2026-11-03",
+    "infoUrl": "https://www.cqgma.org/doc/GMAC_Rules.pdf",
+    "mode": "alle",
+    "bands": "144MHz"
+  },
+  {
+    "name": "CWT Mini Contest",
+    "startTime": "2026-11-04T19:00:00Z",
+    "endTime": "2026-11-04T20:00:00Z",
+    "startDate": "2026-11-04",
+    "endDate": "2026-11-04",
+    "infoUrl": "https://cwops.org/cwops-tests/",
+    "mode": "CW",
+    "bands": "160 - 10m"
+  },
+  {
+    "name": "FIRAC Contest",
+    "startTime": "2026-11-08T07:00:00Z",
+    "endTime": "2026-11-08T17:00:00Z",
+    "startDate": "2026-11-08",
+    "endDate": "2026-11-08",
+    "infoUrl": "http://www.firac.de/FIRAC_HF_CONTEST_D.pdf",
+    "mode": "SSB",
+    "bands": "80m - 10m"
+  },
+  {
+    "name": "NRAU Activity",
+    "startTime": "2026-11-03T18:00:00Z",
+    "endTime": "2026-11-03T22:00:00Z",
+    "startDate": "2026-11-03",
+    "endDate": "2026-11-03",
+    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
+    "mode": "alle",
+    "bands": "144MHz"
+  },
+  {
+    "name": "50. IPA Radio Club Contest",
+    "startTime": "2026-11-07T06:00:00Z",
+    "endTime": "2026-11-07T18:00:00Z",
+    "startDate": "2026-11-07",
+    "endDate": "2026-11-07",
+    "infoUrl": "https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/IPARC_23.pdf",
+    "mode": "CW",
+    "bands": "80 - 10m"
+  },
+  {
+    "name": "50. IPA Radio Club Contest",
+    "startTime": "2026-11-08T06:00:00Z",
+    "endTime": "2026-11-08T18:00:00Z",
+    "startDate": "2026-11-08",
+    "endDate": "2026-11-08",
+    "infoUrl": "https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/IPARC_23.pdf",
+    "mode": "SSB",
+    "bands": "80 - 10m"
+  },
+  {
+    "name": "SP Activity",
+    "startTime": "2026-11-03T18:00:00Z",
+    "endTime": "2026-11-03T22:00:00Z",
+    "startDate": "2026-11-03",
+    "endDate": "2026-11-03",
+    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
+    "mode": "CW/SSB/FM",
+    "bands": "144MHz"
+  },
+  {
+    "name": "Sunday Race",
+    "startTime": "2026-11-08T15:00:00Z",
+    "endTime": "2026-11-08T15:30:00Z",
+    "startDate": "2026-11-08",
+    "endDate": "2026-11-08",
+    "infoUrl": "https://nedtest.cz/index_en.html",
+    "mode": "CW",
+    "bands": "80m"
+  },
+  {
+    "name": "TTC-SPCWC",
+    "startTime": "2026-11-03T19:30:00Z",
+    "endTime": "2026-11-03T20:29:00Z",
+    "startDate": "2026-11-03",
+    "endDate": "2026-11-03",
+    "infoUrl": "https://spcwc.pl/ttc/rules/en",
+    "mode": "CW",
+    "bands": "80/40m"
+  },
+  {
+    "name": "RSGB Activity",
+    "startTime": "2026-11-03T20:00:00Z",
+    "endTime": "2026-11-03T22:30:00Z",
+    "startDate": "2026-11-03",
+    "endDate": "2026-11-03",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=2mukac",
+    "mode": "alle",
+    "bands": "144MHz"
+  },
+  {
+    "name": "OK1WC Memorial",
+    "startTime": "2026-11-09T16:30:00Z",
+    "endTime": "2026-11-09T17:29:00Z",
+    "startDate": "2026-11-09",
+    "endDate": "2026-11-09",
+    "infoUrl": "https://memorial-ok1wc.cz/index.php?page=rules2l",
+    "mode": "CW",
+    "bands": "80/40m"
+  },
+  {
+    "name": "Westfalen Süd",
+    "startTime": "2026-11-10T18:00:00Z",
+    "endTime": "2026-11-10T20:00:00Z",
+    "startDate": "2026-11-10",
+    "endDate": "2026-11-10",
+    "infoUrl": "https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf",
+    "mode": "CW/SSB/FM",
+    "bands": "144/432MHz"
+  },
+  {
+    "name": "FT8 Activity",
+    "startTime": "2026-11-11T17:00:00Z",
+    "endTime": "2026-11-11T21:00:00Z",
+    "startDate": "2026-11-11",
+    "endDate": "2026-11-11",
+    "infoUrl": "https://ft8activity.eu/rules/",
+    "mode": "FT8",
+    "bands": "432MHz"
+  },
+  {
+    "name": "CWT Mini Contest",
+    "startTime": "2026-11-12T07:00:00Z",
+    "endTime": "2026-11-12T08:00:00Z",
+    "startDate": "2026-11-12",
+    "endDate": "2026-11-12",
+    "infoUrl": "https://cwops.org/cwops-tests/",
+    "mode": "CW",
+    "bands": "160 - 10m"
+  },
+  {
+    "name": "WAE DX Contest RTTY",
+    "startTime": "2026-11-14T00:00:00Z",
+    "endTime": "2026-11-15T23:59:00Z",
+    "startDate": "2026-11-14",
+    "endDate": "2026-11-15",
+    "infoUrl": "https://www.darc.de/der-club/referate/conteste/wae-dx-contest/regeln/",
+    "mode": "80 - 10m",
+    "bands": "CMO/KW"
+  },
+  {
+    "name": "NRAU Activity",
+    "startTime": "2026-11-10T18:00:00Z",
+    "endTime": "2026-11-10T22:00:00Z",
+    "startDate": "2026-11-10",
+    "endDate": "2026-11-10",
+    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
+    "mode": "alle",
+    "bands": "432MHz"
+  },
+  {
+    "name": "CWT Mini Contest",
+    "startTime": "2026-11-11T19:00:00Z",
+    "endTime": "2026-11-11T20:00:00Z",
+    "startDate": "2026-11-11",
+    "endDate": "2026-11-11",
+    "infoUrl": "https://cwops.org/cwops-tests/",
+    "mode": "CW",
+    "bands": "160 - 10m"
+  },
+  {
+    "name": "NRAU Activity",
+    "startTime": "2026-11-12T18:00:00Z",
+    "endTime": "2026-11-12T22:00:00Z",
+    "startDate": "2026-11-12",
+    "endDate": "2026-11-12",
+    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
+    "mode": "alle",
+    "bands": "50MHz"
+  },
+  {
+    "name": "Japan DX Contest",
+    "startTime": "2026-11-14T07:00:00Z",
+    "endTime": "2026-11-15T13:00:00Z",
+    "startDate": "2026-11-14",
+    "endDate": "2026-11-15",
+    "infoUrl": "https://jidx.org/jidxrule-e.html",
+    "mode": "SSB",
+    "bands": "160 - 10m"
+  },
+  {
+    "name": "SP Activity",
+    "startTime": "2026-11-10T18:00:00Z",
+    "endTime": "2026-11-10T22:00:00Z",
+    "startDate": "2026-11-10",
+    "endDate": "2026-11-10",
+    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
+    "mode": "CW/SSB/FM",
+    "bands": "432MHz"
+  },
+  {
+    "name": "RSGB Autumn",
+    "startTime": "2026-11-11T20:00:00Z",
+    "endTime": "2026-11-11T21:30:00Z",
+    "startDate": "2026-11-11",
+    "endDate": "2026-11-11",
+    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml",
+    "mode": "SSB",
+    "bands": "80m"
+  },
+  {
+    "name": "SP Activity",
+    "startTime": "2026-11-12T18:00:00Z",
+    "endTime": "2026-11-12T22:00:00Z",
+    "startDate": "2026-11-12",
+    "endDate": "2026-11-12",
+    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
+    "mode": "CW/SSB/FM",
+    "bands": "50MHz"
+  },
+  {
+    "name": "OK/OM DX CW Contest",
+    "startTime": "2026-11-14T12:00:00Z",
+    "endTime": "2026-11-15T11:59:00Z",
+    "startDate": "2026-11-14",
+    "endDate": "2026-11-15",
+    "infoUrl": "http://okomdx.crk.cz/index.php?page=CW-rules-english",
+    "mode": "CW",
+    "bands": "160-10m"
+  },
+  {
+    "name": "DARC FT4 Contest",
+    "startTime": "2026-11-10T19:00:00Z",
+    "endTime": "2026-11-10T20:29:00Z",
+    "startDate": "2026-11-10",
+    "endDate": "2026-11-10",
+    "infoUrl": "https://www.darc.de/der-club/referate/conteste/ft4-contest/ft4-rules/",
+    "mode": "FT4",
+    "bands": "80m,40m"
+  },
+  {
+    "name": "RSGB Activity",
+    "startTime": "2026-11-12T20:00:00Z",
+    "endTime": "2026-11-12T22:30:00Z",
+    "startDate": "2026-11-12",
+    "endDate": "2026-11-12",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=6mukac",
+    "mode": "alle",
+    "bands": "50MHz"
+  },
+  {
+    "name": "Aktivitätswochenende Schleswig-Holstein",
+    "startTime": "2026-11-14T16:00:00Z",
+    "endTime": "2026-11-14T19:00:00Z",
+    "startDate": "2026-11-14",
+    "endDate": "2026-11-14",
+    "infoUrl": "https://www.darc.de/fileadmin/filemounts/distrikte/m/Funkbetrieb/SH-Aktivitaet2026-Ausschreibung.pdf",
+    "mode": "CW. SSB",
+    "bands": "2m/70cm"
+  },
+  {
+    "name": "Aktivitätswochenende Schleswig-Holstein",
+    "startTime": "2026-11-15T06:00:00Z",
+    "endTime": "2026-11-15T15:00:00Z",
+    "startDate": "2026-11-15",
+    "endDate": "2026-11-15",
+    "infoUrl": "https://www.darc.de/fileadmin/filemounts/distrikte/m/Funkbetrieb/SH-Aktivitaet2026-Ausschreibung.pdf",
+    "mode": "CW. SSB",
+    "bands": "80/40"
+  },
+  {
+    "name": "TTC-SPCWC",
+    "startTime": "2026-11-10T19:30:00Z",
+    "endTime": "2026-11-10T20:29:00Z",
+    "startDate": "2026-11-10",
+    "endDate": "2026-11-10",
+    "infoUrl": "https://spcwc.pl/ttc/rules/en",
+    "mode": "CW",
+    "bands": "80/40m"
+  },
+  {
+    "name": "OE Aktivitätstag",
+    "startTime": "2026-11-15T07:00:00Z",
+    "endTime": "2026-11-15T13:00:00Z",
+    "startDate": "2026-11-15",
+    "endDate": "2026-11-15",
+    "infoUrl": "https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Aktivitaetskontest-Adaption-der-Kontestregeln-ab-2022.pdf",
+    "mode": "alle",
+    "bands": "50Mhz and up"
+  },
+  {
+    "name": "RSGB Activity",
+    "startTime": "2026-11-10T20:00:00Z",
+    "endTime": "2026-11-10T22:30:00Z",
+    "startDate": "2026-11-10",
+    "endDate": "2026-11-10",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=70cmsukac",
+    "mode": "alle",
+    "bands": "432MHz"
+  },
+  {
+    "name": "GMA Contest",
+    "startTime": "2026-11-15T08:00:00Z",
+    "endTime": "2026-11-15T12:00:00Z",
+    "startDate": "2026-11-15",
+    "endDate": "2026-11-15",
+    "infoUrl": "https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/GMAC_Rules.pdf",
+    "mode": "alle",
+    "bands": "144MHz"
+  },
+  {
+    "name": "OK Activity Contest",
+    "startTime": "2026-11-15T08:00:00Z",
+    "endTime": "2026-11-15T11:00:00Z",
+    "startDate": "2026-11-15",
+    "endDate": "2026-11-15",
+    "infoUrl": "http://www.ok1kpa.com/pa/rules.pdf",
+    "mode": "CW/SSB",
+    "bands": "144-10G"
+  },
+  {
+    "name": "DUR-GHz-Aktivität",
+    "startTime": "2026-11-15T08:00:00Z",
+    "endTime": "2026-11-15T12:00:00Z",
+    "startDate": "2026-11-15",
+    "endDate": "2026-11-15",
+    "infoUrl": "https://dl0tud.tu-dresden.de/wordpress/index.php/dur/",
+    "mode": "CW/SSB/FM",
+    "bands": ">1GHz"
+  },
+  {
+    "name": "HOT-Party",
+    "startTime": "2026-11-15T13:00:00Z",
+    "endTime": "2026-11-15T17:00:00Z",
+    "startDate": "2026-11-15",
+    "endDate": "2026-11-15",
+    "infoUrl": "http://www.qrpcc.de/contestrules/hotr-d.html",
+    "mode": "CW",
+    "bands": "80/40m"
+  },
+  {
+    "name": "Sunday Race",
+    "startTime": "2026-11-15T15:00:00Z",
+    "endTime": "2026-11-15T15:30:00Z",
+    "startDate": "2026-11-15",
+    "endDate": "2026-11-15",
+    "infoUrl": "https://nedtest.cz/index_en.html",
+    "mode": "CW",
+    "bands": "80m"
+  },
+  {
+    "name": "OK1WC Memorial",
+    "startTime": "2026-11-16T16:30:00Z",
+    "endTime": "2026-11-16T17:29:00Z",
+    "startDate": "2026-11-16",
+    "endDate": "2026-11-16",
+    "infoUrl": "https://memorial-ok1wc.cz/index.php?page=rules2l",
+    "mode": "CW",
+    "bands": "80/40m"
+  },
+  {
+    "name": "NRAU Activity",
+    "startTime": "2026-11-17T18:00:00Z",
+    "endTime": "2026-11-17T22:00:00Z",
+    "startDate": "2026-11-17",
+    "endDate": "2026-11-17",
+    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
+    "mode": "alle",
+    "bands": "1,3GHz"
+  },
+  {
+    "name": "FT8 Activity",
+    "startTime": "2026-11-18T17:00:00Z",
+    "endTime": "2026-11-18T21:00:00Z",
+    "startDate": "2026-11-18",
+    "endDate": "2026-11-18",
+    "infoUrl": "https://ft8activity.eu/rules/",
+    "mode": "FT8",
+    "bands": "1296MHz"
+  },
+  {
+    "name": "CWT Mini Contest",
+    "startTime": "2026-11-19T07:00:00Z",
+    "endTime": "2026-11-19T08:00:00Z",
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-19",
+    "infoUrl": "https://cwops.org/cwops-tests/",
+    "mode": "CW",
+    "bands": "160 - 10m"
+  },
+  {
+    "name": "LZ DX Contest",
+    "startTime": "2026-11-21T12:00:00Z",
+    "endTime": "2026-11-22T12:00:00Z",
+    "startDate": "2026-11-21",
+    "endDate": "2026-11-22",
+    "infoUrl": "https://lzdx.bfra.bg/rulesen.html",
+    "mode": "CW/SSB",
+    "bands": "80 - 10m"
+  },
+  {
+    "name": "RSGB FT4 Contest",
+    "startTime": "2026-11-16T20:00:00Z",
+    "endTime": "2026-11-16T22:00:00Z",
+    "startDate": "2026-11-16",
+    "endDate": "2026-11-16",
+    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml",
+    "mode": "FT4",
+    "bands": "80 - 10m"
+  },
+  {
+    "name": "SP Activity",
+    "startTime": "2026-11-17T18:00:00Z",
+    "endTime": "2026-11-17T22:00:00Z",
+    "startDate": "2026-11-17",
+    "endDate": "2026-11-17",
+    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
+    "mode": "CW/SSB/FM",
+    "bands": "1,3GHz"
+  },
+  {
+    "name": "Ruhr-Aktivität",
+    "startTime": "2026-11-18T18:00:00Z",
+    "endTime": "2026-11-18T20:00:00Z",
+    "startDate": "2026-11-18",
+    "endDate": "2026-11-18",
+    "infoUrl": "https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Ruhrgebietsaktivit%C3%A4t_UKW.pdf",
+    "mode": "CW/SSB/FM",
+    "bands": "144/432MHz"
+  },
+  {
+    "name": "NRAU Activity",
+    "startTime": "2026-11-19T18:00:00Z",
+    "endTime": "2026-11-19T22:00:00Z",
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-19",
+    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
+    "mode": "alle",
+    "bands": "70MHz"
+  },
+  {
+    "name": "Köln-Aachen",
+    "startTime": "2026-11-21T15:30:00Z",
+    "endTime": "2026-11-21T20:30:00Z",
+    "startDate": "2026-11-21",
+    "endDate": "2026-11-21",
+    "infoUrl": "https://www.darc.de/der-club/distrikte/g/koeln-aachen-contest/",
+    "mode": "CW/SSB",
+    "bands": "2m/70cm"
+  },
+  {
+    "name": "Köln-Aachen",
+    "startTime": "2026-11-22T08:30:00Z",
+    "endTime": "2026-11-22T16:30:00Z",
+    "startDate": "2026-11-22",
+    "endDate": "2026-11-22",
+    "infoUrl": "https://www.darc.de/der-club/distrikte/g/koeln-aachen-contest/?utm_source=chatgpt.com",
+    "mode": "CW/SSB",
+    "bands": "10/80m"
+  },
+  {
+    "name": "DARC HELL-Kurzcontest",
+    "startTime": "2026-11-17T18:00:00Z",
+    "endTime": "2026-11-17T18:59:00Z",
+    "startDate": "2026-11-17",
+    "endDate": "2026-11-17",
+    "infoUrl": "https://www.darc.de/der-club/referate/conteste/hell-kurz/hell-kurz-regeln/",
+    "mode": "HELL",
+    "bands": "80m,40m"
+  },
+  {
+    "name": "CWT Mini Contest",
+    "startTime": "2026-11-18T19:00:00Z",
+    "endTime": "2026-11-18T20:00:00Z",
+    "startDate": "2026-11-18",
+    "endDate": "2026-11-18",
+    "infoUrl": "https://cwops.org/cwops-tests/",
+    "mode": "CW",
+    "bands": "160 - 10m"
+  },
+  {
+    "name": "SP Activity",
+    "startTime": "2026-11-19T18:00:00Z",
+    "endTime": "2026-11-19T22:00:00Z",
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-19",
+    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
+    "mode": "CW/SSB/FM",
+    "bands": "70MHz"
+  },
+  {
+    "name": "OE 160M Contest",
+    "startTime": "2026-11-21T16:00:00Z",
+    "endTime": "2026-11-21T23:59:00Z",
+    "startDate": "2026-11-21",
+    "endDate": "2026-11-21",
+    "infoUrl": "https://www.oevsv.at/export/shared/.content/.galleries/Downloads_Referate/HF-Referat-Downloads/Regeln_Aoec_160m_2020.pdf",
+    "mode": "CW",
+    "bands": "160m"
+  },
+  {
+    "name": "Sunday Race",
+    "startTime": "2026-11-22T15:00:00Z",
+    "endTime": "2026-11-22T15:30:00Z",
+    "startDate": "2026-11-22",
+    "endDate": "2026-11-22",
+    "infoUrl": "https://nedtest.cz/index_en.html",
+    "mode": "CW",
+    "bands": "80m"
+  },
+  {
+    "name": "TTC-SPCWC",
+    "startTime": "2026-11-17T19:30:00Z",
+    "endTime": "2026-11-17T20:29:00Z",
+    "startDate": "2026-11-17",
+    "endDate": "2026-11-17",
+    "infoUrl": "https://spcwc.pl/ttc/rules/en",
+    "mode": "CW",
+    "bands": "80/40m"
+  },
+  {
+    "name": "RSGB Activity",
+    "startTime": "2026-11-19T20:00:00Z",
+    "endTime": "2026-11-19T22:30:00Z",
+    "startDate": "2026-11-19",
+    "endDate": "2026-11-19",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=4mukac",
+    "mode": "alle",
+    "bands": "70MHz"
+  },
+  {
+    "name": "REF 160m",
+    "startTime": "2026-11-21T17:00:00Z",
+    "endTime": "2026-11-22T01:00:00Z",
+    "startDate": "2026-11-21",
+    "endDate": "2026-11-22",
+    "infoUrl": "https://concours.r-e-f.org/contest/a-propos/ref-160m-contest/",
+    "mode": "CW",
+    "bands": "160m"
+  },
+  {
+    "name": "RSGB Activity",
+    "startTime": "2026-11-17T20:00:00Z",
+    "endTime": "2026-11-17T22:30:00Z",
+    "startDate": "2026-11-17",
+    "endDate": "2026-11-17",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=uhfukac",
+    "mode": "alle",
+    "bands": "1,3GHz"
+  },
+  {
+    "name": "RSGB 160m",
+    "startTime": "2026-11-21T19:00:00Z",
+    "endTime": "2026-11-21T23:00:00Z",
+    "startDate": "2026-11-21",
+    "endDate": "2026-11-21",
+    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/r160m.shtml",
+    "mode": "CW",
+    "bands": "160"
+  },
+  {
+    "name": "OK1WC Memorial",
+    "startTime": "2026-11-23T16:30:00Z",
+    "endTime": "2026-11-23T17:29:00Z",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-23",
+    "infoUrl": "https://memorial-ok1wc.cz/index.php?page=rules2l",
+    "mode": "CW",
+    "bands": "80/40m"
+  },
+  {
+    "name": "NRAU Activity",
+    "startTime": "2026-11-24T18:00:00Z",
+    "endTime": "2026-11-24T22:00:00Z",
+    "startDate": "2026-11-24",
+    "endDate": "2026-11-24",
+    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
+    "mode": "alle",
+    "bands": "µW"
+  },
+  {
+    "name": "CWT Mini Contest",
+    "startTime": "2026-11-25T19:00:00Z",
+    "endTime": "2026-11-25T20:00:00Z",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-25",
+    "infoUrl": "https://cwops.org/cwops-tests/",
+    "mode": "CW",
+    "bands": "160 - 10m"
+  },
+  {
+    "name": "CWT Mini Contest",
+    "startTime": "2026-11-26T07:00:00Z",
+    "endTime": "2026-11-26T08:00:00Z",
+    "startDate": "2026-11-26",
+    "endDate": "2026-11-26",
+    "infoUrl": "https://cwops.org/cwops-tests/",
+    "mode": "CW",
+    "bands": "160 - 10m"
+  },
+  {
+    "name": "WWDX Contest CW",
+    "startTime": "2026-11-28T00:00:00Z",
+    "endTime": "2026-11-29T24:00:00Z",
+    "startDate": "2026-11-28",
+    "endDate": "2026-11-29",
+    "infoUrl": "https://cqww.com/rules.htm",
+    "mode": "CW",
+    "bands": "160-10m"
+  },
+  {
+    "name": "SP Activity",
+    "startTime": "2026-11-24T18:00:00Z",
+    "endTime": "2026-11-24T22:00:00Z",
+    "startDate": "2026-11-24",
+    "endDate": "2026-11-24",
+    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
+    "mode": "CW/SSB/FM",
+    "bands": "µW"
+  },
+  {
+    "name": "RSGB Autumn",
+    "startTime": "2026-11-26T20:00:00Z",
+    "endTime": "2026-11-26T21:30:00Z",
+    "startDate": "2026-11-26",
+    "endDate": "2026-11-26",
+    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml",
+    "mode": "CW",
+    "bands": "80m"
+  },
+  {
+    "name": "Sunday Race",
+    "startTime": "2026-11-29T15:00:00Z",
+    "endTime": "2026-11-29T15:30:00Z",
+    "startDate": "2026-11-29",
+    "endDate": "2026-11-29",
+    "infoUrl": "https://nedtest.cz/index_en.html",
+    "mode": "CW",
+    "bands": "80m"
+  },
+  {
+    "name": "TTC-SPCWC",
+    "startTime": "2026-11-24T19:30:00Z",
+    "endTime": "2026-11-24T20:29:00Z",
+    "startDate": "2026-11-24",
+    "endDate": "2026-11-24",
+    "infoUrl": "https://spcwc.pl/ttc/rules/en",
+    "mode": "CW",
+    "bands": "80/40m"
+  },
+  {
+    "name": "RSGB Activity",
+    "startTime": "2026-11-24T19:30:00Z",
+    "endTime": "2026-11-24T22:30:00Z",
+    "startDate": "2026-11-24",
+    "endDate": "2026-11-24",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=shfukac",
+    "mode": "alle",
+    "bands": "µW"
+  },
+  {
+    "name": "OK1WC Memorial",
+    "startTime": "2026-11-30T16:30:00Z",
+    "endTime": "2026-11-30T17:29:00Z",
+    "startDate": "2026-11-30",
+    "endDate": "2026-11-30",
+    "infoUrl": "https://memorial-ok1wc.cz/index.php?page=rules2l",
+    "mode": "CW",
+    "bands": "80/40m"
+  },
+  {
     "name": "FT8 Activity",
     "startTime": "2027-12-01T17:00:00Z",
     "endTime": "2027-12-01T21:00:00Z",
@@ -10998,16 +10108,6 @@
     "infoUrl": "https://spcwc.pl/ttc/rules/en",
     "mode": "CW",
     "bands": "80/40m"
-  },
-  {
-    "name": "IKE Akti-Woche",
-    "startTime": "2026-10-11T00:00:00Z",
-    "endTime": "2026-10-17T23:59:00Z",
-    "startDate": "2026-10-11",
-    "endDate": "2026-10-17",
-    "infoUrl": "https://www.agcw.de/funkaktivitaeten/ike-aktivitaetswoche/",
-    "mode": "CW",
-    "bands": "alle, inkl. WARC"
   },
   {
     "name": "Aktivitätswoche Rheinland-Pfalz 2025",
