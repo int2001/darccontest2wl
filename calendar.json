@@ -795,7 +795,7 @@
     "endTime": "2027-01-02T17:00:00Z",
     "startDate": "2027-01-02",
     "endDate": "2027-01-02",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/rafs.shtml",
+    "infoUrl": "https://www.rsgbcc.org/hf/rules/2027/rafs.shtml",
     "mode": "CW",
     "bands": "80/40m"
   },
@@ -905,7 +905,7 @@
     "endTime": "2027-01-10T17:00:00Z",
     "startDate": "2027-01-10",
     "endDate": "2027-01-10",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/rafs.shtml",
+    "infoUrl": "https://www.rsgbcc.org/hf/rules/2027/rafs.shtml",
     "mode": "DATA",
     "bands": "80/40m"
   },
@@ -1005,7 +1005,7 @@
     "endTime": "2027-01-05T22:30:00Z",
     "startDate": "2027-01-05",
     "endDate": "2027-01-05",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=2mukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=2mukac",
     "mode": "alle",
     "bands": "144MHz"
   },
@@ -1025,7 +1025,7 @@
     "endTime": "2027-01-12T20:00:00Z",
     "startDate": "2027-01-12",
     "endDate": "2027-01-12",
-    "infoUrl": "https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf",
+    "infoUrl": "https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2026.pdf",
     "mode": "CW/SSB/FM",
     "bands": "144/432MHz"
   },
@@ -1125,7 +1125,7 @@
     "endTime": "2027-01-16T17:00:00Z",
     "startDate": "2027-01-16",
     "endDate": "2027-01-16",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/rafs.shtml",
+    "infoUrl": "https://www.rsgbcc.org/hf/rules/2027/rafs.shtml",
     "mode": "SSB",
     "bands": "80/40m"
   },
@@ -1155,7 +1155,7 @@
     "endTime": "2027-01-14T22:30:00Z",
     "startDate": "2027-01-14",
     "endDate": "2027-01-14",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=6mukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=6mukac",
     "mode": "alle",
     "bands": "50MHz"
   },
@@ -1195,7 +1195,7 @@
     "endTime": "2027-01-12T22:30:00Z",
     "startDate": "2027-01-12",
     "endDate": "2027-01-12",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=70cmsukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=70cmsukac",
     "mode": "alle",
     "bands": "432MHz"
   },
@@ -1280,16 +1280,6 @@
     "bands": "80 - 10m"
   },
   {
-    "name": "RSGB FT4 Contest",
-    "startTime": "2027-01-18T20:00:00Z",
-    "endTime": "2027-01-18T22:00:00Z",
-    "startDate": "2027-01-18",
-    "endDate": "2027-01-18",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml",
-    "mode": "FT4",
-    "bands": "80 - 10m"
-  },
-  {
     "name": "SP Activity",
     "startTime": "2027-01-19T18:00:00Z",
     "endTime": "2027-01-19T22:00:00Z",
@@ -1365,7 +1355,7 @@
     "endTime": "2027-01-19T22:30:00Z",
     "startDate": "2027-01-19",
     "endDate": "2027-01-19",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=uhfukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=uhfukac",
     "mode": "alle",
     "bands": "1,3GHz"
   },
@@ -1375,7 +1365,7 @@
     "endTime": "2027-01-21T22:30:00Z",
     "startDate": "2027-01-21",
     "endDate": "2027-01-21",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=4mukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=4mukac",
     "mode": "alle",
     "bands": "70MHz"
   },
@@ -1430,6 +1420,16 @@
     "bands": "160m"
   },
   {
+    "name": "RSGB FT4 Contest",
+    "startTime": "2027-01-25T20:00:00Z",
+    "endTime": "2027-01-25T22:00:00Z",
+    "startDate": "2027-01-25",
+    "endDate": "2027-01-25",
+    "infoUrl": "https://www.rsgbcc.org/hf/rules/2027/r80m_ft4.shtml",
+    "mode": "FT4",
+    "bands": "80 - 10m"
+  },
+  {
     "name": "SP Activity",
     "startTime": "2027-01-26T18:00:00Z",
     "endTime": "2027-01-26T22:00:00Z",
@@ -1465,7 +1465,7 @@
     "endTime": "2027-01-26T22:30:00Z",
     "startDate": "2027-01-26",
     "endDate": "2027-01-26",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=shfukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=shfukac",
     "mode": "alle",
     "bands": "µW"
   },

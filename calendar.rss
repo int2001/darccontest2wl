@@ -5,7 +5,7 @@
 <link>https://www.darc.de</link>
 <description>Calendar of ham radio contests from DARC</description>
 <language>de-de</language>
-<lastBuildDate>Fri, 25 Dec 2026 08:37:30 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 08:12:13 +0000</lastBuildDate>
 <atom:link href="https://www.darc.de/der-club/referate/conteste/ct-kalender/darc-contestkalender/" rel="self" type="application/rss+xml" />
 <item>
 <title>Westfalen Nord</title>
@@ -483,7 +483,7 @@
 </item>
 <item>
 <title>RSGB AFS</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/rafs.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/rafs.shtml</link>
 <description>1300Z-1700Z, Jan 2</description>
 <guid>darc-calendar://rsgb-afs-2027-01-02T13:00:00Z</guid>
 </item>
@@ -549,7 +549,7 @@
 </item>
 <item>
 <title>RSGB AFS</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/rafs.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/rafs.shtml</link>
 <description>1300Z-1700Z, Jan 10</description>
 <guid>darc-calendar://rsgb-afs-2027-01-10T13:00:00Z</guid>
 </item>
@@ -609,7 +609,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=2mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=2mukac</link>
 <description>2000Z-2230Z, Jan 5</description>
 <guid>darc-calendar://rsgb-activity-2027-01-05T20:00:00Z</guid>
 </item>
@@ -621,7 +621,7 @@
 </item>
 <item>
 <title>Westfalen Süd</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf</link>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2026.pdf</link>
 <description>1800Z-2000Z, Jan 12</description>
 <guid>darc-calendar://westfalen-s-d-2027-01-12T18:00:00Z</guid>
 </item>
@@ -681,7 +681,7 @@
 </item>
 <item>
 <title>RSGB AFS</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/rafs.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/rafs.shtml</link>
 <description>1300Z-1700Z, Jan 16</description>
 <guid>darc-calendar://rsgb-afs-2027-01-16T13:00:00Z</guid>
 </item>
@@ -699,7 +699,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=6mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=6mukac</link>
 <description>2000Z-2230Z, Jan 14</description>
 <guid>darc-calendar://rsgb-activity-2027-01-14T20:00:00Z</guid>
 </item>
@@ -723,7 +723,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=70cmsukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=70cmsukac</link>
 <description>2000Z-2230Z, Jan 12</description>
 <guid>darc-calendar://rsgb-activity-2027-01-12T20:00:00Z</guid>
 </item>
@@ -776,12 +776,6 @@
 <guid>darc-calendar://bartg-sprint-2027-01-23T12:00:00Z</guid>
 </item>
 <item>
-<title>RSGB FT4 Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml</link>
-<description>2000Z-2200Z, Jan 18</description>
-<guid>darc-calendar://rsgb-ft4-contest-2027-01-18T20:00:00Z</guid>
-</item>
-<item>
 <title>SP Activity</title>
 <link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
 <description>1800Z-2200Z, Jan 19</description>
@@ -825,13 +819,13 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=uhfukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=uhfukac</link>
 <description>2000Z-2230Z, Jan 19</description>
 <guid>darc-calendar://rsgb-activity-2027-01-19T20:00:00Z</guid>
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=4mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=4mukac</link>
 <description>2000Z-2230Z, Jan 21</description>
 <guid>darc-calendar://rsgb-activity-2027-01-21T20:00:00Z</guid>
 </item>
@@ -866,6 +860,12 @@
 <guid>darc-calendar://cq-ww-160m-contest-cw-2027-01-29T22:00:00Z</guid>
 </item>
 <item>
+<title>RSGB FT4 Contest</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80m_ft4.shtml</link>
+<description>2000Z-2200Z, Jan 25</description>
+<guid>darc-calendar://rsgb-ft4-contest-2027-01-25T20:00:00Z</guid>
+</item>
+<item>
 <title>SP Activity</title>
 <link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
 <description>1800Z-2200Z, Jan 26</description>
@@ -885,7 +885,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=shfukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=shfukac</link>
 <description>1930Z-2230Z, Jan 26</description>
 <guid>darc-calendar://rsgb-activity-2027-01-26T19:30:00Z</guid>
 </item>
