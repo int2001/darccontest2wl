@@ -5,7 +5,7 @@
 <link>https://www.darc.de</link>
 <description>Calendar of ham radio contests from DARC</description>
 <language>de-de</language>
-<lastBuildDate>Sun, 27 Dec 2026 08:15:12 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 09:23:17 +0000</lastBuildDate>
 <atom:link href="https://www.darc.de/der-club/referate/conteste/ct-kalender/darc-contestkalender/" rel="self" type="application/rss+xml" />
 <item>
 <title>Westfalen Nord</title>
@@ -951,7 +951,7 @@
 </item>
 <item>
 <title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
 <description>2000Z-2130Z, Feb 1</description>
 <guid>darc-calendar://rsgb-cc-2027-02-01T20:00:00Z</guid>
 </item>
@@ -1029,7 +1029,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=2mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=2mukac</link>
 <description>2000Z-2230Z, Feb 2</description>
 <guid>darc-calendar://rsgb-activity-2027-02-02T20:00:00Z</guid>
 </item>
@@ -1041,7 +1041,7 @@
 </item>
 <item>
 <title>Westfalen Süd</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf</link>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2026.pdf</link>
 <description>1800Z-2000Z, Feb 9</description>
 <guid>darc-calendar://westfalen-s-d-2027-02-09T18:00:00Z</guid>
 </item>
@@ -1101,7 +1101,7 @@
 </item>
 <item>
 <title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
 <description>2000Z-2130Z, Feb 10</description>
 <guid>darc-calendar://rsgb-cc-2027-02-10T20:00:00Z</guid>
 </item>
@@ -1131,7 +1131,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=6mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=6mukac</link>
 <description>2000Z-2230Z, Feb 11</description>
 <guid>darc-calendar://rsgb-activity-2027-02-11T20:00:00Z</guid>
 </item>
@@ -1155,13 +1155,13 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=70cmsukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=70cmsukac</link>
 <description>2000Z-2230Z, Feb 9</description>
 <guid>darc-calendar://rsgb-activity-2027-02-09T20:00:00Z</guid>
 </item>
 <item>
 <title>RSGB 160m</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r160m.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r160m.shtml</link>
 <description>2000Z-2300Z, Feb 13</description>
 <guid>darc-calendar://rsgb-160m-2027-02-13T20:00:00Z</guid>
 </item>
@@ -1210,8 +1210,14 @@
 <item>
 <title>ARRL Int. DX Contest CW</title>
 <link>https://www.arrl.org/arrl-dx</link>
-<description>0000Z, Feb 20 to 2400Z, Feb 21</description>
+<description>0000Z, Feb 20 to 2359Z, Feb 21</description>
 <guid>darc-calendar://arrl-int-dx-contest-cw-2027-02-20T00:00:00Z</guid>
+</item>
+<item>
+<title>RSGB FT4 Contest</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80m_ft4.shtml</link>
+<description>2000Z-2200Z, Feb 15</description>
+<guid>darc-calendar://rsgb-ft4-contest-2027-02-15T20:00:00Z</guid>
 </item>
 <item>
 <title>SP Activity</title>
@@ -1232,16 +1238,10 @@
 <guid>darc-calendar://ruhr-aktivit-t-2027-02-18T18:00:00Z</guid>
 </item>
 <item>
-<title>Bayerischer Bergtag</title>
-<link>https://bergtag.de/termine.html</link>
-<description>0900Z-1300Z, Feb 20</description>
-<guid>darc-calendar://bayerischer-bergtag-2027-02-20T09:00:00Z</guid>
-</item>
-<item>
-<title>Bayerischer Bergtag</title>
-<link>https://bergtag.de/termine.html</link>
-<description>0900Z-1300Z, Feb 21</description>
-<guid>darc-calendar://bayerischer-bergtag-2027-02-21T09:00:00Z</guid>
+<title>Russian WW PSK Contest</title>
+<link>https://www.rdrclub.ru/index.php/russian-ww-psk-contest/49-rus-ww-psk-rules</link>
+<description>1200Z, Feb 20 to 1159Z, Feb 21</description>
+<guid>darc-calendar://russian-ww-psk-contest-2027-02-20T12:00:00Z</guid>
 </item>
 <item>
 <title>DARC HELL-Kurzcontest</title>
@@ -1262,10 +1262,10 @@
 <guid>darc-calendar://nrau-activity-2027-02-18T18:00:00Z</guid>
 </item>
 <item>
-<title>Russian WW PSK Contest</title>
-<link>https://www.rdrclub.ru/index.php/russian-ww-psk-contest/49-rus-ww-psk-rules</link>
-<description>1200Z, Feb 20 to 1159Z, Feb 21</description>
-<guid>darc-calendar://russian-ww-psk-contest-2027-02-20T12:00:00Z</guid>
+<title>Sunday Race</title>
+<link>https://nedtest.cz/index_en.html</link>
+<description>1500Z-1530Z, Feb 21</description>
+<guid>darc-calendar://sunday-race-2027-02-21T15:00:00Z</guid>
 </item>
 <item>
 <title>TTC-SPCWC</title>
@@ -1280,20 +1280,14 @@
 <guid>darc-calendar://sp-activity-2027-02-18T18:00:00Z</guid>
 </item>
 <item>
-<title>Sunday Race</title>
-<link>https://nedtest.cz/index_en.html</link>
-<description>1500Z-1530Z, Feb 21</description>
-<guid>darc-calendar://sunday-race-2027-02-21T15:00:00Z</guid>
-</item>
-<item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=uhfukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=uhfukac</link>
 <description>2000Z-2230Z, Feb 16</description>
 <guid>darc-calendar://rsgb-activity-2027-02-16T20:00:00Z</guid>
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=4mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=4mukac</link>
 <description>2000Z-2230Z, Feb 18</description>
 <guid>darc-calendar://rsgb-activity-2027-02-18T20:00:00Z</guid>
 </item>
@@ -1328,12 +1322,6 @@
 <guid>darc-calendar://cq-ww-160m-contest-ssb-2027-02-26T22:00:00Z</guid>
 </item>
 <item>
-<title>RSGB FT4 Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml</link>
-<description>2000Z-2200Z, Feb 22</description>
-<guid>darc-calendar://rsgb-ft4-contest-2027-02-22T20:00:00Z</guid>
-</item>
-<item>
 <title>SP Activity</title>
 <link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
 <description>1800Z-2200Z, Feb 23</description>
@@ -1347,9 +1335,27 @@
 </item>
 <item>
 <title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
 <description>2000Z-2130Z, Feb 25</description>
 <guid>darc-calendar://rsgb-cc-2027-02-25T20:00:00Z</guid>
+</item>
+<item>
+<title>Bayerischer Bergtag</title>
+<link>https://bergtag.de/termine.html</link>
+<description>0900Z-1300Z, Feb 27</description>
+<guid>darc-calendar://bayerischer-bergtag-2027-02-27T09:00:00Z</guid>
+</item>
+<item>
+<title>Bayerischer Bergtag</title>
+<link>https://bergtag.de/termine.html</link>
+<description>0900Z-1300Z, Feb 28</description>
+<guid>darc-calendar://bayerischer-bergtag-2027-02-28T09:00:00Z</guid>
+</item>
+<item>
+<title>RSGB Activity</title>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=shfukac</link>
+<description>1930Z-2230Z, Feb 23</description>
+<guid>darc-calendar://rsgb-activity-2027-02-23T19:30:00Z</guid>
 </item>
 <item>
 <title>REF Contest SSB</title>
@@ -1358,22 +1364,16 @@
 <guid>darc-calendar://ref-contest-ssb-2027-02-27T06:00:00Z</guid>
 </item>
 <item>
-<title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=shfukac</link>
-<description>1930Z-2230Z, Feb 23</description>
-<guid>darc-calendar://rsgb-activity-2027-02-23T19:30:00Z</guid>
+<title>TTC-SPCWC</title>
+<link>https://spcwc.pl/ttc/rules/en</link>
+<description>1930Z-2029Z, Feb 23</description>
+<guid>darc-calendar://ttc-spcwc-2027-02-23T19:30:00Z</guid>
 </item>
 <item>
 <title>UBA DX Contest</title>
 <link>https://www.uba.be/en/hf/contest-rules/uba-dx-contest</link>
 <description>1300Z, Feb 27 to 1300Z, Feb 28</description>
 <guid>darc-calendar://uba-dx-contest-2027-02-27T13:00:00Z</guid>
-</item>
-<item>
-<title>TTC-SPCWC</title>
-<link>https://spcwc.pl/ttc/rules/en</link>
-<description>1930Z-2029Z, Feb 23</description>
-<guid>darc-calendar://ttc-spcwc-2027-02-23T19:30:00Z</guid>
 </item>
 <item>
 <title>HSC-Contest</title>
@@ -1425,7 +1425,7 @@
 </item>
 <item>
 <title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
 <description>2000Z-2130Z, Mar 1</description>
 <guid>darc-calendar://rsgb-cc-2027-03-01T20:00:00Z</guid>
 </item>
@@ -1484,10 +1484,10 @@
 <guid>darc-calendar://yl-cw-party-2027-03-02T19:00:00Z</guid>
 </item>
 <item>
-<title>Tesla Contest</title>
-<link>http://www.darc.de/der-club/referate/conteste/darc-contestkalender/regeln/tesla-memorial-hf-cw-contest/</link>
-<description>1800Z, Mar 6 to 0559Z, Mar 7</description>
-<guid>darc-calendar://tesla-contest-2027-03-06T18:00:00Z</guid>
+<title>Sunday Race</title>
+<link>https://nedtest.cz/index_en.html</link>
+<description>1500Z-1530Z, Mar 7</description>
+<guid>darc-calendar://sunday-race-2027-03-07T15:00:00Z</guid>
 </item>
 <item>
 <title>TTC-SPCWC</title>
@@ -1496,14 +1496,8 @@
 <guid>darc-calendar://ttc-spcwc-2027-03-02T19:30:00Z</guid>
 </item>
 <item>
-<title>Sunday Race</title>
-<link>https://nedtest.cz/index_en.html</link>
-<description>1500Z-1530Z, Mar 7</description>
-<guid>darc-calendar://sunday-race-2027-03-07T15:00:00Z</guid>
-</item>
-<item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=2mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=2mukac</link>
 <description>2000Z-2230Z, Mar 2</description>
 <guid>darc-calendar://rsgb-activity-2027-03-02T20:00:00Z</guid>
 </item>
@@ -1515,7 +1509,7 @@
 </item>
 <item>
 <title>Westfalen Süd</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf</link>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2026.pdf</link>
 <description>1800Z-2000Z, Mar 9</description>
 <guid>darc-calendar://westfalen-s-d-2027-03-09T18:00:00Z</guid>
 </item>
@@ -1575,7 +1569,7 @@
 </item>
 <item>
 <title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
 <description>2000Z-2130Z, Mar 10</description>
 <guid>darc-calendar://rsgb-cc-2027-03-10T20:00:00Z</guid>
 </item>
@@ -1605,7 +1599,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=6mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=6mukac</link>
 <description>2000Z-2230Z, Mar 11</description>
 <guid>darc-calendar://rsgb-activity-2027-03-11T20:00:00Z</guid>
 </item>
@@ -1635,7 +1629,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=70cmsukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=70cmsukac</link>
 <description>2000Z-2230Z, Mar 9</description>
 <guid>darc-calendar://rsgb-activity-2027-03-09T20:00:00Z</guid>
 </item>
@@ -1737,7 +1731,7 @@
 </item>
 <item>
 <title>RSGB FT4 Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80m_ft4.shtml</link>
 <description>2000Z-2200Z, Mar 15</description>
 <guid>darc-calendar://rsgb-ft4-contest-2027-03-15T20:00:00Z</guid>
 </item>
@@ -1767,7 +1761,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=uhfukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=uhfukac</link>
 <description>2000Z-2230Z, Mar 16</description>
 <guid>darc-calendar://rsgb-activity-2027-03-16T20:00:00Z</guid>
 </item>
@@ -1791,7 +1785,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=4mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=4mukac</link>
 <description>2000Z-2230Z, Mar 18</description>
 <guid>darc-calendar://rsgb-activity-2027-03-18T20:00:00Z</guid>
 </item>
@@ -1839,25 +1833,25 @@
 </item>
 <item>
 <title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
 <description>2000Z-2130Z, Mar 25</description>
 <guid>darc-calendar://rsgb-cc-2027-03-25T20:00:00Z</guid>
 </item>
 <item>
 <title>Bad.-Württem.-Akti.</title>
-<link>https://www.darc.de/der-club/distrikte/a/ortsverbaende/36/bwa/</link>
+<link>https://www.darc.de/der-club/distrikte/a/ortsverbaende/36/bwa/#c276048</link>
 <description>0700Z-1200Z, Mar 27</description>
 <guid>darc-calendar://bad-w-rttem-akti-2027-03-27T07:00:00Z</guid>
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=shfukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=shfukac</link>
 <description>1930Z-2230Z, Mar 23</description>
 <guid>darc-calendar://rsgb-activity-2027-03-23T19:30:00Z</guid>
 </item>
 <item>
 <title>Africa DX Contest</title>
-<link>https://mysarl.org.za/wp-content/uploads/2024/10/2025-SARL-Contest-Manual-Version1.0-20241024.pdf</link>
+<link>https://mysarl.org.za/wp-content/uploads/2026/10/2027-Africa-All-Mode-International-DX-Contest.pdf</link>
 <description>1200Z, Mar 27 to 1200Z, Mar 28</description>
 <guid>darc-calendar://africa-dx-contest-2027-03-27T12:00:00Z</guid>
 </item>
