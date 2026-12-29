@@ -5,7 +5,7 @@
 <link>https://www.darc.de</link>
 <description>Calendar of ham radio contests from DARC</description>
 <language>de-de</language>
-<lastBuildDate>Mon, 28 Dec 2026 09:23:17 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 09:08:13 +0000</lastBuildDate>
 <atom:link href="https://www.darc.de/der-club/referate/conteste/ct-kalender/darc-contestkalender/" rel="self" type="application/rss+xml" />
 <item>
 <title>Westfalen Nord</title>
@@ -482,6 +482,12 @@
 <guid>darc-calendar://ww-pmc-contest-2027-01-02T12:00:00Z</guid>
 </item>
 <item>
+<title>FT4 Fieldday</title>
+<link>https://ft4fd.com/rules/</link>
+<description>1200Z, Jan 2 to 1200Z, Jan 3</description>
+<guid>darc-calendar://ft4-fieldday-2027-01-02T12:00:00Z</guid>
+</item>
+<item>
 <title>RSGB AFS</title>
 <link>https://www.rsgbcc.org/hf/rules/2027/rafs.shtml</link>
 <description>1300Z-1700Z, Jan 2</description>
@@ -783,7 +789,7 @@
 </item>
 <item>
 <title>Ruhr-Aktivität</title>
-<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Ruhrgebietsaktivit%C3%A4t_UKW.pdf</link>
+<link>https://www.darc.de/der-club/distrikte/l/referat-fuer-funkbetrieb/#c340192</link>
 <description>1800Z-2000Z, Jan 20</description>
 <guid>darc-calendar://ruhr-aktivit-t-2027-01-20T18:00:00Z</guid>
 </item>
@@ -1226,10 +1232,10 @@
 <guid>darc-calendar://sp-activity-2027-02-16T18:00:00Z</guid>
 </item>
 <item>
-<title>CWT Mini Contest</title>
-<link>https://cwops.org/cwops-tests/</link>
-<description>1900Z-2000Z, Feb 17</description>
-<guid>darc-calendar://cwt-mini-contest-2027-02-17T19:00:00Z</guid>
+<title>Ruhr-Aktivität</title>
+<link>https://www.darc.de/der-club/distrikte/l/referat-fuer-funkbetrieb/#c340192</link>
+<description>1800Z-2000Z, Feb 17</description>
+<guid>darc-calendar://ruhr-aktivit-t-2027-02-17T18:00:00Z</guid>
 </item>
 <item>
 <title>Ruhr-Aktivität</title>
@@ -1272,6 +1278,12 @@
 <link>https://spcwc.pl/ttc/rules/en</link>
 <description>1930Z-2029Z, Feb 16</description>
 <guid>darc-calendar://ttc-spcwc-2027-02-16T19:30:00Z</guid>
+</item>
+<item>
+<title>CWT Mini Contest</title>
+<link>https://cwops.org/cwops-tests/</link>
+<description>1900Z-2000Z, Feb 17</description>
+<guid>darc-calendar://cwt-mini-contest-2027-02-17T19:00:00Z</guid>
 </item>
 <item>
 <title>SP Activity</title>
@@ -1712,10 +1724,10 @@
 <guid>darc-calendar://sp-activity-2027-03-16T18:00:00Z</guid>
 </item>
 <item>
-<title>CWT Mini Contest</title>
-<link>https://cwops.org/cwops-tests/</link>
-<description>1900Z-2000Z, Mar 17</description>
-<guid>darc-calendar://cwt-mini-contest-2027-03-17T19:00:00Z</guid>
+<title>Ruhr-Aktivität</title>
+<link>https://www.darc.de/der-club/distrikte/l/referat-fuer-funkbetrieb/#c340192</link>
+<description>1800Z-2000Z, Mar 17</description>
+<guid>darc-calendar://ruhr-aktivit-t-2027-03-17T18:00:00Z</guid>
 </item>
 <item>
 <title>NRAU Activity</title>
@@ -1740,6 +1752,12 @@
 <link>https://spcwc.pl/ttc/rules/en</link>
 <description>1930Z-2029Z, Mar 16</description>
 <guid>darc-calendar://ttc-spcwc-2027-03-16T19:30:00Z</guid>
+</item>
+<item>
+<title>CWT Mini Contest</title>
+<link>https://cwops.org/cwops-tests/</link>
+<description>1900Z-2000Z, Mar 17</description>
+<guid>darc-calendar://cwt-mini-contest-2027-03-17T19:00:00Z</guid>
 </item>
 <item>
 <title>SP Activity</title>
@@ -1839,7 +1857,7 @@
 </item>
 <item>
 <title>Bad.-Württem.-Akti.</title>
-<link>https://www.darc.de/der-club/distrikte/a/ortsverbaende/36/bwa/#c276048</link>
+<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/2027/Ausschreibung_2027_BW.pdf</link>
 <description>0700Z-1200Z, Mar 27</description>
 <guid>darc-calendar://bad-w-rttem-akti-2027-03-27T07:00:00Z</guid>
 </item>
@@ -1976,6 +1994,12 @@
 <guid>darc-calendar://japan-dx-contest-2027-04-10T07:00:00Z</guid>
 </item>
 <item>
+<title>RSGB CC</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
+<description>1900Z-2030Z, Apr 5</description>
+<guid>darc-calendar://rsgb-cc-2027-04-05T19:00:00Z</guid>
+</item>
+<item>
 <title>NRAU Activity</title>
 <link>https://vushf.dk/contest/rules/nac-open/</link>
 <description>1700Z-2100Z, Apr 6</description>
@@ -2043,7 +2067,7 @@
 </item>
 <item>
 <title>RSGB Int. FT4 Activity</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/rallband_ft4.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/rallband_ft4.shtml</link>
 <description>1200Z, Apr 10 to 1200Z, Apr 11</description>
 <guid>darc-calendar://rsgb-int-ft4-activity-2027-04-10T12:00:00Z</guid>
 </item>
@@ -2085,7 +2109,7 @@
 </item>
 <item>
 <title>Westfalen Süd</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf</link>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2026.pdf</link>
 <description>1700Z-1900Z, Apr 13</description>
 <guid>darc-calendar://westfalen-s-d-2027-04-13T17:00:00Z</guid>
 </item>
@@ -2112,12 +2136,6 @@
 <link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Aktivitaetskontest-Adaption-der-Kontestregeln-ab-2022.pdf</link>
 <description>0700Z-1300Z, Apr 18</description>
 <guid>darc-calendar://oe-aktivit-tstag-2027-04-18T07:00:00Z</guid>
-</item>
-<item>
-<title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
-<description>1900Z-2030Z, Apr 12</description>
-<guid>darc-calendar://rsgb-cc-2027-04-12T19:00:00Z</guid>
 </item>
 <item>
 <title>NRAU Activity</title>
@@ -2246,10 +2264,10 @@
 <guid>darc-calendar://nrau-activity-2027-04-20T17:00:00Z</guid>
 </item>
 <item>
-<title>CWT Mini Contest</title>
-<link>https://cwops.org/cwops-tests/</link>
-<description>1900Z-2000Z, Apr 21</description>
-<guid>darc-calendar://cwt-mini-contest-2027-04-21T19:00:00Z</guid>
+<title>Ruhr-Aktivität</title>
+<link>https://www.darc.de/der-club/distrikte/l/referat-fuer-funkbetrieb/#c340192</link>
+<description>1700Z-1900Z, Apr 21</description>
+<guid>darc-calendar://ruhr-aktivit-t-2027-04-21T17:00:00Z</guid>
 </item>
 <item>
 <title>CWT Mini Contest</title>
@@ -2259,7 +2277,7 @@
 </item>
 <item>
 <title>UKEI DX Contest</title>
-<link>https://www.ukeicc.com/dx-contest-rules.php</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/ukeidxcw.shtml</link>
 <description>1200Z, Apr 24 to 1200Z, Apr 25</description>
 <guid>darc-calendar://ukei-dx-contest-2027-04-24T12:00:00Z</guid>
 </item>
@@ -2270,10 +2288,16 @@
 <guid>darc-calendar://sp-activity-2027-04-20T17:00:00Z</guid>
 </item>
 <item>
+<title>CWT Mini Contest</title>
+<link>https://cwops.org/cwops-tests/</link>
+<description>1900Z-2000Z, Apr 21</description>
+<guid>darc-calendar://cwt-mini-contest-2027-04-21T19:00:00Z</guid>
+</item>
+<item>
 <title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
-<description>1900Z-2030Z, Apr 21</description>
-<guid>darc-calendar://rsgb-cc-2027-04-21T19:00:00Z</guid>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
+<description>1900Z-2030Z, Apr 22</description>
+<guid>darc-calendar://rsgb-cc-2027-04-22T19:00:00Z</guid>
 </item>
 <item>
 <title>SP DX RTTY</title>
@@ -2283,21 +2307,33 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=uhfukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=uhfukac</link>
 <description>1900Z-2130Z, Apr 20</description>
 <guid>darc-calendar://rsgb-activity-2027-04-20T19:00:00Z</guid>
 </item>
 <item>
-<title>Helvetia Contest</title>
-<link>https://uska.ch/events/uska-helvetia-contest-h26/</link>
-<description>1300Z, Apr 24 to 1259Z, Apr 25</description>
-<guid>darc-calendar://helvetia-contest-2027-04-24T13:00:00Z</guid>
+<title>RSGB CC</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
+<description>1900Z-2030Z, Apr 21</description>
+<guid>darc-calendar://rsgb-cc-2027-04-21T19:00:00Z</guid>
+</item>
+<item>
+<title>FT4 Fieldday</title>
+<link>http://www.darc.de/der-club/referate/conteste/darc-contestkalender/regeln/arrlrttyrup/</link>
+<description>1200Z, Apr 24 to 1200Z, Apr 25</description>
+<guid>darc-calendar://ft4-fieldday-2027-04-24T12:00:00Z</guid>
 </item>
 <item>
 <title>TTC-SPCWC</title>
 <link>https://spcwc.pl/ttc/rules/en</link>
 <description>1930Z-2029Z, Apr 20</description>
 <guid>darc-calendar://ttc-spcwc-2027-04-20T19:30:00Z</guid>
+</item>
+<item>
+<title>Helvetia Contest</title>
+<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/KW_Contest_Reglement_2021_01_30_DE.pdf</link>
+<description>1300Z, Apr 24 to 1259Z, Apr 25</description>
+<guid>darc-calendar://helvetia-contest-2027-04-24T13:00:00Z</guid>
 </item>
 <item>
 <title>2m Einsteiger Contest</title>
@@ -2355,7 +2391,7 @@
 </item>
 <item>
 <title>RSGB FT4 Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80m_ft4.shtml</link>
 <description>1900Z-2100Z, Apr 26</description>
 <guid>darc-calendar://rsgb-ft4-contest-2027-04-26T19:00:00Z</guid>
 </item>
@@ -2370,12 +2406,6 @@
 <link>https://www.ukeicc.com/80m-rules.php</link>
 <description>2000Z-2100Z, Apr 28</description>
 <guid>darc-calendar://ukei-80m-contest-2027-04-28T20:00:00Z</guid>
-</item>
-<item>
-<title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
-<description>1900Z-2030Z, Apr 29</description>
-<guid>darc-calendar://rsgb-cc-2027-04-29T19:00:00Z</guid>
 </item>
 <item>
 <title>RSGB Activ.</title>
@@ -2402,9 +2432,15 @@
 <guid>darc-calendar://agcw-qrp-qrp-party-2027-05-01T13:00:00Z</guid>
 </item>
 <item>
+<title>DIG-QSO-Party UKW</title>
+<link>https://diplom-interessen-gruppe.info/wp-content/uploads/2025/01/2025_DIG-Contest-Ausschreibungen-Partys-EN.pdf</link>
+<description>1300Z-1400Z, May 1</description>
+<guid>darc-calendar://dig-qso-party-ukw-2027-05-01T13:00:00Z</guid>
+</item>
+<item>
 <title>DARC UKW-Wettbewerb</title>
 <link>https://www.darc.de/der-club/referate/conteste/ukw/tnukwcontest002/tnukwcontest007001/</link>
-<description>1400Z, May 1 to 1359Z, May 2</description>
+<description>1400Z-1359Z, May 1</description>
 <guid>darc-calendar://darc-ukw-wettbewerb-2027-05-01T14:00:00Z</guid>
 </item>
 <item>
@@ -2462,10 +2498,16 @@
 <guid>darc-calendar://cwt-mini-contest-2027-05-05T19:00:00Z</guid>
 </item>
 <item>
-<title>DIG-QSO-Party UKW</title>
-<link>https://diplom-interessen-gruppe.info/wp-content/uploads/2025/01/2025_DIG-Contest-Ausschreibungen-Partys-EN.pdf</link>
-<description>1300Z-1600Z, May 8</description>
-<guid>darc-calendar://dig-qso-party-ukw-2027-05-08T13:00:00Z</guid>
+<title>RSGB RoLo Contest</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/rolo.shtml</link>
+<description>1900Z-2030Z, May 6</description>
+<guid>darc-calendar://rsgb-rolo-contest-2027-05-06T19:00:00Z</guid>
+</item>
+<item>
+<title>Franken Contest</title>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/b/Frankencontest/Ausschreibungen/Ausschreibung_Frankencontest_2026.pdf</link>
+<description>1500Z-1900Z, May 8</description>
+<guid>darc-calendar://franken-contest-2027-05-08T15:00:00Z</guid>
 </item>
 <item>
 <title>Franken Contest</title>
@@ -2480,14 +2522,14 @@
 <guid>darc-calendar://gma-contest-2027-05-04T17:00:00Z</guid>
 </item>
 <item>
-<title>Franken Contest</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/b/Frankencontest/Ausschreibungen/Ausschreibung_Frankencontest_2026.pdf</link>
-<description>1500Z-1900Z, May 8</description>
-<guid>darc-calendar://franken-contest-2027-05-08T15:00:00Z</guid>
+<title>Rheinland-Pfalz-Aktivitätsabend</title>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/k/raa2026/raa-ausschreibung-2026.pdf</link>
+<description>1600Z-1800Z, May 8</description>
+<guid>darc-calendar://rheinland-pfalz-aktivit-tsabend-2027-05-08T16:00:00Z</guid>
 </item>
 <item>
 <title>RSGB 70MHz Contest</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=cw70MHz</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=cw70MHz</link>
 <description>0900Z-1200Z, May 9</description>
 <guid>darc-calendar://rsgb-70mhz-contest-2027-05-09T09:00:00Z</guid>
 </item>
@@ -2496,12 +2538,6 @@
 <link>https://vushf.dk/contest/rules/nac-open/</link>
 <description>1700Z-2100Z, May 4</description>
 <guid>darc-calendar://nrau-activity-2027-05-04T17:00:00Z</guid>
-</item>
-<item>
-<title>Rheinland-Pfalz-Aktivitätsabend</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/k/raa2026/raa-ausschreibung-2026.pdf</link>
-<description>1600Z-1800Z, May 8</description>
-<guid>darc-calendar://rheinland-pfalz-aktivit-tsabend-2027-05-08T16:00:00Z</guid>
 </item>
 <item>
 <title>Sunday Race</title>
@@ -2535,7 +2571,7 @@
 </item>
 <item>
 <title>Westfalen Süd</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf</link>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2026.pdf</link>
 <description>1700Z-1900Z, May 11</description>
 <guid>darc-calendar://westfalen-s-d-2027-05-11T17:00:00Z</guid>
 </item>
@@ -2565,7 +2601,7 @@
 </item>
 <item>
 <title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
 <description>1900Z-2030Z, May 10</description>
 <guid>darc-calendar://rsgb-cc-2027-05-10T19:00:00Z</guid>
 </item>
@@ -2649,7 +2685,7 @@
 </item>
 <item>
 <title>RSGB 144 MHz May Contest</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=may144</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=may144</link>
 <description>1400Z, May 15 to 1400Z, May 16</description>
 <guid>darc-calendar://rsgb-144-mhz-may-contest-2027-05-15T14:00:00Z</guid>
 </item>
@@ -2670,18 +2706,6 @@
 <link>http://www.lrsf.lt/en/balticcontestrules/</link>
 <description>2100Z, May 15 to 0200Z, May 16</description>
 <guid>darc-calendar://baltic-contest-2027-05-15T21:00:00Z</guid>
-</item>
-<item>
-<title>9A Activity Contest</title>
-<link>https://hrvhf.net/index.php/9a-activity-contest</link>
-<description>0700Z-1200Z, May 16</description>
-<guid>darc-calendar://9a-activity-contest-2027-05-16T07:00:00Z</guid>
-</item>
-<item>
-<title>S5 Activity</title>
-<link>http://zrsmaraton.hamradio.si/ZRS-maraton-2021.pdf</link>
-<description>0700Z-1259Z, May 16</description>
-<guid>darc-calendar://s5-activity-2027-05-16T07:00:00Z</guid>
 </item>
 <item>
 <title>GMA Contest</title>
@@ -2738,22 +2762,16 @@
 <guid>darc-calendar://hamburg-contest-2027-05-23T10:00:00Z</guid>
 </item>
 <item>
-<title>RSGB FT4 Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml</link>
-<description>1900Z-2100Z, May 17</description>
-<guid>darc-calendar://rsgb-ft4-contest-2027-05-17T19:00:00Z</guid>
-</item>
-<item>
 <title>SP Activity</title>
 <link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
 <description>1700Z-2100Z, May 18</description>
 <guid>darc-calendar://sp-activity-2027-05-18T17:00:00Z</guid>
 </item>
 <item>
-<title>CWT Mini Contest</title>
-<link>https://cwops.org/cwops-tests/</link>
-<description>1900Z-2000Z, May 19</description>
-<guid>darc-calendar://cwt-mini-contest-2027-05-19T19:00:00Z</guid>
+<title>Ruhr-Aktivität</title>
+<link>https://www.darc.de/der-club/distrikte/l/referat-fuer-funkbetrieb/#c340192</link>
+<description>1700Z-1900Z, May 19</description>
+<guid>darc-calendar://ruhr-aktivit-t-2027-05-19T17:00:00Z</guid>
 </item>
 <item>
 <title>NRAU Activity</title>
@@ -2774,10 +2792,10 @@
 <guid>darc-calendar://darc-hell-kurzcontest-2027-05-18T18:00:00Z</guid>
 </item>
 <item>
-<title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
-<description>1900Z-2030Z, May 19</description>
-<guid>darc-calendar://rsgb-cc-2027-05-19T19:00:00Z</guid>
+<title>CWT Mini Contest</title>
+<link>https://cwops.org/cwops-tests/</link>
+<description>1900Z-2000Z, May 19</description>
+<guid>darc-calendar://cwt-mini-contest-2027-05-19T19:00:00Z</guid>
 </item>
 <item>
 <title>SP Activity</title>
@@ -2787,9 +2805,15 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=uhfukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=uhfukac</link>
 <description>1900Z-2130Z, May 18</description>
 <guid>darc-calendar://rsgb-activity-2027-05-18T19:00:00Z</guid>
+</item>
+<item>
+<title>RSGB CC</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
+<description>1900Z-2030Z, May 19</description>
+<guid>darc-calendar://rsgb-cc-2027-05-19T19:00:00Z</guid>
 </item>
 <item>
 <title>RSGB Activity</title>
@@ -2834,6 +2858,12 @@
 <guid>darc-calendar://cq-ww-wpx-cw-contest-2027-05-29T00:00:00Z</guid>
 </item>
 <item>
+<title>RSGB FT4 Contest</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80m_ft4.shtml</link>
+<description>1900Z-2100Z, May 24</description>
+<guid>darc-calendar://rsgb-ft4-contest-2027-05-24T19:00:00Z</guid>
+</item>
+<item>
 <title>NRAU Activity</title>
 <link>https://vushf.dk/contest/rules/nac-open/</link>
 <description>1700Z-2100Z, May 25</description>
@@ -2841,9 +2871,9 @@
 </item>
 <item>
 <title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
-<description>2000Z-2130Z, May 27</description>
-<guid>darc-calendar://rsgb-cc-2027-05-27T20:00:00Z</guid>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
+<description>1900Z-2030Z, May 27</description>
+<guid>darc-calendar://rsgb-cc-2027-05-27T19:00:00Z</guid>
 </item>
 <item>
 <title>Bayerischer Bergtag</title>
@@ -2910,12 +2940,6 @@
 <link>https://nedtest.cz/index_en.html</link>
 <description>1730Z-1800Z, Jun 6</description>
 <guid>darc-calendar://sunday-race-2027-06-06T17:30:00Z</guid>
-</item>
-<item>
-<title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
-<description>1900Z-2030Z, May 31</description>
-<guid>darc-calendar://rsgb-cc-2027-05-31T19:00:00Z</guid>
 </item>
 <item>
 <title>GMA Contest</title>
@@ -2997,7 +3021,7 @@
 </item>
 <item>
 <title>Westfalen Süd</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf</link>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2026.pdf</link>
 <description>1700Z-1900Z, Jun 8</description>
 <guid>darc-calendar://westfalen-s-d-2027-06-08T17:00:00Z</guid>
 </item>
@@ -3054,12 +3078,6 @@
 <link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
 <description>1700Z-2100Z, Jun 8</description>
 <guid>darc-calendar://sp-activity-2027-06-08T17:00:00Z</guid>
-</item>
-<item>
-<title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
-<description>1900Z-2030Z, Jun 9</description>
-<guid>darc-calendar://rsgb-cc-2027-06-09T19:00:00Z</guid>
 </item>
 <item>
 <title>SP Activity</title>
@@ -3158,22 +3176,16 @@
 <guid>darc-calendar://jarl-all-asian-dx-contest-2027-06-19T00:00:00Z</guid>
 </item>
 <item>
-<title>RSGB FT4 Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml</link>
-<description>1900Z-2100Z, Jun 14</description>
-<guid>darc-calendar://rsgb-ft4-contest-2027-06-14T19:00:00Z</guid>
-</item>
-<item>
 <title>SP Activity</title>
 <link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
 <description>1700Z-2100Z, Jun 15</description>
 <guid>darc-calendar://sp-activity-2027-06-15T17:00:00Z</guid>
 </item>
 <item>
-<title>CWT Mini Contest</title>
-<link>https://cwops.org/cwops-tests/</link>
-<description>1900Z-2000Z, Jun 16</description>
-<guid>darc-calendar://cwt-mini-contest-2027-06-16T19:00:00Z</guid>
+<title>Ruhr-Aktivität</title>
+<link>https://www.darc.de/der-club/distrikte/l/referat-fuer-funkbetrieb/#c340192</link>
+<description>1700Z-1900Z, Jun 16</description>
+<guid>darc-calendar://ruhr-aktivit-t-2027-06-16T17:00:00Z</guid>
 </item>
 <item>
 <title>NRAU Activity</title>
@@ -3195,9 +3207,15 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=uhfukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=uhfukac</link>
 <description>1900Z-2130Z, Jun 15</description>
 <guid>darc-calendar://rsgb-activity-2027-06-15T19:00:00Z</guid>
+</item>
+<item>
+<title>CWT Mini Contest</title>
+<link>https://cwops.org/cwops-tests/</link>
+<description>1900Z-2000Z, Jun 16</description>
+<guid>darc-calendar://cwt-mini-contest-2027-06-16T19:00:00Z</guid>
 </item>
 <item>
 <title>SP Activity</title>
@@ -3216,6 +3234,12 @@
 <link>https://spcwc.pl/ttc/rules/en</link>
 <description>1930Z-2029Z, Jun 15</description>
 <guid>darc-calendar://ttc-spcwc-2027-06-15T19:30:00Z</guid>
+</item>
+<item>
+<title>RSGB CC</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
+<description>1900Z-2030Z, Jun 16</description>
+<guid>darc-calendar://rsgb-cc-2027-06-16T19:00:00Z</guid>
 </item>
 <item>
 <title>RSGB Activity</title>
@@ -3297,7 +3321,7 @@
 </item>
 <item>
 <title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
 <description>1900Z-2030Z, Jun 24</description>
 <guid>darc-calendar://rsgb-cc-2027-06-24T19:00:00Z</guid>
 </item>
@@ -3350,6 +3374,12 @@
 <guid>darc-calendar://cwt-mini-contest-2027-06-30T19:00:00Z</guid>
 </item>
 <item>
+<title>RSGB FT4 Contest</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80m_ft4.shtml</link>
+<description>1900Z-2100Z, Jun 28</description>
+<guid>darc-calendar://rsgb-ft4-contest-2027-06-28T19:00:00Z</guid>
+</item>
+<item>
 <title>Canada Day</title>
 <link>https://www.rac.ca/contesting-results/</link>
 <description>0000Z-2359Z, Jul 1</description>
@@ -3366,6 +3396,12 @@
 <link>https://cwops.org/cwops-tests/</link>
 <description>0700Z-0800Z, Jul 1</description>
 <guid>darc-calendar://cwt-mini-contest-2027-07-01T07:00:00Z</guid>
+</item>
+<item>
+<title>FT4 Fieldday</title>
+<link>https://ft4fd.com/rules/</link>
+<description>1200Z, Jul 3 to 1200Z, Jul 4</description>
+<guid>darc-calendar://ft4-fieldday-2027-07-03T12:00:00Z</guid>
 </item>
 <item>
 <title>DARC UKW-Wettbewerb</title>
@@ -3423,7 +3459,7 @@
 </item>
 <item>
 <title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
 <description>1900Z-2030Z, Jul 5</description>
 <guid>darc-calendar://rsgb-cc-2027-07-05T19:00:00Z</guid>
 </item>
@@ -3501,7 +3537,7 @@
 </item>
 <item>
 <title>Westfalen Süd</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf</link>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2026.pdf</link>
 <description>1700Z-1900Z, Jul 13</description>
 <guid>darc-calendar://westfalen-s-d-2027-07-13T17:00:00Z</guid>
 </item>
@@ -3555,7 +3591,7 @@
 </item>
 <item>
 <title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
 <description>1900Z-2030Z, Jul 14</description>
 <guid>darc-calendar://rsgb-cc-2027-07-14T19:00:00Z</guid>
 </item>
@@ -3572,10 +3608,10 @@
 <guid>darc-calendar://rsgb-trophy-contest-2027-07-17T14:00:00Z</guid>
 </item>
 <item>
-<title>RSGB LP Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/rqrp.shtml</link>
+<title>Intern. QRP Contest</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/rqrp.shtml</link>
 <description>0900Z-1600Z, Jul 18</description>
-<guid>darc-calendar://rsgb-lp-contest-2027-07-18T09:00:00Z</guid>
+<guid>darc-calendar://intern-qrp-contest-2027-07-18T09:00:00Z</guid>
 </item>
 <item>
 <title>DARC RTTY-Kurzcontest</title>
@@ -3651,7 +3687,7 @@
 </item>
 <item>
 <title>Ruhr-Aktivität</title>
-<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Ruhrgebietsaktivit%C3%A4t_UKW.pdf</link>
+<link>https://www.darc.de/der-club/distrikte/l/referat-fuer-funkbetrieb/#c340192</link>
 <description>1700Z-1900Z, Jul 21</description>
 <guid>darc-calendar://ruhr-aktivit-t-2027-07-21T17:00:00Z</guid>
 </item>
@@ -3663,7 +3699,7 @@
 </item>
 <item>
 <title>IOTA Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/riota.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/riota.shtml</link>
 <description>1200Z, Jul 24 to 1200Z, Jul 25</description>
 <guid>darc-calendar://iota-contest-2027-07-24T12:00:00Z</guid>
 </item>
@@ -3681,7 +3717,7 @@
 </item>
 <item>
 <title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80mcc.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
 <description>1900Z-2030Z, Jul 22</description>
 <guid>darc-calendar://rsgb-cc-2027-07-22T19:00:00Z</guid>
 </item>
@@ -3693,7 +3729,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=uhfukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=uhfukac</link>
 <description>1900Z-2130Z, Jul 20</description>
 <guid>darc-calendar://rsgb-activity-2027-07-20T19:00:00Z</guid>
 </item>
@@ -3741,7 +3777,7 @@
 </item>
 <item>
 <title>RSGB FT4 Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80m_ft4.shtml</link>
 <description>1900Z-2100Z, Jul 26</description>
 <guid>darc-calendar://rsgb-ft4-contest-2027-07-26T19:00:00Z</guid>
 </item>
@@ -3762,12 +3798,6 @@
 <link>https://spcwc.pl/ttc/rules/en</link>
 <description>1930Z-2029Z, Jul 27</description>
 <guid>darc-calendar://ttc-spcwc-2027-07-27T19:30:00Z</guid>
-</item>
-<item>
-<title>EUHF Championship</title>
-<link>https://www.darc.de/der-club/referate/conteste/ukw/tnukwcontest003/tnukwcontest007004/</link>
-<description>1200Z-2359Z, Aug 1</description>
-<guid>darc-calendar://euhf-championship-2027-08-01T12:00:00Z</guid>
 </item>
 <item>
 <title>Sunday Race</title>
@@ -3798,6 +3828,12 @@
 <link>https://cwops.org/cwops-tests/</link>
 <description>0700Z-0800Z, Aug 5</description>
 <guid>darc-calendar://cwt-mini-contest-2027-08-05T07:00:00Z</guid>
+</item>
+<item>
+<title>EUHF Championship</title>
+<link>https://euhf.s5cc.eu/rules/euhfc_rules_latest.pdf</link>
+<description>1200Z-2359Z, Aug 7</description>
+<guid>darc-calendar://euhf-championship-2027-08-07T12:00:00Z</guid>
 </item>
 <item>
 <title>Alpe Adria Contest</title>
@@ -3885,7 +3921,7 @@
 </item>
 <item>
 <title>Westfalen Süd</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf</link>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2026.pdf</link>
 <description>1700Z-1900Z, Aug 10</description>
 <guid>darc-calendar://westfalen-s-d-2027-08-10T17:00:00Z</guid>
 </item>
@@ -4052,30 +4088,6 @@
 <guid>darc-calendar://cwt-mini-contest-2027-08-19T07:00:00Z</guid>
 </item>
 <item>
-<title>RSGB FT4 Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml</link>
-<description>1900Z-2100Z, Aug 16</description>
-<guid>darc-calendar://rsgb-ft4-contest-2027-08-16T19:00:00Z</guid>
-</item>
-<item>
-<title>SP Activity</title>
-<link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
-<description>1700Z-2100Z, Aug 17</description>
-<guid>darc-calendar://sp-activity-2027-08-17T17:00:00Z</guid>
-</item>
-<item>
-<title>Ruhr-Aktivität</title>
-<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Ruhrgebietsaktivit%C3%A4t_UKW.pdf</link>
-<description>1700Z-1900Z, Aug 18</description>
-<guid>darc-calendar://ruhr-aktivit-t-2027-08-18T17:00:00Z</guid>
-</item>
-<item>
-<title>NRAU Activity</title>
-<link>https://vushf.dk/contest/rules/nac-open/</link>
-<description>1700Z-2100Z, Aug 19</description>
-<guid>darc-calendar://nrau-activity-2027-08-19T17:00:00Z</guid>
-</item>
-<item>
 <title>Rheinland-Pfalz-Aktivitätsabend</title>
 <link>https://www.darc.de/fileadmin/filemounts/distrikte/k/raa2026/raa-ausschreibung-2026.pdf</link>
 <description>1600Z-1800Z, Aug 21</description>
@@ -4086,6 +4098,30 @@
 <link>https://www.darc.de/der-club/distrikte/l/ortsverbaende/33/2m-einsteiger-contest/</link>
 <description>1300Z-1500Z, Aug 22</description>
 <guid>darc-calendar://2m-einsteiger-contest-2027-08-22T13:00:00Z</guid>
+</item>
+<item>
+<title>SP Activity</title>
+<link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
+<description>1700Z-2100Z, Aug 17</description>
+<guid>darc-calendar://sp-activity-2027-08-17T17:00:00Z</guid>
+</item>
+<item>
+<title>Ruhr-Aktivität</title>
+<link>https://www.darc.de/der-club/distrikte/l/referat-fuer-funkbetrieb/#c340192</link>
+<description>1700Z-1900Z, Aug 18</description>
+<guid>darc-calendar://ruhr-aktivit-t-2027-08-18T17:00:00Z</guid>
+</item>
+<item>
+<title>NRAU Activity</title>
+<link>https://vushf.dk/contest/rules/nac-open/</link>
+<description>1700Z-2100Z, Aug 19</description>
+<guid>darc-calendar://nrau-activity-2027-08-19T17:00:00Z</guid>
+</item>
+<item>
+<title>Sunday Race</title>
+<link>https://nedtest.cz/index_en.html</link>
+<description>1730Z-1800Z, Aug 22</description>
+<guid>darc-calendar://sunday-race-2027-08-22T17:30:00Z</guid>
 </item>
 <item>
 <title>DARC HELL-Kurzcontest</title>
@@ -4106,14 +4142,8 @@
 <guid>darc-calendar://sp-activity-2027-08-19T17:00:00Z</guid>
 </item>
 <item>
-<title>Sunday Race</title>
-<link>https://nedtest.cz/index_en.html</link>
-<description>1730Z-1800Z, Aug 22</description>
-<guid>darc-calendar://sunday-race-2027-08-22T17:30:00Z</guid>
-</item>
-<item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=uhfukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=uhfukac</link>
 <description>1900Z-2130Z, Aug 17</description>
 <guid>darc-calendar://rsgb-activity-2027-08-17T19:00:00Z</guid>
 </item>
@@ -4158,6 +4188,12 @@
 <link>https://rttyops.com/index.php/contests/cq-rttyops-ww-scry-rtty/cq-rttyops-ww-scry2-rtty-rules</link>
 <description>2200Z, Aug 27 to 2359Z, Aug 29</description>
 <guid>darc-calendar://rttyops-ww-dx-ry-contest-2027-08-27T22:00:00Z</guid>
+</item>
+<item>
+<title>RSGB FT4 Contest</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80m_ft4.shtml</link>
+<description>1900Z-2100Z, Aug 23</description>
+<guid>darc-calendar://rsgb-ft4-contest-2027-08-23T19:00:00Z</guid>
 </item>
 <item>
 <title>NRAU Activity</title>
@@ -4341,7 +4377,7 @@
 </item>
 <item>
 <title>RSGB Autumn</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/rautumn.shtml</link>
 <description>1900Z-2030Z, Sep 6</description>
 <guid>darc-calendar://rsgb-autumn-2027-09-06T19:00:00Z</guid>
 </item>
@@ -4389,7 +4425,7 @@
 </item>
 <item>
 <title>Westfalen Süd</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf</link>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2026.pdf</link>
 <description>1700Z-1900Z, Sep 14</description>
 <guid>darc-calendar://westfalen-s-d-2027-09-14T17:00:00Z</guid>
 </item>
@@ -4419,7 +4455,7 @@
 </item>
 <item>
 <title>Ruhr-Aktivität</title>
-<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Ruhrgebietsaktivit%C3%A4t_UKW.pdf</link>
+<link>https://www.darc.de/der-club/distrikte/l/referat-fuer-funkbetrieb/#c340192</link>
 <description>1700Z-1900Z, Sep 15</description>
 <guid>darc-calendar://ruhr-aktivit-t-2027-09-15T17:00:00Z</guid>
 </item>
@@ -4467,7 +4503,7 @@
 </item>
 <item>
 <title>RSGB Autumn</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/rautumn.shtml</link>
 <description>1900Z-2030Z, Sep 15</description>
 <guid>darc-calendar://rsgb-autumn-2027-09-15T19:00:00Z</guid>
 </item>
@@ -4563,7 +4599,7 @@
 </item>
 <item>
 <title>RSGB Autumn</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/rautumn.shtml</link>
 <description>1900Z-2030Z, Sep 23</description>
 <guid>darc-calendar://rsgb-autumn-2027-09-23T19:00:00Z</guid>
 </item>
@@ -4575,7 +4611,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=uhfukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=uhfukac</link>
 <description>1900Z-2130Z, Sep 21</description>
 <guid>darc-calendar://rsgb-activity-2027-09-21T19:00:00Z</guid>
 </item>
@@ -4629,7 +4665,7 @@
 </item>
 <item>
 <title>RSGB FT4 Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80m_ft4.shtml</link>
 <description>1900Z-2100Z, Sep 27</description>
 <guid>darc-calendar://rsgb-ft4-contest-2027-09-27T19:00:00Z</guid>
 </item>
@@ -4638,6 +4674,12 @@
 <link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
 <description>1700Z-2100Z, Sep 28</description>
 <guid>darc-calendar://sp-activity-2027-09-28T17:00:00Z</guid>
+</item>
+<item>
+<title>RSGB RoLo Contest</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/rolo.shtml</link>
+<description>1900Z-2030Z, Sep 30</description>
+<guid>darc-calendar://rsgb-rolo-contest-2027-09-30T19:00:00Z</guid>
 </item>
 <item>
 <title>RSGB Activ.</title>
@@ -4682,6 +4724,12 @@
 <guid>darc-calendar://russian-digital-contest-2027-10-02T12:00:00Z</guid>
 </item>
 <item>
+<title>FT4 Fieldday</title>
+<link>https://ft4fd.com/rules/</link>
+<description>1200Z, Oct 2 to 1200Z, Oct 3</description>
+<guid>darc-calendar://ft4-fieldday-2027-10-02T12:00:00Z</guid>
+</item>
+<item>
 <title>IARU-R1 UHF/µW Contest</title>
 <link>https://www.darc.de/der-club/referate/conteste/ukw-conteste-start/tnukwcontest0/tnukwcontest005/</link>
 <description>1400Z, Oct 2 to 1359Z, Oct 3</description>
@@ -4700,16 +4748,16 @@
 <guid>darc-calendar://darc-hell-contest-2027-10-03T09:00:00Z</guid>
 </item>
 <item>
-<title>Rheinland-Pfalz-Aktivitätsabend</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/k/raa2026/raa-ausschreibung-2026.pdf</link>
-<description>1600Z-1800Z, Oct 2</description>
-<guid>darc-calendar://rheinland-pfalz-aktivit-tsabend-2027-10-02T16:00:00Z</guid>
-</item>
-<item>
 <title>Nordsee-Aktivitätstag</title>
 <link>https://www.darc.de/der-club/distrikte/i/conteste/#c9384</link>
-<description>0800Z-1400Z, Oct 2</description>
-<guid>darc-calendar://nordsee-aktivit-tstag-2027-10-02T08:00:00Z</guid>
+<description>0800Z-1400Z, Oct 3</description>
+<guid>darc-calendar://nordsee-aktivit-tstag-2027-10-03T08:00:00Z</guid>
+</item>
+<item>
+<title>Rheinland-Pfalz-Aktivitätsabend</title>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/k/raa2026/raa-ausschreibung-2026.pdf</link>
+<description>1600Z-1800Z, Oct 3</description>
+<guid>darc-calendar://rheinland-pfalz-aktivit-tsabend-2027-10-03T16:00:00Z</guid>
 </item>
 <item>
 <title>Sunday Race</title>
@@ -4773,7 +4821,7 @@
 </item>
 <item>
 <title>RSGB Autumn</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/rautumn.shtml</link>
 <description>1900Z-2030Z, Oct 4</description>
 <guid>darc-calendar://rsgb-autumn-2027-10-04T19:00:00Z</guid>
 </item>
@@ -4875,7 +4923,7 @@
 </item>
 <item>
 <title>Westfalen Süd</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf</link>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2026.pdf</link>
 <description>1700Z-1900Z, Oct 12</description>
 <guid>darc-calendar://westfalen-s-d-2027-10-12T17:00:00Z</guid>
 </item>
@@ -4935,7 +4983,7 @@
 </item>
 <item>
 <title>RSGB Autumn</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/rautumn.shtml</link>
 <description>1900Z-2030Z, Oct 13</description>
 <guid>darc-calendar://rsgb-autumn-2027-10-13T19:00:00Z</guid>
 </item>
@@ -5067,9 +5115,15 @@
 </item>
 <item>
 <title>UKEI DX Contest</title>
-<link>https://www.ukeicc.com/dx-contest-rules.php</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/ukeidxssb.shtml</link>
 <description>1200Z, Oct 23 to 1200Z, Oct 24</description>
 <guid>darc-calendar://ukei-dx-contest-2027-10-23T12:00:00Z</guid>
+</item>
+<item>
+<title>RSGB FT4 Contest</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80m_ft4.shtml</link>
+<description>1900Z-2100Z, Oct 18</description>
+<guid>darc-calendar://rsgb-ft4-contest-2027-10-18T19:00:00Z</guid>
 </item>
 <item>
 <title>SP Activity</title>
@@ -5079,15 +5133,9 @@
 </item>
 <item>
 <title>Ruhr-Aktivität</title>
-<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Ruhrgebietsaktivit%C3%A4t_UKW.pdf</link>
+<link>https://www.darc.de/der-club/distrikte/l/referat-fuer-funkbetrieb/#c340192</link>
 <description>1700Z-1900Z, Oct 20</description>
 <guid>darc-calendar://ruhr-aktivit-t-2027-10-20T17:00:00Z</guid>
-</item>
-<item>
-<title>RSGB Autumn</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml</link>
-<description>1900Z-2030Z, Oct 21</description>
-<guid>darc-calendar://rsgb-autumn-2027-10-21T19:00:00Z</guid>
 </item>
 <item>
 <title>Sunday Race</title>
@@ -5097,7 +5145,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=uhfukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=uhfukac</link>
 <description>1900Z-2130Z, Oct 19</description>
 <guid>darc-calendar://rsgb-activity-2027-10-19T19:00:00Z</guid>
 </item>
@@ -5144,16 +5192,16 @@
 <guid>darc-calendar://wwdx-contest-ssb-2027-10-30T00:00:00Z</guid>
 </item>
 <item>
-<title>RSGB FT4 Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml</link>
-<description>2000Z-2200Z, Oct 25</description>
-<guid>darc-calendar://rsgb-ft4-contest-2027-10-25T20:00:00Z</guid>
-</item>
-<item>
 <title>SP Activity</title>
 <link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
 <description>1700Z-2100Z, Oct 26</description>
 <guid>darc-calendar://sp-activity-2027-10-26T17:00:00Z</guid>
+</item>
+<item>
+<title>RSGB Autumn</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/rautumn.shtml</link>
+<description>1900Z-2030Z, Oct 28</description>
+<guid>darc-calendar://rsgb-autumn-2027-10-28T19:00:00Z</guid>
 </item>
 <item>
 <title>Sunday Race</title>
@@ -5174,478 +5222,460 @@
 <guid>darc-calendar://ttc-spcwc-2027-10-26T19:30:00Z</guid>
 </item>
 <item>
-<title>Russian Multimode Contest</title>
-<link>https://www.rdrclub.ru/russian-ww-multimode-contest/159-rus-ww-multimode-contest</link>
-<description>1200Z, Oct 31 to 1159Z, Nov 1</description>
-<guid>darc-calendar://russian-multimode-contest-2026-10-31T12:00:00Z</guid>
-</item>
-<item>
-<title>UKEI DX Contest</title>
-<link>https://www.ukeicc.com/dx-contest-rules.php</link>
-<description>1200Z, Oct 31 to 1200Z, Nov 1</description>
-<guid>darc-calendar://ukei-dx-contest-2026-10-31T12:00:00Z</guid>
-</item>
-<item>
 <title>SK Memorial</title>
 <link>https://skmc.hu/en/rules</link>
 <description>0600Z-0859Z, Nov 1</description>
-<guid>darc-calendar://sk-memorial-2026-11-01T06:00:00Z</guid>
+<guid>darc-calendar://sk-memorial-2027-11-01T06:00:00Z</guid>
+</item>
+<item>
+<title>Westfalen Nord</title>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/n/Vorstand_Referenten/Funkbetrieb/WNA_Ausschreibung_2026.pdf</link>
+<description>1800Z-2000Z, Nov 2</description>
+<guid>darc-calendar://westfalen-nord-2027-11-02T18:00:00Z</guid>
+</item>
+<item>
+<title>FT8 Activity</title>
+<link>https://ft8activity.eu/rules/</link>
+<description>1700Z-2100Z, Nov 3</description>
+<guid>darc-calendar://ft8-activity-2027-11-03T17:00:00Z</guid>
+</item>
+<item>
+<title>CWT Mini Contest</title>
+<link>https://cwops.org/cwops-tests/</link>
+<description>0700Z-0800Z, Nov 4</description>
+<guid>darc-calendar://cwt-mini-contest-2027-11-04T07:00:00Z</guid>
+</item>
+<item>
+<title>OK/OM DX CW Contest</title>
+<link>http://okomdx.crk.cz/index.php?page=CW-rules-english</link>
+<description>1200Z, Nov 6 to 1159Z, Nov 7</description>
+<guid>darc-calendar://ok-om-dx-cw-contest-2027-11-06T12:00:00Z</guid>
 </item>
 <item>
 <title>Holzhammer CT</title>
 <link>http://www.ov-g22.de/html/hh-contest.html</link>
 <description>0700Z-1200Z, Nov 1</description>
-<guid>darc-calendar://holzhammer-ct-2026-11-01T07:00:00Z</guid>
-</item>
-<item>
-<title>HSC-CW Contest</title>
-<link>https://hsc.lima-city.de/de/konteste.html</link>
-<description>1400Z-1700Z, Nov 1</description>
-<guid>darc-calendar://hsc-cw-contest-2026-11-01T14:00:00Z</guid>
-</item>
-<item>
-<title>Sunday Race</title>
-<link>https://nedtest.cz/index_en.html</link>
-<description>1500Z-1530Z, Nov 1</description>
-<guid>darc-calendar://sunday-race-2026-11-01T15:00:00Z</guid>
-</item>
-<item>
-<title>OK1WC Memorial</title>
-<link>https://memorial-ok1wc.cz/index.php?page=rules2l</link>
-<description>1630Z-1729Z, Nov 2</description>
-<guid>darc-calendar://ok1wc-memorial-2026-11-02T16:30:00Z</guid>
-</item>
-<item>
-<title>Westfalen Nord</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/n/Vorstand_Referenten/Funkbetrieb/WNA_Ausschreibung_2026.pdf</link>
-<description>1800Z-2000Z, Nov 3</description>
-<guid>darc-calendar://westfalen-nord-2026-11-03T18:00:00Z</guid>
-</item>
-<item>
-<title>FT8 Activity</title>
-<link>https://ft8activity.eu/rules/</link>
-<description>1700Z-2100Z, Nov 4</description>
-<guid>darc-calendar://ft8-activity-2026-11-04T17:00:00Z</guid>
-</item>
-<item>
-<title>CWT Mini Contest</title>
-<link>https://cwops.org/cwops-tests/</link>
-<description>0700Z-0800Z, Nov 5</description>
-<guid>darc-calendar://cwt-mini-contest-2026-11-05T07:00:00Z</guid>
-</item>
-<item>
-<title>IARU-R1 MM CW Contest</title>
-<link>https://www.darc.de/der-club/referate/conteste/ukw-conteste-start/tnukwcontest0/tnukwcontest006/</link>
-<description>1400Z, Nov 7 to 1359Z, Nov 8</description>
-<guid>darc-calendar://iaru-r1-mm-cw-contest-2026-11-07T14:00:00Z</guid>
-</item>
-<item>
-<title>RSGB Autumn</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml</link>
-<description>2000Z-2130Z, Nov 2</description>
-<guid>darc-calendar://rsgb-autumn-2026-11-02T20:00:00Z</guid>
+<guid>darc-calendar://holzhammer-ct-2027-11-01T07:00:00Z</guid>
 </item>
 <item>
 <title>GMA Contest</title>
 <link>https://www.cqgma.org/doc/GMAC_Rules.pdf</link>
-<description>1800Z-2200Z, Nov 3</description>
-<guid>darc-calendar://gma-contest-2026-11-03T18:00:00Z</guid>
+<description>1800Z-2200Z, Nov 2</description>
+<guid>darc-calendar://gma-contest-2027-11-02T18:00:00Z</guid>
 </item>
 <item>
 <title>CWT Mini Contest</title>
 <link>https://cwops.org/cwops-tests/</link>
-<description>1900Z-2000Z, Nov 4</description>
-<guid>darc-calendar://cwt-mini-contest-2026-11-04T19:00:00Z</guid>
-</item>
-<item>
-<title>FIRAC Contest</title>
-<link>http://www.firac.de/FIRAC_HF_CONTEST_D.pdf</link>
-<description>0700Z-1700Z, Nov 8</description>
-<guid>darc-calendar://firac-contest-2026-11-08T07:00:00Z</guid>
-</item>
-<item>
-<title>NRAU Activity</title>
-<link>https://vushf.dk/contest/rules/nac-open/</link>
-<description>1800Z-2200Z, Nov 3</description>
-<guid>darc-calendar://nrau-activity-2026-11-03T18:00:00Z</guid>
-</item>
-<item>
-<title>50. IPA Radio Club Contest</title>
-<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/IPARC_23.pdf</link>
-<description>0600Z-1800Z, Nov 7</description>
-<guid>darc-calendar://50-ipa-radio-club-contest-2026-11-07T06:00:00Z</guid>
-</item>
-<item>
-<title>50. IPA Radio Club Contest</title>
-<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/IPARC_23.pdf</link>
-<description>0600Z-1800Z, Nov 8</description>
-<guid>darc-calendar://50-ipa-radio-club-contest-2026-11-08T06:00:00Z</guid>
-</item>
-<item>
-<title>SP Activity</title>
-<link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
-<description>1800Z-2200Z, Nov 3</description>
-<guid>darc-calendar://sp-activity-2026-11-03T18:00:00Z</guid>
-</item>
-<item>
-<title>Sunday Race</title>
-<link>https://nedtest.cz/index_en.html</link>
-<description>1500Z-1530Z, Nov 8</description>
-<guid>darc-calendar://sunday-race-2026-11-08T15:00:00Z</guid>
-</item>
-<item>
-<title>TTC-SPCWC</title>
-<link>https://spcwc.pl/ttc/rules/en</link>
-<description>1930Z-2029Z, Nov 3</description>
-<guid>darc-calendar://ttc-spcwc-2026-11-03T19:30:00Z</guid>
-</item>
-<item>
-<title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=2mukac</link>
-<description>2000Z-2230Z, Nov 3</description>
-<guid>darc-calendar://rsgb-activity-2026-11-03T20:00:00Z</guid>
+<description>1900Z-2000Z, Nov 3</description>
+<guid>darc-calendar://cwt-mini-contest-2027-11-03T19:00:00Z</guid>
 </item>
 <item>
 <title>OK1WC Memorial</title>
 <link>https://memorial-ok1wc.cz/index.php?page=rules2l</link>
-<description>1630Z-1729Z, Nov 9</description>
-<guid>darc-calendar://ok1wc-memorial-2026-11-09T16:30:00Z</guid>
-</item>
-<item>
-<title>Westfalen Süd</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf</link>
-<description>1800Z-2000Z, Nov 10</description>
-<guid>darc-calendar://westfalen-s-d-2026-11-10T18:00:00Z</guid>
-</item>
-<item>
-<title>FT8 Activity</title>
-<link>https://ft8activity.eu/rules/</link>
-<description>1700Z-2100Z, Nov 11</description>
-<guid>darc-calendar://ft8-activity-2026-11-11T17:00:00Z</guid>
-</item>
-<item>
-<title>CWT Mini Contest</title>
-<link>https://cwops.org/cwops-tests/</link>
-<description>0700Z-0800Z, Nov 12</description>
-<guid>darc-calendar://cwt-mini-contest-2026-11-12T07:00:00Z</guid>
-</item>
-<item>
-<title>WAE DX Contest RTTY</title>
-<link>https://www.darc.de/der-club/referate/conteste/wae-dx-contest/regeln/</link>
-<description>0000Z, Nov 14 to 2359Z, Nov 15</description>
-<guid>darc-calendar://wae-dx-contest-rtty-2026-11-14T00:00:00Z</guid>
+<description>1630Z-1729Z, Nov 1</description>
+<guid>darc-calendar://ok1wc-memorial-2027-11-01T16:30:00Z</guid>
 </item>
 <item>
 <title>NRAU Activity</title>
 <link>https://vushf.dk/contest/rules/nac-open/</link>
-<description>1800Z-2200Z, Nov 10</description>
-<guid>darc-calendar://nrau-activity-2026-11-10T18:00:00Z</guid>
+<description>1800Z-2200Z, Nov 2</description>
+<guid>darc-calendar://nrau-activity-2027-11-02T18:00:00Z</guid>
 </item>
 <item>
-<title>CWT Mini Contest</title>
-<link>https://cwops.org/cwops-tests/</link>
-<description>1900Z-2000Z, Nov 11</description>
-<guid>darc-calendar://cwt-mini-contest-2026-11-11T19:00:00Z</guid>
+<title>IARU-R1 MM CW Contest</title>
+<link>https://www.darc.de/der-club/referate/conteste/ukw/tnukwcontest006/tnukwcontest007007/</link>
+<description>1400Z, Nov 6 to 1359Z, Nov 7</description>
+<guid>darc-calendar://iaru-r1-mm-cw-contest-2027-11-06T14:00:00Z</guid>
 </item>
 <item>
-<title>NRAU Activity</title>
-<link>https://vushf.dk/contest/rules/nac-open/</link>
-<description>1800Z-2200Z, Nov 12</description>
-<guid>darc-calendar://nrau-activity-2026-11-12T18:00:00Z</guid>
+<title>RSGB Autumn</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/rautumn.shtml</link>
+<description>2000Z-2130Z, Nov 1</description>
+<guid>darc-calendar://rsgb-autumn-2027-11-01T20:00:00Z</guid>
+</item>
+<item>
+<title>SP Activity</title>
+<link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
+<description>1800Z-2200Z, Nov 2</description>
+<guid>darc-calendar://sp-activity-2027-11-02T18:00:00Z</guid>
 </item>
 <item>
 <title>Japan DX Contest</title>
 <link>https://jidx.org/jidxrule-e.html</link>
-<description>0700Z, Nov 14 to 1300Z, Nov 15</description>
-<guid>darc-calendar://japan-dx-contest-2026-11-14T07:00:00Z</guid>
-</item>
-<item>
-<title>SP Activity</title>
-<link>https://vushf.dk/contest/rules/nac-open/</link>
-<description>1800Z-2200Z, Nov 10</description>
-<guid>darc-calendar://sp-activity-2026-11-10T18:00:00Z</guid>
-</item>
-<item>
-<title>RSGB Autumn</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml</link>
-<description>2000Z-2130Z, Nov 11</description>
-<guid>darc-calendar://rsgb-autumn-2026-11-11T20:00:00Z</guid>
-</item>
-<item>
-<title>SP Activity</title>
-<link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
-<description>1800Z-2200Z, Nov 12</description>
-<guid>darc-calendar://sp-activity-2026-11-12T18:00:00Z</guid>
-</item>
-<item>
-<title>OK/OM DX CW Contest</title>
-<link>http://okomdx.crk.cz/index.php?page=CW-rules-english</link>
-<description>1200Z, Nov 14 to 1159Z, Nov 15</description>
-<guid>darc-calendar://ok-om-dx-cw-contest-2026-11-14T12:00:00Z</guid>
-</item>
-<item>
-<title>DARC FT4 Contest</title>
-<link>https://www.darc.de/der-club/referate/conteste/ft4-contest/ft4-rules/</link>
-<description>1900Z-2029Z, Nov 10</description>
-<guid>darc-calendar://darc-ft4-contest-2026-11-10T19:00:00Z</guid>
-</item>
-<item>
-<title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=6mukac</link>
-<description>2000Z-2230Z, Nov 12</description>
-<guid>darc-calendar://rsgb-activity-2026-11-12T20:00:00Z</guid>
-</item>
-<item>
-<title>Aktivitätswochenende Schleswig-Holstein</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/m/Funkbetrieb/SH-Aktivitaet2026-Ausschreibung.pdf</link>
-<description>1600Z-1900Z, Nov 14</description>
-<guid>darc-calendar://aktivit-tswochenende-schleswig-holstein-2026-11-14T16:00:00Z</guid>
-</item>
-<item>
-<title>Aktivitätswochenende Schleswig-Holstein</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/m/Funkbetrieb/SH-Aktivitaet2026-Ausschreibung.pdf</link>
-<description>0600Z-1500Z, Nov 15</description>
-<guid>darc-calendar://aktivit-tswochenende-schleswig-holstein-2026-11-15T06:00:00Z</guid>
+<description>0700Z, Nov 6 to 1300Z, Nov 7</description>
+<guid>darc-calendar://japan-dx-contest-2027-11-06T07:00:00Z</guid>
 </item>
 <item>
 <title>TTC-SPCWC</title>
 <link>https://spcwc.pl/ttc/rules/en</link>
-<description>1930Z-2029Z, Nov 10</description>
-<guid>darc-calendar://ttc-spcwc-2026-11-10T19:30:00Z</guid>
+<description>1930Z-2029Z, Nov 2</description>
+<guid>darc-calendar://ttc-spcwc-2027-11-02T19:30:00Z</guid>
 </item>
 <item>
-<title>OE Aktivitätstag</title>
-<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Aktivitaetskontest-Adaption-der-Kontestregeln-ab-2022.pdf</link>
-<description>0700Z-1300Z, Nov 15</description>
-<guid>darc-calendar://oe-aktivit-tstag-2026-11-15T07:00:00Z</guid>
+<title>Aktivitätswochenende Schleswig-Holstein</title>
+<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/03_SH-Aktivitaet2025-Ausschreibung.pdf</link>
+<description>0900Z-1900Z, Nov 6</description>
+<guid>darc-calendar://aktivit-tswochenende-schleswig-holstein-2027-11-06T09:00:00Z</guid>
+</item>
+<item>
+<title>Aktivitätswochenende Schleswig-Holstein</title>
+<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/03_SH-Aktivitaet2025-Ausschreibung.pdf</link>
+<description>0700Z-1800Z, Nov 7</description>
+<guid>darc-calendar://aktivit-tswochenende-schleswig-holstein-2027-11-07T07:00:00Z</guid>
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=70cmsukac</link>
-<description>2000Z-2230Z, Nov 10</description>
-<guid>darc-calendar://rsgb-activity-2026-11-10T20:00:00Z</guid>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=2mukac</link>
+<description>2000Z-2230Z, Nov 2</description>
+<guid>darc-calendar://rsgb-activity-2027-11-02T20:00:00Z</guid>
 </item>
 <item>
-<title>GMA Contest</title>
-<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/GMAC_Rules.pdf</link>
-<description>0800Z-1200Z, Nov 15</description>
-<guid>darc-calendar://gma-contest-2026-11-15T08:00:00Z</guid>
+<title>FIRAC Contest</title>
+<link>http://www.firac.de/FIRAC_HF_CONTEST_D.pdf</link>
+<description>0700Z-1700Z, Nov 7</description>
+<guid>darc-calendar://firac-contest-2027-11-07T07:00:00Z</guid>
 </item>
 <item>
-<title>OK Activity Contest</title>
-<link>http://www.ok1kpa.com/pa/rules.pdf</link>
-<description>0800Z-1100Z, Nov 15</description>
-<guid>darc-calendar://ok-activity-contest-2026-11-15T08:00:00Z</guid>
+<title>IPA Radio Club Contest</title>
+<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/IPARC_23.pdf</link>
+<description>0600Z-1800Z, Nov 6</description>
+<guid>darc-calendar://ipa-radio-club-contest-2027-11-06T06:00:00Z</guid>
 </item>
 <item>
-<title>DUR-GHz-Aktivität</title>
-<link>https://dl0tud.tu-dresden.de/wordpress/index.php/dur/</link>
-<description>0800Z-1200Z, Nov 15</description>
-<guid>darc-calendar://dur-ghz-aktivit-t-2026-11-15T08:00:00Z</guid>
+<title>IPA Radio Club Contest</title>
+<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/IPARC_23.pdf</link>
+<description>0600Z-1800Z, Nov 7</description>
+<guid>darc-calendar://ipa-radio-club-contest-2027-11-07T06:00:00Z</guid>
 </item>
 <item>
-<title>HOT-Party</title>
-<link>http://www.qrpcc.de/contestrules/hotr-d.html</link>
-<description>1300Z-1700Z, Nov 15</description>
-<guid>darc-calendar://hot-party-2026-11-15T13:00:00Z</guid>
+<title>HSC-CW Contest</title>
+<link>https://hsc.lima-city.de/de/konteste.html</link>
+<description>1400Z-1700Z, Nov 7</description>
+<guid>darc-calendar://hsc-cw-contest-2027-11-07T14:00:00Z</guid>
 </item>
 <item>
 <title>Sunday Race</title>
 <link>https://nedtest.cz/index_en.html</link>
-<description>1500Z-1530Z, Nov 15</description>
-<guid>darc-calendar://sunday-race-2026-11-15T15:00:00Z</guid>
+<description>1500Z-1530Z, Nov 7</description>
+<guid>darc-calendar://sunday-race-2027-11-07T15:00:00Z</guid>
 </item>
 <item>
 <title>OK1WC Memorial</title>
 <link>https://memorial-ok1wc.cz/index.php?page=rules2l</link>
-<description>1630Z-1729Z, Nov 16</description>
-<guid>darc-calendar://ok1wc-memorial-2026-11-16T16:30:00Z</guid>
+<description>1630Z-1729Z, Nov 8</description>
+<guid>darc-calendar://ok1wc-memorial-2027-11-08T16:30:00Z</guid>
 </item>
 <item>
-<title>NRAU Activity</title>
-<link>https://vushf.dk/contest/rules/nac-open/</link>
-<description>1800Z-2200Z, Nov 17</description>
-<guid>darc-calendar://nrau-activity-2026-11-17T18:00:00Z</guid>
+<title>Westfalen Süd</title>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2026.pdf</link>
+<description>1800Z-2000Z, Nov 9</description>
+<guid>darc-calendar://westfalen-s-d-2027-11-09T18:00:00Z</guid>
 </item>
 <item>
 <title>FT8 Activity</title>
 <link>https://ft8activity.eu/rules/</link>
-<description>1700Z-2100Z, Nov 18</description>
-<guid>darc-calendar://ft8-activity-2026-11-18T17:00:00Z</guid>
+<description>1700Z-2100Z, Nov 10</description>
+<guid>darc-calendar://ft8-activity-2027-11-10T17:00:00Z</guid>
 </item>
 <item>
 <title>CWT Mini Contest</title>
 <link>https://cwops.org/cwops-tests/</link>
-<description>0700Z-0800Z, Nov 19</description>
-<guid>darc-calendar://cwt-mini-contest-2026-11-19T07:00:00Z</guid>
+<description>0700Z-0800Z, Nov 11</description>
+<guid>darc-calendar://cwt-mini-contest-2027-11-11T07:00:00Z</guid>
+</item>
+<item>
+<title>WAE DX Contest RTTY</title>
+<link>https://www.darc.de/der-club/referate/conteste/wae-dx-contest/regeln/</link>
+<description>0000Z, Nov 13 to 2359Z, Nov 14</description>
+<guid>darc-calendar://wae-dx-contest-rtty-2027-11-13T00:00:00Z</guid>
+</item>
+<item>
+<title>NRAU Activity</title>
+<link>https://vushf.dk/contest/rules/nac-open/</link>
+<description>1800Z-2200Z, Nov 9</description>
+<guid>darc-calendar://nrau-activity-2027-11-09T18:00:00Z</guid>
+</item>
+<item>
+<title>CWT Mini Contest</title>
+<link>https://cwops.org/cwops-tests/</link>
+<description>1900Z-2000Z, Nov 10</description>
+<guid>darc-calendar://cwt-mini-contest-2027-11-10T19:00:00Z</guid>
+</item>
+<item>
+<title>NRAU Activity</title>
+<link>https://vushf.dk/contest/rules/nac-open/</link>
+<description>1800Z-2200Z, Nov 11</description>
+<guid>darc-calendar://nrau-activity-2027-11-11T18:00:00Z</guid>
+</item>
+<item>
+<title>Köln-Aachen</title>
+<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Ausschreibung-KA-Contest-2025_2.pdf</link>
+<description>1530Z-2030Z, Nov 13</description>
+<guid>darc-calendar://k-ln-aachen-2027-11-13T15:30:00Z</guid>
+</item>
+<item>
+<title>OE Aktivitätstag</title>
+<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Aktivitaetskontest-Adaption-der-Kontestregeln-ab-2022.pdf</link>
+<description>0700Z-1300Z, Nov 14</description>
+<guid>darc-calendar://oe-aktivit-tstag-2027-11-14T07:00:00Z</guid>
+</item>
+<item>
+<title>SP Activity</title>
+<link>https://vushf.dk/contest/rules/nac-open/</link>
+<description>1800Z-2200Z, Nov 9</description>
+<guid>darc-calendar://sp-activity-2027-11-09T18:00:00Z</guid>
+</item>
+<item>
+<title>RSGB Autumn</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/rautumn.shtml</link>
+<description>2000Z-2130Z, Nov 10</description>
+<guid>darc-calendar://rsgb-autumn-2027-11-10T20:00:00Z</guid>
+</item>
+<item>
+<title>SP Activity</title>
+<link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
+<description>1800Z-2200Z, Nov 11</description>
+<guid>darc-calendar://sp-activity-2027-11-11T18:00:00Z</guid>
+</item>
+<item>
+<title>GMA Contest</title>
+<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/GMAC_Rules.pdf</link>
+<description>0800Z-1200Z, Nov 14</description>
+<guid>darc-calendar://gma-contest-2027-11-14T08:00:00Z</guid>
+</item>
+<item>
+<title>DARC FT4 Contest</title>
+<link>https://www.darc.de/der-club/referate/conteste/darc-contestkalender/regeln/russian-mm-ww-contest/</link>
+<description>1900Z-2029Z, Nov 9</description>
+<guid>darc-calendar://darc-ft4-contest-2027-11-09T19:00:00Z</guid>
+</item>
+<item>
+<title>RSGB Activity</title>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=6mukac</link>
+<description>2000Z-2230Z, Nov 11</description>
+<guid>darc-calendar://rsgb-activity-2027-11-11T20:00:00Z</guid>
+</item>
+<item>
+<title>OK Activity Contest</title>
+<link>http://www.ok1kpa.com/pa/rules.pdf</link>
+<description>0800Z-1100Z, Nov 14</description>
+<guid>darc-calendar://ok-activity-contest-2027-11-14T08:00:00Z</guid>
+</item>
+<item>
+<title>TTC-SPCWC</title>
+<link>https://spcwc.pl/ttc/rules/en</link>
+<description>1930Z-2029Z, Nov 9</description>
+<guid>darc-calendar://ttc-spcwc-2027-11-09T19:30:00Z</guid>
+</item>
+<item>
+<title>DUR-GHz-Aktivität</title>
+<link>https://dl0tud.tu-dresden.de/wordpress/index.php/dur/</link>
+<description>0800Z-1200Z, Nov 14</description>
+<guid>darc-calendar://dur-ghz-aktivit-t-2027-11-14T08:00:00Z</guid>
+</item>
+<item>
+<title>RSGB Activity</title>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=70cmsukac</link>
+<description>2000Z-2230Z, Nov 9</description>
+<guid>darc-calendar://rsgb-activity-2027-11-09T20:00:00Z</guid>
+</item>
+<item>
+<title>Köln-Aachen</title>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/g/2024/KA-Contest/Ausschreibung-KA-Contest-2024.pdf</link>
+<description>0830Z-1630Z, Nov 14</description>
+<guid>darc-calendar://k-ln-aachen-2027-11-14T08:30:00Z</guid>
+</item>
+<item>
+<title>HOT-Party</title>
+<link>http://www.qrpcc.de/contestrules/hotr-d.html</link>
+<description>1300Z-1700Z, Nov 14</description>
+<guid>darc-calendar://hot-party-2027-11-14T13:00:00Z</guid>
+</item>
+<item>
+<title>Sunday Race</title>
+<link>https://nedtest.cz/index_en.html</link>
+<description>1500Z-1530Z, Nov 14</description>
+<guid>darc-calendar://sunday-race-2027-11-14T15:00:00Z</guid>
+</item>
+<item>
+<title>OK1WC Memorial</title>
+<link>https://memorial-ok1wc.cz/index.php?page=rules2l</link>
+<description>1630Z-1729Z, Nov 15</description>
+<guid>darc-calendar://ok1wc-memorial-2027-11-15T16:30:00Z</guid>
+</item>
+<item>
+<title>NRAU Activity</title>
+<link>https://vushf.dk/contest/rules/nac-open/</link>
+<description>1800Z-2200Z, Nov 16</description>
+<guid>darc-calendar://nrau-activity-2027-11-16T18:00:00Z</guid>
+</item>
+<item>
+<title>FT8 Activity</title>
+<link>https://ft8activity.eu/rules/</link>
+<description>1700Z-2100Z, Nov 17</description>
+<guid>darc-calendar://ft8-activity-2027-11-17T17:00:00Z</guid>
+</item>
+<item>
+<title>CWT Mini Contest</title>
+<link>https://cwops.org/cwops-tests/</link>
+<description>0700Z-0800Z, Nov 18</description>
+<guid>darc-calendar://cwt-mini-contest-2027-11-18T07:00:00Z</guid>
 </item>
 <item>
 <title>LZ DX Contest</title>
 <link>https://lzdx.bfra.bg/rulesen.html</link>
-<description>1200Z, Nov 21 to 1200Z, Nov 22</description>
-<guid>darc-calendar://lz-dx-contest-2026-11-21T12:00:00Z</guid>
+<description>1200Z, Nov 20 to 1200Z, Nov 21</description>
+<guid>darc-calendar://lz-dx-contest-2027-11-20T12:00:00Z</guid>
 </item>
 <item>
 <title>RSGB FT4 Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml</link>
-<description>2000Z-2200Z, Nov 16</description>
-<guid>darc-calendar://rsgb-ft4-contest-2026-11-16T20:00:00Z</guid>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80m_ft4.shtml</link>
+<description>2000Z-2200Z, Nov 15</description>
+<guid>darc-calendar://rsgb-ft4-contest-2027-11-15T20:00:00Z</guid>
 </item>
 <item>
 <title>SP Activity</title>
 <link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
-<description>1800Z-2200Z, Nov 17</description>
-<guid>darc-calendar://sp-activity-2026-11-17T18:00:00Z</guid>
+<description>1800Z-2200Z, Nov 16</description>
+<guid>darc-calendar://sp-activity-2027-11-16T18:00:00Z</guid>
 </item>
 <item>
 <title>Ruhr-Aktivität</title>
-<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Ruhrgebietsaktivit%C3%A4t_UKW.pdf</link>
-<description>1800Z-2000Z, Nov 18</description>
-<guid>darc-calendar://ruhr-aktivit-t-2026-11-18T18:00:00Z</guid>
+<link>https://www.darc.de/der-club/distrikte/l/referat-fuer-funkbetrieb/#c340192</link>
+<description>1800Z-2000Z, Nov 17</description>
+<guid>darc-calendar://ruhr-aktivit-t-2027-11-17T18:00:00Z</guid>
 </item>
 <item>
 <title>NRAU Activity</title>
 <link>https://vushf.dk/contest/rules/nac-open/</link>
-<description>1800Z-2200Z, Nov 19</description>
-<guid>darc-calendar://nrau-activity-2026-11-19T18:00:00Z</guid>
-</item>
-<item>
-<title>Köln-Aachen</title>
-<link>https://www.darc.de/der-club/distrikte/g/koeln-aachen-contest/</link>
-<description>1530Z-2030Z, Nov 21</description>
-<guid>darc-calendar://k-ln-aachen-2026-11-21T15:30:00Z</guid>
-</item>
-<item>
-<title>Köln-Aachen</title>
-<link>https://www.darc.de/der-club/distrikte/g/koeln-aachen-contest/?utm_source=chatgpt.com</link>
-<description>0830Z-1630Z, Nov 22</description>
-<guid>darc-calendar://k-ln-aachen-2026-11-22T08:30:00Z</guid>
-</item>
-<item>
-<title>DARC HELL-Kurzcontest</title>
-<link>https://www.darc.de/der-club/referate/conteste/hell-kurz/hell-kurz-regeln/</link>
-<description>1800Z-1859Z, Nov 17</description>
-<guid>darc-calendar://darc-hell-kurzcontest-2026-11-17T18:00:00Z</guid>
-</item>
-<item>
-<title>CWT Mini Contest</title>
-<link>https://cwops.org/cwops-tests/</link>
-<description>1900Z-2000Z, Nov 18</description>
-<guid>darc-calendar://cwt-mini-contest-2026-11-18T19:00:00Z</guid>
-</item>
-<item>
-<title>SP Activity</title>
-<link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
-<description>1800Z-2200Z, Nov 19</description>
-<guid>darc-calendar://sp-activity-2026-11-19T18:00:00Z</guid>
+<description>1800Z-2200Z, Nov 18</description>
+<guid>darc-calendar://nrau-activity-2027-11-18T18:00:00Z</guid>
 </item>
 <item>
 <title>OE 160M Contest</title>
 <link>https://www.oevsv.at/export/shared/.content/.galleries/Downloads_Referate/HF-Referat-Downloads/Regeln_Aoec_160m_2020.pdf</link>
-<description>1600Z-2359Z, Nov 21</description>
-<guid>darc-calendar://oe-160m-contest-2026-11-21T16:00:00Z</guid>
+<description>1600Z-2359Z, Nov 20</description>
+<guid>darc-calendar://oe-160m-contest-2027-11-20T16:00:00Z</guid>
 </item>
 <item>
 <title>Sunday Race</title>
 <link>https://nedtest.cz/index_en.html</link>
-<description>1500Z-1530Z, Nov 22</description>
-<guid>darc-calendar://sunday-race-2026-11-22T15:00:00Z</guid>
+<description>1500Z-1530Z, Nov 21</description>
+<guid>darc-calendar://sunday-race-2027-11-21T15:00:00Z</guid>
 </item>
 <item>
-<title>TTC-SPCWC</title>
-<link>https://spcwc.pl/ttc/rules/en</link>
-<description>1930Z-2029Z, Nov 17</description>
-<guid>darc-calendar://ttc-spcwc-2026-11-17T19:30:00Z</guid>
-</item>
-<item>
-<title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=4mukac</link>
-<description>2000Z-2230Z, Nov 19</description>
-<guid>darc-calendar://rsgb-activity-2026-11-19T20:00:00Z</guid>
-</item>
-<item>
-<title>REF 160m</title>
-<link>https://concours.r-e-f.org/contest/a-propos/ref-160m-contest/</link>
-<description>1700Z, Nov 21 to 0100Z, Nov 22</description>
-<guid>darc-calendar://ref-160m-2026-11-21T17:00:00Z</guid>
-</item>
-<item>
-<title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=uhfukac</link>
-<description>2000Z-2230Z, Nov 17</description>
-<guid>darc-calendar://rsgb-activity-2026-11-17T20:00:00Z</guid>
-</item>
-<item>
-<title>RSGB 160m</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r160m.shtml</link>
-<description>1900Z-2300Z, Nov 21</description>
-<guid>darc-calendar://rsgb-160m-2026-11-21T19:00:00Z</guid>
-</item>
-<item>
-<title>OK1WC Memorial</title>
-<link>https://memorial-ok1wc.cz/index.php?page=rules2l</link>
-<description>1630Z-1729Z, Nov 23</description>
-<guid>darc-calendar://ok1wc-memorial-2026-11-23T16:30:00Z</guid>
-</item>
-<item>
-<title>NRAU Activity</title>
-<link>https://vushf.dk/contest/rules/nac-open/</link>
-<description>1800Z-2200Z, Nov 24</description>
-<guid>darc-calendar://nrau-activity-2026-11-24T18:00:00Z</guid>
+<title>DARC HELL-Kurzcontest</title>
+<link>https://www.darc.de/der-club/referate/conteste/hell-kurz/hell-kurz-regeln/</link>
+<description>1800Z-1859Z, Nov 16</description>
+<guid>darc-calendar://darc-hell-kurzcontest-2027-11-16T18:00:00Z</guid>
 </item>
 <item>
 <title>CWT Mini Contest</title>
 <link>https://cwops.org/cwops-tests/</link>
-<description>1900Z-2000Z, Nov 25</description>
-<guid>darc-calendar://cwt-mini-contest-2026-11-25T19:00:00Z</guid>
-</item>
-<item>
-<title>CWT Mini Contest</title>
-<link>https://cwops.org/cwops-tests/</link>
-<description>0700Z-0800Z, Nov 26</description>
-<guid>darc-calendar://cwt-mini-contest-2026-11-26T07:00:00Z</guid>
-</item>
-<item>
-<title>WWDX Contest CW</title>
-<link>https://cqww.com/rules.htm</link>
-<description>0000Z, Nov 28 to 2400Z, Nov 29</description>
-<guid>darc-calendar://wwdx-contest-cw-2026-11-28T00:00:00Z</guid>
+<description>1900Z-2000Z, Nov 17</description>
+<guid>darc-calendar://cwt-mini-contest-2027-11-17T19:00:00Z</guid>
 </item>
 <item>
 <title>SP Activity</title>
 <link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
-<description>1800Z-2200Z, Nov 24</description>
-<guid>darc-calendar://sp-activity-2026-11-24T18:00:00Z</guid>
+<description>1800Z-2200Z, Nov 18</description>
+<guid>darc-calendar://sp-activity-2027-11-18T18:00:00Z</guid>
 </item>
 <item>
-<title>RSGB Autumn</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/rautumn.shtml</link>
-<description>2000Z-2130Z, Nov 26</description>
-<guid>darc-calendar://rsgb-autumn-2026-11-26T20:00:00Z</guid>
-</item>
-<item>
-<title>Sunday Race</title>
-<link>https://nedtest.cz/index_en.html</link>
-<description>1500Z-1530Z, Nov 29</description>
-<guid>darc-calendar://sunday-race-2026-11-29T15:00:00Z</guid>
+<title>REF 160m</title>
+<link>https://concours.r-e-f.org/contest/a-propos/ref-160m-contest/</link>
+<description>1700Z, Nov 20 to 0100Z, Nov 21</description>
+<guid>darc-calendar://ref-160m-2027-11-20T17:00:00Z</guid>
 </item>
 <item>
 <title>TTC-SPCWC</title>
 <link>https://spcwc.pl/ttc/rules/en</link>
-<description>1930Z-2029Z, Nov 24</description>
-<guid>darc-calendar://ttc-spcwc-2026-11-24T19:30:00Z</guid>
+<description>1930Z-2029Z, Nov 16</description>
+<guid>darc-calendar://ttc-spcwc-2027-11-16T19:30:00Z</guid>
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=shfukac</link>
-<description>1930Z-2230Z, Nov 24</description>
-<guid>darc-calendar://rsgb-activity-2026-11-24T19:30:00Z</guid>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=4mukac</link>
+<description>2000Z-2230Z, Nov 18</description>
+<guid>darc-calendar://rsgb-activity-2027-11-18T20:00:00Z</guid>
+</item>
+<item>
+<title>RSGB 160m</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/r160m.shtml</link>
+<description>2000Z-2300Z, Nov 20</description>
+<guid>darc-calendar://rsgb-160m-2027-11-20T20:00:00Z</guid>
+</item>
+<item>
+<title>RSGB Activity</title>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=uhfukac</link>
+<description>2000Z-2230Z, Nov 16</description>
+<guid>darc-calendar://rsgb-activity-2027-11-16T20:00:00Z</guid>
 </item>
 <item>
 <title>OK1WC Memorial</title>
 <link>https://memorial-ok1wc.cz/index.php?page=rules2l</link>
-<description>1630Z-1729Z, Nov 30</description>
-<guid>darc-calendar://ok1wc-memorial-2026-11-30T16:30:00Z</guid>
+<description>1630Z-1729Z, Nov 22</description>
+<guid>darc-calendar://ok1wc-memorial-2027-11-22T16:30:00Z</guid>
+</item>
+<item>
+<title>NRAU Activity</title>
+<link>https://vushf.dk/contest/rules/nac-open/</link>
+<description>1800Z-2200Z, Nov 23</description>
+<guid>darc-calendar://nrau-activity-2027-11-23T18:00:00Z</guid>
+</item>
+<item>
+<title>CWT Mini Contest</title>
+<link>https://cwops.org/cwops-tests/</link>
+<description>1900Z-2000Z, Nov 24</description>
+<guid>darc-calendar://cwt-mini-contest-2027-11-24T19:00:00Z</guid>
+</item>
+<item>
+<title>CWT Mini Contest</title>
+<link>https://cwops.org/cwops-tests/</link>
+<description>0700Z-0800Z, Nov 25</description>
+<guid>darc-calendar://cwt-mini-contest-2027-11-25T07:00:00Z</guid>
+</item>
+<item>
+<title>WWDX Contest CW</title>
+<link>https://cqww.com/rules.htm</link>
+<description>0000Z, Nov 27 to 2400Z, Nov 28</description>
+<guid>darc-calendar://wwdx-contest-cw-2027-11-27T00:00:00Z</guid>
+</item>
+<item>
+<title>SP Activity</title>
+<link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
+<description>1800Z-2200Z, Nov 23</description>
+<guid>darc-calendar://sp-activity-2027-11-23T18:00:00Z</guid>
+</item>
+<item>
+<title>RSGB Autumn</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/rautumn.shtml</link>
+<description>2000Z-2130Z, Nov 25</description>
+<guid>darc-calendar://rsgb-autumn-2027-11-25T20:00:00Z</guid>
+</item>
+<item>
+<title>Sunday Race</title>
+<link>https://nedtest.cz/index_en.html</link>
+<description>1500Z-1530Z, Nov 28</description>
+<guid>darc-calendar://sunday-race-2027-11-28T15:00:00Z</guid>
+</item>
+<item>
+<title>TTC-SPCWC</title>
+<link>https://spcwc.pl/ttc/rules/en</link>
+<description>1930Z-2029Z, Nov 23</description>
+<guid>darc-calendar://ttc-spcwc-2027-11-23T19:30:00Z</guid>
+</item>
+<item>
+<title>RSGB Activity</title>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=shfukac</link>
+<description>1930Z-2230Z, Nov 23</description>
+<guid>darc-calendar://rsgb-activity-2027-11-23T19:30:00Z</guid>
+</item>
+<item>
+<title>OK1WC Memorial</title>
+<link>https://memorial-ok1wc.cz/index.php?page=rules2l</link>
+<description>1630Z-1729Z, Nov 29</description>
+<guid>darc-calendar://ok1wc-memorial-2027-11-29T16:30:00Z</guid>
 </item>
 <item>
 <title>FT8 Activity</title>
@@ -5799,7 +5829,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=2mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=2mukac</link>
 <description>2000Z-2230Z, Dec 7</description>
 <guid>darc-calendar://rsgb-activity-2027-12-07T20:00:00Z</guid>
 </item>
@@ -5811,7 +5841,7 @@
 </item>
 <item>
 <title>Westfalen Süd</title>
-<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2025.pdf</link>
+<link>https://www.darc.de/fileadmin/filemounts/distrikte/o/Westfalen_S%C3%BCd_Aktivit%C3%A4t/wsa_ausschreibung_2026.pdf</link>
 <description>1800Z-2000Z, Dec 14</description>
 <guid>darc-calendar://westfalen-s-d-2027-12-14T18:00:00Z</guid>
 </item>
@@ -5841,7 +5871,7 @@
 </item>
 <item>
 <title>RSGB FT4 Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2026/r80m_ft4.shtml</link>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80m_ft4.shtml</link>
 <description>2000Z-2200Z, Dec 13</description>
 <guid>darc-calendar://rsgb-ft4-contest-2027-12-13T20:00:00Z</guid>
 </item>
@@ -5853,7 +5883,7 @@
 </item>
 <item>
 <title>Ruhr-Aktivität</title>
-<link>https://www.darc.de/fileadmin/filemounts/referate/conteste/contest/Contestrules/Ruhrgebietsaktivit%C3%A4t_UKW.pdf</link>
+<link>https://www.darc.de/der-club/distrikte/l/referat-fuer-funkbetrieb/#c340192</link>
 <description>1800Z-2000Z, Dec 15</description>
 <guid>darc-calendar://ruhr-aktivit-t-2027-12-15T18:00:00Z</guid>
 </item>
@@ -5985,7 +6015,7 @@
 </item>
 <item>
 <title>Stew Perry Topband</title>
-<link>https://www.darc.de/der-club/referate/conteste/darc-contestkalender/regeln/stewperry/</link>
+<link>https://www.kkn.net/stew/stew_rules.html</link>
 <description>1500Z, Dec 25 to 1500Z, Dec 26</description>
 <guid>darc-calendar://stew-perry-topband-2027-12-25T15:00:00Z</guid>
 </item>
