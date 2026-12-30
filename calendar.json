@@ -3287,7 +3287,7 @@
     "endDate": "2027-04-07",
     "infoUrl": "https://ft8activity.eu/rules/",
     "mode": "FT8",
-    "bands": "432MHz"
+    "bands": "144MHz"
   },
   {
     "name": "CWT Mini Contest",
@@ -3425,7 +3425,7 @@
     "endTime": "2027-04-08T21:30:00Z",
     "startDate": "2027-04-08",
     "endDate": "2027-04-08",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=6mukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=6mukac",
     "mode": "alle",
     "bands": "50MHz"
   },
@@ -3445,7 +3445,7 @@
     "endTime": "2027-04-06T21:30:00Z",
     "startDate": "2027-04-06",
     "endDate": "2027-04-06",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=2mukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=2mukac",
     "mode": "alle",
     "bands": "144MHz"
   },
@@ -3517,7 +3517,7 @@
     "endDate": "2027-04-14",
     "infoUrl": "https://ft8activity.eu/rules/",
     "mode": "FT8",
-    "bands": "1296MHz"
+    "bands": "432MHz"
   },
   {
     "name": "CWT Mini Contest",
@@ -3610,6 +3610,16 @@
     "bands": "432MHz"
   },
   {
+    "name": "RSGB CC",
+    "startTime": "2027-04-14T19:00:00Z",
+    "endTime": "2027-04-14T20:30:00Z",
+    "startDate": "2027-04-14",
+    "endDate": "2027-04-14",
+    "infoUrl": "https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml",
+    "mode": "SSB",
+    "bands": "80m"
+  },
+  {
     "name": "SP Activity",
     "startTime": "2027-04-15T17:00:00Z",
     "endTime": "2027-04-15T21:00:00Z",
@@ -3645,7 +3655,7 @@
     "endTime": "2027-04-15T21:30:00Z",
     "startDate": "2027-04-15",
     "endDate": "2027-04-15",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=4mukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=4mukac",
     "mode": "alle",
     "bands": "70MHz"
   },
@@ -3665,7 +3675,7 @@
     "endTime": "2027-04-13T21:30:00Z",
     "startDate": "2027-04-13",
     "endDate": "2027-04-13",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=70cmsukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=70cmsukac",
     "mode": "alle",
     "bands": "432MHz"
   },
@@ -3785,7 +3795,7 @@
     "endTime": "2027-04-25T12:00:00Z",
     "startDate": "2027-04-24",
     "endDate": "2027-04-25",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2027/ukeidxcw.shtml",
+    "infoUrl": "https://www.ukeicc.com/dx-contest-rules.php",
     "mode": "CW",
     "bands": "80 - 10m"
   },
@@ -3800,14 +3810,14 @@
     "bands": "1,3GHz"
   },
   {
-    "name": "CWT Mini Contest",
-    "startTime": "2027-04-21T19:00:00Z",
-    "endTime": "2027-04-21T20:00:00Z",
+    "name": "FT8 Activity",
+    "startTime": "2027-04-21T17:00:00Z",
+    "endTime": "2027-04-21T21:00:00Z",
     "startDate": "2027-04-21",
     "endDate": "2027-04-21",
-    "infoUrl": "https://cwops.org/cwops-tests/",
-    "mode": "CW",
-    "bands": "160 - 10m"
+    "infoUrl": "https://ft8activity.eu/rules/",
+    "mode": "FT8",
+    "bands": "1296MHz"
   },
   {
     "name": "RSGB CC",
@@ -3840,14 +3850,14 @@
     "bands": "1,3GHz"
   },
   {
-    "name": "RSGB CC",
+    "name": "CWT Mini Contest",
     "startTime": "2027-04-21T19:00:00Z",
-    "endTime": "2027-04-21T20:30:00Z",
+    "endTime": "2027-04-21T20:00:00Z",
     "startDate": "2027-04-21",
     "endDate": "2027-04-21",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml",
-    "mode": "SSB",
-    "bands": "80m"
+    "infoUrl": "https://cwops.org/cwops-tests/",
+    "mode": "CW",
+    "bands": "160 - 10m"
   },
   {
     "name": "FT4 Fieldday",
@@ -3855,7 +3865,7 @@
     "endTime": "2027-04-25T12:00:00Z",
     "startDate": "2027-04-24",
     "endDate": "2027-04-25",
-    "infoUrl": "http://www.darc.de/der-club/referate/conteste/darc-contestkalender/regeln/arrlrttyrup/",
+    "infoUrl": "https://ft4fd.com/rules/",
     "mode": "FT4",
     "bands": "160 - 10m"
   },
@@ -4005,7 +4015,7 @@
     "endTime": "2027-04-27T21:30:00Z",
     "startDate": "2027-04-27",
     "endDate": "2027-04-27",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=shfukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=shfukac",
     "mode": "alle",
     "bands": "µW"
   },

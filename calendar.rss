@@ -5,7 +5,7 @@
 <link>https://www.darc.de</link>
 <description>Calendar of ham radio contests from DARC</description>
 <language>de-de</language>
-<lastBuildDate>Tue, 29 Dec 2026 09:08:13 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 08:59:45 +0000</lastBuildDate>
 <atom:link href="https://www.darc.de/der-club/referate/conteste/ct-kalender/darc-contestkalender/" rel="self" type="application/rss+xml" />
 <item>
 <title>Westfalen Nord</title>
@@ -2061,7 +2061,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=6mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=6mukac</link>
 <description>1900Z-2130Z, Apr 8</description>
 <guid>darc-calendar://rsgb-activity-2027-04-08T19:00:00Z</guid>
 </item>
@@ -2073,7 +2073,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=2mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=2mukac</link>
 <description>1900Z-2130Z, Apr 6</description>
 <guid>darc-calendar://rsgb-activity-2027-04-06T19:00:00Z</guid>
 </item>
@@ -2174,6 +2174,12 @@
 <guid>darc-calendar://sp-activity-2027-04-13T17:00:00Z</guid>
 </item>
 <item>
+<title>RSGB CC</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
+<description>1900Z-2030Z, Apr 14</description>
+<guid>darc-calendar://rsgb-cc-2027-04-14T19:00:00Z</guid>
+</item>
+<item>
 <title>SP Activity</title>
 <link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
 <description>1700Z-2100Z, Apr 15</description>
@@ -2193,7 +2199,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=4mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=4mukac</link>
 <description>1900Z-2130Z, Apr 15</description>
 <guid>darc-calendar://rsgb-activity-2027-04-15T19:00:00Z</guid>
 </item>
@@ -2205,7 +2211,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=70cmsukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=70cmsukac</link>
 <description>1900Z-2130Z, Apr 13</description>
 <guid>darc-calendar://rsgb-activity-2027-04-13T19:00:00Z</guid>
 </item>
@@ -2277,7 +2283,7 @@
 </item>
 <item>
 <title>UKEI DX Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2027/ukeidxcw.shtml</link>
+<link>https://www.ukeicc.com/dx-contest-rules.php</link>
 <description>1200Z, Apr 24 to 1200Z, Apr 25</description>
 <guid>darc-calendar://ukei-dx-contest-2027-04-24T12:00:00Z</guid>
 </item>
@@ -2288,10 +2294,10 @@
 <guid>darc-calendar://sp-activity-2027-04-20T17:00:00Z</guid>
 </item>
 <item>
-<title>CWT Mini Contest</title>
-<link>https://cwops.org/cwops-tests/</link>
-<description>1900Z-2000Z, Apr 21</description>
-<guid>darc-calendar://cwt-mini-contest-2027-04-21T19:00:00Z</guid>
+<title>FT8 Activity</title>
+<link>https://ft8activity.eu/rules/</link>
+<description>1700Z-2100Z, Apr 21</description>
+<guid>darc-calendar://ft8-activity-2027-04-21T17:00:00Z</guid>
 </item>
 <item>
 <title>RSGB CC</title>
@@ -2312,14 +2318,14 @@
 <guid>darc-calendar://rsgb-activity-2027-04-20T19:00:00Z</guid>
 </item>
 <item>
-<title>RSGB CC</title>
-<link>https://www.rsgbcc.org/hf/rules/2027/r80mcc.shtml</link>
-<description>1900Z-2030Z, Apr 21</description>
-<guid>darc-calendar://rsgb-cc-2027-04-21T19:00:00Z</guid>
+<title>CWT Mini Contest</title>
+<link>https://cwops.org/cwops-tests/</link>
+<description>1900Z-2000Z, Apr 21</description>
+<guid>darc-calendar://cwt-mini-contest-2027-04-21T19:00:00Z</guid>
 </item>
 <item>
 <title>FT4 Fieldday</title>
-<link>http://www.darc.de/der-club/referate/conteste/darc-contestkalender/regeln/arrlrttyrup/</link>
+<link>https://ft4fd.com/rules/</link>
 <description>1200Z, Apr 24 to 1200Z, Apr 25</description>
 <guid>darc-calendar://ft4-fieldday-2027-04-24T12:00:00Z</guid>
 </item>
@@ -2409,7 +2415,7 @@
 </item>
 <item>
 <title>RSGB Activ.</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=shfukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=shfukac</link>
 <description>1830Z-2130Z, Apr 27</description>
 <guid>darc-calendar://rsgb-activ-2027-04-27T18:30:00Z</guid>
 </item>
