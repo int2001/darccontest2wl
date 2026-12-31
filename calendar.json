@@ -4255,7 +4255,7 @@
     "endTime": "2027-05-04T21:30:00Z",
     "startDate": "2027-05-04",
     "endDate": "2027-05-04",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=2mukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=2mukac",
     "mode": "alle",
     "bands": "144MHz"
   },
@@ -4455,7 +4455,7 @@
     "endTime": "2027-05-11T21:30:00Z",
     "startDate": "2027-05-11",
     "endDate": "2027-05-11",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=70cmsukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=70cmsukac",
     "mode": "alle",
     "bands": "432MHz"
   },
@@ -4465,7 +4465,7 @@
     "endTime": "2027-05-13T21:30:00Z",
     "startDate": "2027-05-13",
     "endDate": "2027-05-13",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=6mukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=6mukac",
     "mode": "alle",
     "bands": "50MHz"
   },
@@ -4695,7 +4695,7 @@
     "endTime": "2027-05-20T21:30:00Z",
     "startDate": "2027-05-20",
     "endDate": "2027-05-20",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=4mukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=4mukac",
     "mode": "alle",
     "bands": "70MHz"
   },
@@ -4815,7 +4815,7 @@
     "endTime": "2027-05-25T21:30:00Z",
     "startDate": "2027-05-25",
     "endDate": "2027-05-25",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&contest=shfukac",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=shfukac",
     "mode": "alle",
     "bands": "µW"
   },
@@ -8350,16 +8350,6 @@
     "bands": "80/40m"
   },
   {
-    "name": "AGCW Bug",
-    "startTime": "2027-10-13T19:00:00Z",
-    "endTime": "2027-10-13T20:30:00Z",
-    "startDate": "2027-10-13",
-    "endDate": "2027-10-13",
-    "infoUrl": "https://www.agcw.de/contest/sta/",
-    "mode": "CW",
-    "bands": "80/40m"
-  },
-  {
     "name": "SP Activity",
     "startTime": "2027-10-14T17:00:00Z",
     "endTime": "2027-10-14T21:00:00Z",
@@ -8580,14 +8570,14 @@
     "bands": "1,3GHz"
   },
   {
-    "name": "CWT Mini Contest",
+    "name": "AGCW Bug",
     "startTime": "2027-10-20T19:00:00Z",
-    "endTime": "2027-10-20T20:00:00Z",
+    "endTime": "2027-10-20T20:30:00Z",
     "startDate": "2027-10-20",
     "endDate": "2027-10-20",
-    "infoUrl": "https://cwops.org/cwops-tests/",
+    "infoUrl": "https://www.agcw.de/contest/sta/",
     "mode": "CW",
-    "bands": "160 - 10m"
+    "bands": "80/40m"
   },
   {
     "name": "TTC-SPCWC",
@@ -8598,6 +8588,16 @@
     "infoUrl": "https://spcwc.pl/ttc/rules/en",
     "mode": "CW",
     "bands": "80/40m"
+  },
+  {
+    "name": "CWT Mini Contest",
+    "startTime": "2027-10-20T19:00:00Z",
+    "endTime": "2027-10-20T20:00:00Z",
+    "startDate": "2027-10-20",
+    "endDate": "2027-10-20",
+    "infoUrl": "https://cwops.org/cwops-tests/",
+    "mode": "CW",
+    "bands": "160 - 10m"
   },
   {
     "name": "OK1WC Memorial",

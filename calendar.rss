@@ -5,7 +5,7 @@
 <link>https://www.darc.de</link>
 <description>Calendar of ham radio contests from DARC</description>
 <language>de-de</language>
-<lastBuildDate>Wed, 30 Dec 2026 08:59:45 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 08:58:39 +0000</lastBuildDate>
 <atom:link href="https://www.darc.de/der-club/referate/conteste/ct-kalender/darc-contestkalender/" rel="self" type="application/rss+xml" />
 <item>
 <title>Westfalen Nord</title>
@@ -2559,7 +2559,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=2mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=2mukac</link>
 <description>1900Z-2130Z, May 4</description>
 <guid>darc-calendar://rsgb-activity-2027-05-04T19:00:00Z</guid>
 </item>
@@ -2679,13 +2679,13 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=70cmsukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=70cmsukac</link>
 <description>1900Z-2130Z, May 11</description>
 <guid>darc-calendar://rsgb-activity-2027-05-11T19:00:00Z</guid>
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=6mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=6mukac</link>
 <description>1900Z-2130Z, May 13</description>
 <guid>darc-calendar://rsgb-activity-2027-05-13T19:00:00Z</guid>
 </item>
@@ -2823,7 +2823,7 @@
 </item>
 <item>
 <title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=4mukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=4mukac</link>
 <description>1900Z-2130Z, May 20</description>
 <guid>darc-calendar://rsgb-activity-2027-05-20T19:00:00Z</guid>
 </item>
@@ -2895,7 +2895,7 @@
 </item>
 <item>
 <title>RSGB Activ.</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2026&amp;contest=shfukac</link>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=shfukac</link>
 <description>1830Z-2130Z, May 25</description>
 <guid>darc-calendar://rsgb-activ-2027-05-25T18:30:00Z</guid>
 </item>
@@ -5018,12 +5018,6 @@
 <guid>darc-calendar://darc-rtty-kurzcontest-2027-10-12T18:00:00Z</guid>
 </item>
 <item>
-<title>AGCW Bug</title>
-<link>https://www.agcw.de/contest/sta/</link>
-<description>1900Z-2030Z, Oct 13</description>
-<guid>darc-calendar://agcw-bug-2027-10-13T19:00:00Z</guid>
-</item>
-<item>
 <title>SP Activity</title>
 <link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
 <description>1700Z-2100Z, Oct 14</description>
@@ -5156,16 +5150,22 @@
 <guid>darc-calendar://rsgb-activity-2027-10-19T19:00:00Z</guid>
 </item>
 <item>
-<title>CWT Mini Contest</title>
-<link>https://cwops.org/cwops-tests/</link>
-<description>1900Z-2000Z, Oct 20</description>
-<guid>darc-calendar://cwt-mini-contest-2027-10-20T19:00:00Z</guid>
+<title>AGCW Bug</title>
+<link>https://www.agcw.de/contest/sta/</link>
+<description>1900Z-2030Z, Oct 20</description>
+<guid>darc-calendar://agcw-bug-2027-10-20T19:00:00Z</guid>
 </item>
 <item>
 <title>TTC-SPCWC</title>
 <link>https://spcwc.pl/ttc/rules/en</link>
 <description>1930Z-2029Z, Oct 19</description>
 <guid>darc-calendar://ttc-spcwc-2027-10-19T19:30:00Z</guid>
+</item>
+<item>
+<title>CWT Mini Contest</title>
+<link>https://cwops.org/cwops-tests/</link>
+<description>1900Z-2000Z, Oct 20</description>
+<guid>darc-calendar://cwt-mini-contest-2027-10-20T19:00:00Z</guid>
 </item>
 <item>
 <title>OK1WC Memorial</title>
