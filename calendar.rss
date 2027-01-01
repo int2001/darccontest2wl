@@ -5,7 +5,7 @@
 <link>https://www.darc.de</link>
 <description>Calendar of ham radio contests from DARC</description>
 <language>de-de</language>
-<lastBuildDate>Thu, 31 Dec 2026 08:58:39 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 09:20:51 +0000</lastBuildDate>
 <atom:link href="https://www.darc.de/der-club/referate/conteste/ct-kalender/darc-contestkalender/" rel="self" type="application/rss+xml" />
 <item>
 <title>Westfalen Nord</title>
@@ -2438,6 +2438,12 @@
 <guid>darc-calendar://agcw-qrp-qrp-party-2027-05-01T13:00:00Z</guid>
 </item>
 <item>
+<title>Sunday Race</title>
+<link>https://nedtest.cz/index_en.html</link>
+<description>1730Z-1800Z, May 2</description>
+<guid>darc-calendar://sunday-race-2027-05-02T17:30:00Z</guid>
+</item>
+<item>
 <title>DIG-QSO-Party UKW</title>
 <link>https://diplom-interessen-gruppe.info/wp-content/uploads/2025/01/2025_DIG-Contest-Ausschreibungen-Partys-EN.pdf</link>
 <description>1300Z-1400Z, May 1</description>
@@ -2446,7 +2452,7 @@
 <item>
 <title>DARC UKW-Wettbewerb</title>
 <link>https://www.darc.de/der-club/referate/conteste/ukw/tnukwcontest002/tnukwcontest007001/</link>
-<description>1400Z-1359Z, May 1</description>
+<description>1400Z, May 1 to 1359Z, May 2</description>
 <guid>darc-calendar://darc-ukw-wettbewerb-2027-05-01T14:00:00Z</guid>
 </item>
 <item>
@@ -2504,10 +2510,10 @@
 <guid>darc-calendar://cwt-mini-contest-2027-05-05T19:00:00Z</guid>
 </item>
 <item>
-<title>RSGB RoLo Contest</title>
-<link>https://www.rsgbcc.org/hf/rules/2027/rolo.shtml</link>
-<description>1900Z-2030Z, May 6</description>
-<guid>darc-calendar://rsgb-rolo-contest-2027-05-06T19:00:00Z</guid>
+<title>QRP MAS</title>
+<link>http://www.qrpcc.de/contestrules/mas/</link>
+<description>1400Z-2200Z, May 6</description>
+<guid>darc-calendar://qrp-mas-2027-05-06T14:00:00Z</guid>
 </item>
 <item>
 <title>Franken Contest</title>
@@ -2526,6 +2532,12 @@
 <link>https://www.cqgma.org/doc/GMAC_Rules.pdf</link>
 <description>1700Z-2100Z, May 4</description>
 <guid>darc-calendar://gma-contest-2027-05-04T17:00:00Z</guid>
+</item>
+<item>
+<title>RSGB RoLo Contest</title>
+<link>https://www.rsgbcc.org/hf/rules/2027/rolo.shtml</link>
+<description>1900Z-2030Z, May 6</description>
+<guid>darc-calendar://rsgb-rolo-contest-2027-05-06T19:00:00Z</guid>
 </item>
 <item>
 <title>Rheinland-Pfalz-Aktivitätsabend</title>
@@ -2624,10 +2636,10 @@
 <guid>darc-calendar://cwt-mini-contest-2027-05-12T19:00:00Z</guid>
 </item>
 <item>
-<title>QRP MAS</title>
-<link>http://www.qrpcc.de/contestrules/mas/</link>
-<description>1400Z-2200Z, May 13</description>
-<guid>darc-calendar://qrp-mas-2027-05-13T14:00:00Z</guid>
+<title>NRAU Activity</title>
+<link>https://vushf.dk/contest/rules/nac-open/</link>
+<description>1700Z-2100Z, May 13</description>
+<guid>darc-calendar://nrau-activity-2027-05-13T17:00:00Z</guid>
 </item>
 <item>
 <title>King of Spain Contest CW</title>
@@ -2642,10 +2654,10 @@
 <guid>darc-calendar://sp-activity-2027-05-11T17:00:00Z</guid>
 </item>
 <item>
-<title>NRAU Activity</title>
-<link>https://vushf.dk/contest/rules/nac-open/</link>
+<title>SP Activity</title>
+<link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
 <description>1700Z-2100Z, May 13</description>
-<guid>darc-calendar://nrau-activity-2027-05-13T17:00:00Z</guid>
+<guid>darc-calendar://sp-activity-2027-05-13T17:00:00Z</guid>
 </item>
 <item>
 <title>EU PSK Contest</title>
@@ -2660,10 +2672,10 @@
 <guid>darc-calendar://darc-ft4-contest-2027-05-11T19:00:00Z</guid>
 </item>
 <item>
-<title>SP Activity</title>
-<link>https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf</link>
-<description>1700Z-2100Z, May 13</description>
-<guid>darc-calendar://sp-activity-2027-05-13T17:00:00Z</guid>
+<title>RSGB Activity</title>
+<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=6mukac</link>
+<description>1900Z-2130Z, May 13</description>
+<guid>darc-calendar://rsgb-activity-2027-05-13T19:00:00Z</guid>
 </item>
 <item>
 <title>Hessen Contest</title>
@@ -2682,12 +2694,6 @@
 <link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=70cmsukac</link>
 <description>1900Z-2130Z, May 11</description>
 <guid>darc-calendar://rsgb-activity-2027-05-11T19:00:00Z</guid>
-</item>
-<item>
-<title>RSGB Activity</title>
-<link>https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&amp;contest=6mukac</link>
-<description>1900Z-2130Z, May 13</description>
-<guid>darc-calendar://rsgb-activity-2027-05-13T19:00:00Z</guid>
 </item>
 <item>
 <title>RSGB 144 MHz May Contest</title>
@@ -6117,7 +6123,7 @@
 </item>
 <item>
 <title>Aktivitätswoche des DTC</title>
-<link>http://www.dtc-online.de/index.php/de/aktivitaeten/aktivitaetswoche</link>
+<link>https://www.dtc-online.de/index.php/aktivitaetswoche</link>
 <description>0000Z, May 1 to 2359Z, May 2</description>
 <guid>darc-calendar://aktivit-tswoche-des-dtc-2027-05-01T00:00:00Z</guid>
 </item>

@@ -4050,6 +4050,16 @@
     "bands": "80- 10m"
   },
   {
+    "name": "Sunday Race",
+    "startTime": "2027-05-02T17:30:00Z",
+    "endTime": "2027-05-02T18:00:00Z",
+    "startDate": "2027-05-02",
+    "endDate": "2027-05-02",
+    "infoUrl": "https://nedtest.cz/index_en.html",
+    "mode": "CW",
+    "bands": "80m"
+  },
+  {
     "name": "DIG-QSO-Party UKW",
     "startTime": "2027-05-01T13:00:00Z",
     "endTime": "2027-05-01T14:00:00Z",
@@ -4062,9 +4072,9 @@
   {
     "name": "DARC UKW-Wettbewerb",
     "startTime": "2027-05-01T14:00:00Z",
-    "endTime": "2027-05-01T13:59:00Z",
+    "endTime": "2027-05-02T13:59:00Z",
     "startDate": "2027-05-01",
-    "endDate": "2027-05-01",
+    "endDate": "2027-05-02",
     "infoUrl": "https://www.darc.de/der-club/referate/conteste/ukw/tnukwcontest002/tnukwcontest007001/",
     "mode": "CW/SSB/FM",
     "bands": "144 MHz - Laser"
@@ -4160,14 +4170,14 @@
     "bands": "160 - 10m"
   },
   {
-    "name": "RSGB RoLo Contest",
-    "startTime": "2027-05-06T19:00:00Z",
-    "endTime": "2027-05-06T20:30:00Z",
+    "name": "QRP MAS",
+    "startTime": "2027-05-06T14:00:00Z",
+    "endTime": "2027-05-06T22:00:00Z",
     "startDate": "2027-05-06",
     "endDate": "2027-05-06",
-    "infoUrl": "https://www.rsgbcc.org/hf/rules/2027/rolo.shtml",
-    "mode": "SSB",
-    "bands": "80m"
+    "infoUrl": "http://www.qrpcc.de/contestrules/mas/",
+    "mode": "CW",
+    "bands": "80/40m"
   },
   {
     "name": "Franken Contest",
@@ -4198,6 +4208,16 @@
     "infoUrl": "https://www.cqgma.org/doc/GMAC_Rules.pdf",
     "mode": "alle",
     "bands": "144MHz"
+  },
+  {
+    "name": "RSGB RoLo Contest",
+    "startTime": "2027-05-06T19:00:00Z",
+    "endTime": "2027-05-06T20:30:00Z",
+    "startDate": "2027-05-06",
+    "endDate": "2027-05-06",
+    "infoUrl": "https://www.rsgbcc.org/hf/rules/2027/rolo.shtml",
+    "mode": "SSB",
+    "bands": "80m"
   },
   {
     "name": "Rheinland-Pfalz-Aktivitätsabend",
@@ -4360,14 +4380,14 @@
     "bands": "160 - 10m"
   },
   {
-    "name": "QRP MAS",
-    "startTime": "2027-05-13T14:00:00Z",
-    "endTime": "2027-05-13T22:00:00Z",
+    "name": "NRAU Activity",
+    "startTime": "2027-05-13T17:00:00Z",
+    "endTime": "2027-05-13T21:00:00Z",
     "startDate": "2027-05-13",
     "endDate": "2027-05-13",
-    "infoUrl": "http://www.qrpcc.de/contestrules/mas/",
-    "mode": "CW",
-    "bands": "80/40m"
+    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
+    "mode": "alle",
+    "bands": "50MHz"
   },
   {
     "name": "King of Spain Contest CW",
@@ -4390,13 +4410,13 @@
     "bands": "432MHz"
   },
   {
-    "name": "NRAU Activity",
+    "name": "SP Activity",
     "startTime": "2027-05-13T17:00:00Z",
     "endTime": "2027-05-13T21:00:00Z",
     "startDate": "2027-05-13",
     "endDate": "2027-05-13",
-    "infoUrl": "https://vushf.dk/contest/rules/nac-open/",
-    "mode": "alle",
+    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
+    "mode": "CW/SSB/FM",
     "bands": "50MHz"
   },
   {
@@ -4420,13 +4440,13 @@
     "bands": "80m,40m"
   },
   {
-    "name": "SP Activity",
-    "startTime": "2027-05-13T17:00:00Z",
-    "endTime": "2027-05-13T21:00:00Z",
+    "name": "RSGB Activity",
+    "startTime": "2027-05-13T19:00:00Z",
+    "endTime": "2027-05-13T21:30:00Z",
     "startDate": "2027-05-13",
     "endDate": "2027-05-13",
-    "infoUrl": "https://spac.pk-ukf.pl/docs/SPAC_rules_EN_2018.pdf",
-    "mode": "CW/SSB/FM",
+    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=6mukac",
+    "mode": "alle",
     "bands": "50MHz"
   },
   {
@@ -4458,16 +4478,6 @@
     "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=70cmsukac",
     "mode": "alle",
     "bands": "432MHz"
-  },
-  {
-    "name": "RSGB Activity",
-    "startTime": "2027-05-13T19:00:00Z",
-    "endTime": "2027-05-13T21:30:00Z",
-    "startDate": "2027-05-13",
-    "endDate": "2027-05-13",
-    "infoUrl": "https://www.rsgbcc.org/cgi-bin/contest_rules.pl?year=2027&contest=6mukac",
-    "mode": "alle",
-    "bands": "50MHz"
   },
   {
     "name": "RSGB 144 MHz May Contest",
@@ -10185,7 +10195,7 @@
     "endTime": "2027-05-02T23:59:00Z",
     "startDate": "2027-05-01",
     "endDate": "2027-05-02",
-    "infoUrl": "http://www.dtc-online.de/index.php/de/aktivitaeten/aktivitaetswoche",
+    "infoUrl": "https://www.dtc-online.de/index.php/aktivitaetswoche",
     "mode": "CW",
     "bands": "alle, inkl. WARC"
   },
